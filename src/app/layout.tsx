@@ -25,8 +25,14 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html lang="pt-BR">
       <body className="flex min-h-dvh flex-col">
+        <a
+          href="#conteudo"
+          className="fixed left-3 top-3 z-20 -translate-y-20 rounded-lg bg-accent px-4 py-2 font-medium text-white focus:translate-y-0"
+        >
+          Ir para o conteúdo
+        </a>
         <Cabecalho />
-        <main className="mx-auto w-full max-w-2xl flex-1 px-5 pb-4 pt-8 pl-[max(1.25rem,env(safe-area-inset-left))] pr-[max(1.25rem,env(safe-area-inset-right))]">
+        <main id="conteudo" tabIndex={-1} className="shell flex-1 pb-4 pt-8 outline-none lg:pt-12">
           {children}
         </main>
         <Rodape />

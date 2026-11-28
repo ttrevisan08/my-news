@@ -4,8 +4,8 @@ import { NavLinks } from "./NavLinks";
 export function Cabecalho() {
   return (
     <header className="sticky top-0 z-10 border-b border-line bg-bg/85 pt-[env(safe-area-inset-top)] backdrop-blur">
-      <div className="mx-auto flex max-w-2xl items-center justify-between gap-2 px-5 pl-[max(1.25rem,env(safe-area-inset-left))] pr-[max(1.25rem,env(safe-area-inset-right))]">
-        <Link href="/" className="flex min-h-12 shrink-0 items-center font-serif text-xl font-bold tracking-tight">
+      <div className="shell flex items-center justify-between gap-2">
+        <Link href="/" className="flex min-h-12 shrink-0 items-center rounded-lg font-serif text-xl font-bold tracking-tight lg:min-h-14 lg:text-2xl">
           my<span className="text-accent"> news</span>
         </Link>
         <NavLinks />

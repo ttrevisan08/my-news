@@ -4,7 +4,7 @@ import { readdir, readFile } from "node:fs/promises";
 import path from "node:path";
 import { cacheLife } from "next/cache";
 import matter from "gray-matter";
-import { parseColetanea, renderizar, type ItemTop } from "./coletanea-parser";
+import { indiceColetanea, parseColetanea, renderizar, type ItemIndice, type ItemTop } from "./coletanea-parser";
 import { edicoesDaSemana, montarTopicos, temConteudo, type ResumoTopico } from "./semana";
 
 export type Manchete = { categoria: string; manchete: string };
@@ -27,7 +27,7 @@ export type ColetaneaResumo = {
   geradoEm: string;
 };
 
-export type Coletanea = ColetaneaResumo & { html: string };
+export type Coletanea = ColetaneaResumo & { html: string; indice: ItemIndice[] };
 
 const DIR_COLETANEAS = path.join(process.cwd(), "content", "coletaneas");
 const DIR_EDICOES = path.join(process.cwd(), "data", "edicoes");
@@ -71,7 +71,7 @@ export async function obterColetanea(semana: string): Promise<Coletanea | null> 
   try {
     const bruto = await readFile(path.join(DIR_COLETANEAS, `${semana}.md`), "utf8");
     const { data, content } = matter(bruto);
-    return { ...meta(semana, data), html: renderizar(content) };
+    return { ...meta(semana, data), html: renderizar(content), indice: indiceColetanea(parseColetanea(content)) };
   } catch {
     return null;
   }

@@ -37,6 +37,39 @@
 html {
   -webkit-text-size-adjust: 100%;
 }
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+/* Foco visível e consistente para links, botões e <summary> */
+a:focus-visible,
+button:focus-visible,
+summary:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+/* Largura do site (cabeçalho, conteúdo e rodapé alinhados) + margens seguras do iPhone */
+.shell {
+  --gutter: 1.25rem;
+  width: 100%;
+  max-width: 72rem;
+  margin-inline: auto;
+  padding-left: max(var(--gutter), env(safe-area-inset-left));
+  padding-right: max(var(--gutter), env(safe-area-inset-right));
+}
+@media (min-width: 40rem) {
+  .shell {
+    --gutter: 1.5rem;
+  }
+}
+@media (min-width: 64rem) {
+  .shell {
+    --gutter: 2.5rem;
+  }
+}
 
 body {
   background: var(--bg);

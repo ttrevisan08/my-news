@@ -42,3 +42,9 @@ export function somarDias(iso: string, n: number): string {
   d.setUTCDate(d.getUTCDate() + n);
   return d.toISOString().slice(0, 10);
 }
+
+/** "Novembro de 2026" a partir de uma data ISO (mês do primeiro dia da semana). */
+export function mesAno(iso: string): string {
+  const t = new Intl.DateTimeFormat("pt-BR", { month: "long", year: "numeric", timeZone: "UTC" }).format(base(iso));
+  return t.charAt(0).toUpperCase() + t.slice(1);
+}

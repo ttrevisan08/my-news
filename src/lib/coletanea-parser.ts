@@ -1,5 +1,5 @@
 import { Marked, type Token, type Tokens } from "marked";
-import { normalizar, resolverTituloTopico, slugificar } from "./topicos";
+import { normalizar, resolverTituloTopico, slugificar, topicoPorSlug } from "./topicos";
 
 export type LinkMd = { texto: string; href: string };
 
@@ -246,4 +246,25 @@ export function parseColetanea(markdown: string): ColetaneaEstruturada {
     }
   }
   return saida;
+}
+
+export type ItemIndice = { id: string; rotulo: string };
+
+/**
+ * Índice (sumário) de uma coletânea, na ordem de leitura: Top 5, cada tópico de "Por tema"
+ * e as demais seções "##". Os ids são os mesmos que o renderizador coloca nos títulos.
+ * Seções ausentes ficam de fora.
+ */
+export function indiceColetanea(e: ColetaneaEstruturada): ItemIndice[] {
+  const itens: ItemIndice[] = [];
+  const top = e.titulosH2.find((t) => normalizar(t).startsWith("top "));
+  if (top && slugificar(top)) itens.push({ id: slugificar(top), rotulo: top });
+  for (const slug of Object.keys(e.topicos)) {
+    const t = topicoPorSlug(slug);
+    if (t) itens.push({ id: t.slug, rotulo: t.titulo });
+  }
+  for (const s of e.secoes) {
+    if (s.id) itens.push({ id: s.id, rotulo: s.titulo });
+  }
+  return itens;
 }

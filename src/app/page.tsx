@@ -29,8 +29,8 @@ export default async function Home() {
     <>
       <header>
         <p className="text-sm font-medium uppercase tracking-wider text-accent">Semana de {periodoSemana(coletanea.semana)}</p>
-        <h1 className="mt-2 font-serif text-3xl font-bold leading-tight tracking-tight sm:text-4xl">{coletanea.titulo}</h1>
-        {coletanea.resumo && <p className="mt-3 text-lg leading-snug text-muted">{coletanea.resumo}</p>}
+        <h1 className="mt-2 font-serif text-3xl font-bold leading-tight tracking-tight sm:text-4xl lg:text-5xl">{coletanea.titulo}</h1>
+        {coletanea.resumo && <p className="mt-3 max-w-3xl text-lg leading-snug text-muted lg:text-xl">{coletanea.resumo}</p>}
       </header>
 
       <DestaquesSemana itens={top5} semana={coletanea.semana} />
@@ -40,7 +40,7 @@ export default async function Home() {
           Por assunto
         </h2>
         <p className="mt-1 text-muted">Escolha um tema para ver o que aconteceu nele durante a semana.</p>
-        <ul className="mt-4 grid gap-3 sm:grid-cols-2">
+        <ul className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-3 lg:gap-4">
           {topicos.map((resumo) => {
             const topico = topicoPorSlug(resumo.slug);
             return topico ? (
@@ -59,7 +59,7 @@ export default async function Home() {
       <p className="mt-10">
         <Link
           href="/resumos"
-          className="inline-flex min-h-12 w-full items-center justify-between rounded-2xl border border-line bg-card px-4 font-medium sm:w-auto sm:gap-6"
+          className="inline-flex min-h-12 w-full items-center justify-between rounded-2xl border border-line bg-card px-4 font-medium transition-colors hover:border-accent sm:w-auto sm:gap-6"
         >
           Ver todos os resumos <span aria-hidden className="text-accent">→</span>
         </Link>
