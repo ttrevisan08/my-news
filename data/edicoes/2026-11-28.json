@@ -1,0 +1,40 @@
+{
+  "data": "2026-11-28",
+  "fonte": "the-news",
+  "titulo": "The News — 28/11/2026",
+  "link": "https://thenewscc.beehiiv.com/p/28-11-2026",
+  "categorias": [
+    "BRASIL",
+    "MUNDO",
+    "SAÚDE",
+    "TECNOLOGIA",
+    "TENDÊNCIA",
+    "QUICK TAKES"
+  ],
+  "manchetes": [
+    {
+      "categoria": "BRASIL",
+      "manchete": "Um tour pelas principais manchetes deste sábado"
+    },
+    {
+      "categoria": "MUNDO",
+      "manchete": "Hermanos aprovam lei contra as bets"
+    },
+    {
+      "categoria": "SAÚDE",
+      "manchete": "Expectativa de vida atinge recorde no Brasil"
+    },
+    {
+      "categoria": "TECNOLOGIA",
+      "manchete": "A aeronave do futuro é a aeronave do passado?"
+    },
+    {
+      "categoria": "TENDÊNCIA",
+      "manchete": "Paris virou a cidade da… Manteiga?"
+    },
+    {
+      "categoria": "QUICK TAKES",
+      "manchete": "Quick takes"
+    }
+  ]
+}

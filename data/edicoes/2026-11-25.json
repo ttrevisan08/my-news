@@ -1,0 +1,40 @@
+{
+  "data": "2026-11-25",
+  "fonte": "the-news",
+  "titulo": "The News — 25/11/2026",
+  "link": "https://thenewscc.beehiiv.com/p/25-11-2026",
+  "categorias": [
+    "BRASIL",
+    "MUNDO",
+    "SAÚDE",
+    "TECH",
+    "ECONOMIA",
+    "QUICK TAKES"
+  ],
+  "manchetes": [
+    {
+      "categoria": "BRASIL",
+      "manchete": "Um giro pelas notícias mais relevantes desta quarta"
+    },
+    {
+      "categoria": "MUNDO",
+      "manchete": "Dobradinha de ataques hackers: CIA e Tesouro Americano"
+    },
+    {
+      "categoria": "SAÚDE",
+      "manchete": "O Brasil vai testar uma vacina contra o câncer"
+    },
+    {
+      "categoria": "TECH",
+      "manchete": "A batalha dos tech advogados vai começar"
+    },
+    {
+      "categoria": "ECONOMIA",
+      "manchete": "A Estônia quer empreendedores brasileiros"
+    },
+    {
+      "categoria": "QUICK TAKES",
+      "manchete": "Quick takes"
+    }
+  ]
+}

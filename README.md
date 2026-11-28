@@ -1,0 +1,31 @@
+# my news
+
+Sua coletânea semanal de notícias. O app reúne, uma vez por semana, um resumo editorial das edições do The News, com destaques, temas recorrentes e uma seção feita para você a partir do seu `perfil.md`. Também tem uma linha do tempo de manchetes com filtro por categoria.
+
+O repositório guarda só manchetes, links e resumos próprios. Leia as edições completas no site do The News.
+
+## Como rodar
+
+```bash
+npm install
+npm run dev       # http://localhost:3000
+npm run build     # build de produção
+npm run lint
+```
+
+## Variáveis de ambiente
+
+- `SITE_PASSWORD` (opcional): quando definida, o site pede senha (Basic Auth). Qualquer usuário serve, a senha precisa ser igual a este valor. Sem a variável, o site é público.
+
+```bash
+SITE_PASSWORD=minha-senha npm run dev
+```
+
+## Conteúdo
+
+- `data/edicoes/`: índices leves das edições (gerados por `npm run coletar -- --semana AAAA-MM-DD`).
+- `content/coletaneas/AAAA-MM-DD.md`: uma coletânea por semana, nomeada pelo domingo que abre a semana.
+- `content/TEMPLATE-coletanea.md`: modelo das coletâneas.
+- `perfil.md`: seus interesses, que guiam a seção "Para você".
+
+A geração semanal está descrita em [ROTINA.md](./ROTINA.md).

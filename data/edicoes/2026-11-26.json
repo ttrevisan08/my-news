@@ -1,0 +1,40 @@
+{
+  "data": "2026-11-26",
+  "fonte": "the-news",
+  "titulo": "The News — 26/11/2026",
+  "link": "https://thenewscc.beehiiv.com/p/26-11-2026",
+  "categorias": [
+    "BRASIL",
+    "MUNDO",
+    "NEGÓCIOS",
+    "MEIO AMBIENTE",
+    "ECONOMIA",
+    "QUICK TAKES"
+  ],
+  "manchetes": [
+    {
+      "categoria": "BRASIL",
+      "manchete": "Os polêmicos relatórios da Polícia Federal"
+    },
+    {
+      "categoria": "MUNDO",
+      "manchete": "Como um jantar em família virou um negócio de US$ 1 trilhão"
+    },
+    {
+      "categoria": "NEGÓCIOS",
+      "manchete": "A SpaceX vai criar uma constelação de satélites"
+    },
+    {
+      "categoria": "MEIO AMBIENTE",
+      "manchete": "O Brasil ainda tem um problema chamado lixão"
+    },
+    {
+      "categoria": "ECONOMIA",
+      "manchete": "De novo isso, Trump?"
+    },
+    {
+      "categoria": "QUICK TAKES",
+      "manchete": "Quick takes"
+    }
+  ]
+}

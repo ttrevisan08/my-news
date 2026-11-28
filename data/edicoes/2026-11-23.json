@@ -1,0 +1,40 @@
+{
+  "data": "2026-11-23",
+  "fonte": "the-news",
+  "titulo": "The News — 23/11/2026",
+  "link": "https://thenewscc.beehiiv.com/p/23-11-2026",
+  "categorias": [
+    "MUNDO",
+    "BRASIL",
+    "ECONOMIA",
+    "TENDÊNCIA",
+    "ESPORTES",
+    "QUICK TAKES"
+  ],
+  "manchetes": [
+    {
+      "categoria": "MUNDO",
+      "manchete": "A reunião da COP31 poderia ter sido um e-mail?"
+    },
+    {
+      "categoria": "BRASIL",
+      "manchete": "Um tour pelas principais notícias do fim de semana"
+    },
+    {
+      "categoria": "ECONOMIA",
+      "manchete": "Quem paga a aposentadoria do vovô?"
+    },
+    {
+      "categoria": "TENDÊNCIA",
+      "manchete": "A AI pode substituir o consumidor na pesquisa de mercado?"
+    },
+    {
+      "categoria": "ESPORTES",
+      "manchete": "Flamengo campeão do Brasileirão, Galo vice do Boca Juniors e mais"
+    },
+    {
+      "categoria": "QUICK TAKES",
+      "manchete": "Quick takes"
+    }
+  ]
+}

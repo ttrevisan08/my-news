@@ -1,0 +1,45 @@
+{
+  "data": "2026-11-27",
+  "fonte": "the-news",
+  "titulo": "The News — 27/11/2026",
+  "link": "https://thenewscc.beehiiv.com/p/27-11-2026",
+  "categorias": [
+    "ABERTURA",
+    "ECONOMIA",
+    "BRASIL",
+    "MUNDO",
+    "TECNOLOGIA",
+    "EDUCAÇÃO",
+    "QUICK TAKES"
+  ],
+  "manchetes": [
+    {
+      "categoria": "ABERTURA",
+      "manchete": "bem-vindo à black das blacks"
+    },
+    {
+      "categoria": "ECONOMIA",
+      "manchete": "Quem vai comandar a Fazenda?"
+    },
+    {
+      "categoria": "BRASIL",
+      "manchete": "Um tour pelas principais notícias desta sexta"
+    },
+    {
+      "categoria": "MUNDO",
+      "manchete": "Quem manda na América Latina?"
+    },
+    {
+      "categoria": "TECNOLOGIA",
+      "manchete": "O chip do futuro está mais próximo"
+    },
+    {
+      "categoria": "EDUCAÇÃO",
+      "manchete": "Brasil bate recorde no ensino superior"
+    },
+    {
+      "categoria": "QUICK TAKES",
+      "manchete": "Quick takes"
+    }
+  ]
+}

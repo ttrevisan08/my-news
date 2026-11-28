@@ -1,0 +1,40 @@
+{
+  "data": "2026-11-24",
+  "fonte": "the-news",
+  "titulo": "The News — 24/11/2026",
+  "link": "https://thenewscc.beehiiv.com/p/24-11-2026",
+  "categorias": [
+    "BRASIL",
+    "MUNDO",
+    "SAÚDE",
+    "NEGÓCIOS",
+    "TRENDING",
+    "QUICK TAKES"
+  ],
+  "manchetes": [
+    {
+      "categoria": "BRASIL",
+      "manchete": "Dólar levanta a taça do hexa"
+    },
+    {
+      "categoria": "MUNDO",
+      "manchete": "Um tour pelas principais notícias do mundo"
+    },
+    {
+      "categoria": "SAÚDE",
+      "manchete": "Americana bate recorde com rim de porco"
+    },
+    {
+      "categoria": "NEGÓCIOS",
+      "manchete": "Huang voltou e o mercado agradeceu"
+    },
+    {
+      "categoria": "TRENDING",
+      "manchete": "O que está por trás da entrevista da Hailey Bieber no evento do NYT?"
+    },
+    {
+      "categoria": "QUICK TAKES",
+      "manchete": "Quick takes"
+    }
+  ]
+}
