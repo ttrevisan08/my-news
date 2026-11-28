@@ -13,12 +13,12 @@ export default async function Home() {
   if (!visao) {
     return (
       <div className="py-16 text-center">
-        <h1 className="font-serif text-3xl font-bold">Sua coletânea semanal de notícias</h1>
+        <h1 className="font-serif text-3xl font-bold">Seu resumo semanal de notícias</h1>
         <p className="mx-auto mt-4 max-w-md text-lg text-muted">
-          Ainda não há nenhuma coletânea por aqui. Assim que a primeira semana for gerada, você a verá nesta página.
+          Ainda não há nenhum resumo por aqui. Assim que a primeira semana for gerada, você o verá nesta página.
         </p>
-        <Link href="/edicoes" className="mt-6 inline-flex min-h-12 items-center rounded-full bg-accent px-6 font-medium text-white">
-          Ver edições
+        <Link href="/resumos" className="mt-6 inline-flex min-h-12 items-center rounded-full bg-accent px-6 font-medium text-white">
+          Ver resumos
         </Link>
       </div>
     );
@@ -54,14 +54,14 @@ export default async function Home() {
         </ul>
       </section>
 
-      <ListaColetaneas itens={todas.slice(1)} titulo="Coletâneas anteriores" />
+      <ListaColetaneas itens={todas.slice(1)} titulo="Resumos anteriores" />
 
       <p className="mt-10">
         <Link
-          href="/edicoes"
+          href="/resumos"
           className="inline-flex min-h-12 w-full items-center justify-between rounded-2xl border border-line bg-card px-4 font-medium sm:w-auto sm:gap-6"
         >
-          Ver todas as edições <span aria-hidden className="text-accent">→</span>
+          Ver todos os resumos <span aria-hidden className="text-accent">→</span>
         </Link>
       </p>
     </>

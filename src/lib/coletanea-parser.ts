@@ -69,7 +69,7 @@ export const marked = new Marked({
     heading({ tokens, depth }) {
       const html = this.parser.parseInline(tokens);
       const plano = semTags(html);
-      // Em "Por tema", o id do "###" é o slug do tópico (estável: /coletanea/<semana>#politica).
+      // Em "Por tema", o id do "###" é o slug do tópico (estável: /resumos/<semana>#politica).
       const id = (depth === 3 ? resolverTituloTopico(plano)?.topico.slug : undefined) ?? slugificar(plano);
       return `<h${depth}${id ? ` id="${id}"` : ""}>${html}</h${depth}>\n`;
     },

@@ -1,6 +1,6 @@
 # Rotina semanal
 
-Esta rotina é executada automaticamente toda semana por uma rotina do **Grok Bot** (não pelo Claude Code na nuvem). Ela gera a coletânea da semana e publica o site.
+Esta rotina é executada automaticamente toda semana por uma rotina do **Grok Bot** (não pelo Claude Code na nuvem). Ela gera a coletânea da semana e publica o site. O site expõe o resumo de cada semana em `/resumos/<domingo>`, e o arquivo de todas as semanas fica em `/resumos`.
 
 Convenção: `<domingo>` é o domingo que abre a semana, no formato `AAAA-MM-DD` (por exemplo, `2026-11-22`).
 
@@ -18,7 +18,7 @@ Convenção: `<domingo>` é o domingo que abre a semana, no formato `AAAA-MM-DD`
 
 ## Estrutura da coletânea
 
-A home e as páginas `/topicos/<slug>` leem a coletânea de forma estruturada, então o formato importa. A ordem das seções `##` é:
+A home, as páginas `/topicos/<slug>` e `/resumos/<domingo>` leem a coletânea de forma estruturada, então o formato importa. A ordem das seções `##` é:
 
 1. `## Top 5 da semana`: lista numerada; cada item começa com **título em negrito** e termina com o link da edição.
 2. `## Por tema`: um `### <Título do tópico>` por tópico, **com o título exatamente igual ao `titulo` de `src/config/topicos.ts`** (sem diferença de maiúsculas ou acentos; o slug também é aceito). Os tópicos de hoje são:
@@ -35,12 +35,13 @@ Esse é o único arquivo a editar para mudar a organização do site. Cada tópi
 
 - **Mapear uma categoria nova** a um tópico existente: acrescente o nome dela em `categorias` desse tópico.
 - **Criar um tópico novo**: acrescente um item em `TOPICOS` (a posição define a ordem dos cards, e as páginas `/topicos/<slug>` passam a existir sozinhas). Use o `titulo` dele como `###` nas coletâneas.
-- `ABERTURA` e `QUICK TAKES` são ignoradas nas páginas de tópico (`QUICK TAKES` continua visível em `/edicoes`).
+- `ABERTURA` e `QUICK TAKES` são ignoradas nas páginas de tópico (`QUICK TAKES` é simplesmente ignorada).
 - **Categorias sem mapeamento** não somem: caem no tópico "Outros assuntos", que só aparece na home quando tem conteúdo. Por isso o passo 4 olha a saída do `verificar` e mapeia as categorias novas.
 
 ## Como o site usa os dados
 
 - "Manchetes da semana" de cada tópico vêm do índice `data/edicoes/*.json` (manchete + link da edição), agrupadas por dia. A semana vai de domingo a sábado; o domingo é o nome do arquivo da coletânea.
+- A página `/resumos/<domingo>` mostra a coletânea inteira; `/resumos` lista todas as semanas, da mais recente à mais antiga. A home e os tópicos linkam para ela (`/resumos/<domingo>#<slug>`).
 - O Panorama e os destaques de cada tópico vêm de `## Por tema` na coletânea.
 - O número de "histórias" de um card é a quantidade de manchetes do índice no tópico; sem índice (Política, por exemplo), é a quantidade de itens da coletânea.
 

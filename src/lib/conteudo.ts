@@ -118,7 +118,7 @@ export async function obterSemana(semana: string): Promise<VisaoSemana | null> {
 export type TopicoDaSemana = {
   coletanea: ColetaneaResumo;
   topico: ResumoTopico;
-  /** A coletânea tem uma seção própria para o tópico (alvo da âncora em /coletanea/<semana>). */
+  /** A coletânea tem uma seção própria para o tópico (alvo da âncora em /resumos/<semana>). */
   naColetanea: boolean;
 };
 

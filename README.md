@@ -1,6 +1,10 @@
 # my news
 
-Sua coletânea semanal de notícias. O app reúne, uma vez por semana, um resumo editorial das edições do The News, com destaques, temas recorrentes e uma seção feita para você a partir do seu `perfil.md`. Também tem uma linha do tempo de manchetes com filtro por categoria.
+Seu resumo semanal de notícias. O app reúne, uma vez por semana, um resumo editorial das edições do The News, com destaques, temas recorrentes e uma seção feita para você a partir do seu `perfil.md`.
+
+- **Home (`/`)**: o Top 5 da semana e um card por tópico.
+- **Tópicos (`/topicos/<slug>`)**: panorama, histórias e manchetes da semana de cada assunto.
+- **Resumos (`/resumos`)**: o arquivo de todas as semanas; cada uma em `/resumos/AAAA-MM-DD` (o domingo que abre a semana).
 
 O repositório guarda só manchetes, links e resumos próprios. Leia as edições completas no site do The News.
 
@@ -24,7 +28,7 @@ SITE_PASSWORD=minha-senha npm run dev
 ## Conteúdo
 
 - `data/edicoes/`: índices leves das edições (gerados por `npm run coletar -- --semana AAAA-MM-DD`).
-- `content/coletaneas/AAAA-MM-DD.md`: uma coletânea por semana, nomeada pelo domingo que abre a semana.
+- `content/coletaneas/AAAA-MM-DD.md`: um resumo por semana (publicado em `/resumos/AAAA-MM-DD`), nomeada pelo domingo que abre a semana.
 - `content/TEMPLATE-coletanea.md`: modelo das coletâneas.
 - `perfil.md`: seus interesses, que guiam a seção "Para você".
 

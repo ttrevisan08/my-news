@@ -117,7 +117,7 @@ body {
   margin: 2rem 0;
 }
 
-/* Âncoras (/coletanea/<semana>#politica) não ficam escondidas sob o cabeçalho fixo */
+/* Âncoras (/resumos/<semana>#politica) não ficam escondidas sob o cabeçalho fixo */
 .prose [id] {
   scroll-margin-top: 4.5rem;
 }

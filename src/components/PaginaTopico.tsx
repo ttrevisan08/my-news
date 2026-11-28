@@ -128,10 +128,10 @@ export async function PaginaTopico({ slug, semana }: { slug: string; semana: str
       {!vazio && (
         <p className="mt-8">
           <Link
-            href={naColetanea ? `/coletanea/${alvo}#${slug}` : `/coletanea/${alvo}`}
+            href={naColetanea ? `/resumos/${alvo}#${slug}` : `/resumos/${alvo}`}
             className="inline-flex min-h-12 items-center rounded-full border border-line bg-card px-5 font-medium text-accent"
           >
-            Ver na coletânea completa →
+            Ver no resumo da semana →
           </Link>
         </p>
       )}

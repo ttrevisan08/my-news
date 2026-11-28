@@ -122,5 +122,5 @@ export const TOPICO_FALLBACK: Topico = {
   categorias: [],
 };
 
-/** Categorias do The News que não entram nas páginas de tópico (QUICK TAKES continua visível em /edicoes). */
+/** Categorias do The News que não entram nas páginas de tópico (QUICK TAKES é simplesmente ignorada). */
 export const CATEGORIAS_IGNORADAS: readonly string[] = ["ABERTURA", "QUICK TAKES"];

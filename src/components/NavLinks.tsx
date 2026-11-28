@@ -5,14 +5,11 @@ import { usePathname } from "next/navigation";
 
 type Item = { href: string; rotulo: string; ativo: (p: string) => boolean };
 
-export function NavLinks({ ultimaSemana }: { ultimaSemana: string | null }) {
+export function NavLinks() {
   const pathname = usePathname();
   const itens: Item[] = [
     { href: "/", rotulo: "Início", ativo: (p) => p === "/" || p.startsWith("/topicos") },
-    ...(ultimaSemana
-      ? [{ href: `/coletanea/${ultimaSemana}`, rotulo: "Coletânea", ativo: (p: string) => p.startsWith("/coletanea") }]
-      : []),
-    { href: "/edicoes", rotulo: "Edições", ativo: (p) => p.startsWith("/edicoes") },
+    { href: "/resumos", rotulo: "Resumos", ativo: (p) => p.startsWith("/resumos") },
   ];
   return (
     <nav aria-label="Principal" className="flex">

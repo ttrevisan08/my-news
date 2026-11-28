@@ -10,10 +10,10 @@ export function DestaquesSemana({ itens, semana }: { itens: ItemTop[]; semana: s
           Destaques da semana
         </h2>
         <Link
-          href={`/coletanea/${semana}`}
+          href={`/resumos/${semana}`}
           className="inline-flex min-h-11 shrink-0 items-center text-[15px] font-medium text-accent underline-offset-4 hover:underline"
         >
-          Ler a coletânea completa →
+          Ler o resumo completo →
         </Link>
       </div>
       <ol
