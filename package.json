@@ -7,7 +7,8 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
-    "coletar": "tsx scripts/coletar.ts"
+    "coletar": "tsx scripts/coletar.ts",
+    "verificar": "tsx scripts/verificar-coletanea.ts"
   },
   "dependencies": {
     "cheerio": "^1.2.0",

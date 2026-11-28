@@ -30,3 +30,15 @@ export function nomeCategoria(c: string): string {
   const t = c.toLowerCase();
   return t.charAt(0).toUpperCase() + t.slice(1);
 }
+
+/** "27/11" a partir de "2026-11-27" */
+export function dataCurta(iso: string): string {
+  return `${iso.slice(8, 10)}/${iso.slice(5, 7)}`;
+}
+
+/** Soma dias a uma data ISO (AAAA-MM-DD). */
+export function somarDias(iso: string, n: number): string {
+  const d = base(iso);
+  d.setUTCDate(d.getUTCDate() + n);
+  return d.toISOString().slice(0, 10);
+}

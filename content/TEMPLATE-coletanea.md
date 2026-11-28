@@ -18,7 +18,8 @@ DIRETRIZES DE ESCRITA (pode apagar este comentário ao gerar a coletânea)
 - Use só o que está em .cache/thenews/*.json; não invente fatos, números ou fontes.
 - "Para você" segue o perfil.md: priorize os interesses principais e ignore o que está em "Pouco relevante".
 - Preencha o frontmatter: semana = domingo que abre a semana (AAAA-MM-DD); edicoes = número de edições usadas.
-- Mantenha as seções, os títulos e a ordem exatamente como abaixo.
+- Mantenha as seções, os títulos e a ordem exatamente como abaixo. Os "###" de "Por tema" seguem src/config/topicos.ts.
+- Depois de escrever, rode `npm run verificar -- content/coletaneas/<domingo>.md` e corrija o que ele apontar.
 -->
 
 
@@ -32,25 +33,81 @@ DIRETRIZES DE ESCRITA (pode apagar este comentário ao gerar a coletânea)
 
 ## Por tema
 
-### Economia e mercado
+<!--
+Um "###" por tópico, com o título EXATAMENTE igual ao `titulo` de src/config/topicos.ts
+(Geopolítica e mundo, Tecnologia e IA, Brasil, Política, Economia e mercado, Negócios, Saúde e ciência,
+Clima e meio ambiente, Educação, Esportes, Cultura e curiosidades, Outros assuntos). Siga a ordem desses tópicos.
+Estrutura de cada tópico:
+  1. Um parágrafo de PANORAMA (1 a 3 frases, com as suas palavras): o contexto, por que o assunto importou na semana.
+  2. Uma lista com as principais histórias. Cada item: **título curto em negrito.** + resumo de 1 a 2 frases + link(s) da edição.
+Omita os tópicos sem notícia na semana. Notícia de categoria sem tópico próprio vai em "### Outros assuntos".
+-->
 
-- Resumo curto. ([edição de DD/MM](https://link-da-edicao))
+### Geopolítica e mundo
 
-### Política
+Panorama em 1 a 3 frases: o que dominou o assunto nesta semana e por que importa.
 
-- Resumo curto. ([edição de DD/MM](https://link-da-edicao))
+- **Título curto do item.** Resumo de 1 a 2 frases. ([edição de DD/MM](https://link-da-edicao))
 
 ### Tecnologia e IA
 
-- Resumo curto. ([edição de DD/MM](https://link-da-edicao))
+Panorama em 1 a 3 frases.
 
-### Mundo
+- **Título curto do item.** Resumo de 1 a 2 frases. ([edição de DD/MM](https://link-da-edicao))
 
-- Resumo curto. ([edição de DD/MM](https://link-da-edicao))
+### Brasil
+
+Panorama em 1 a 3 frases.
+
+- **Título curto do item.** Resumo de 1 a 2 frases. ([edição de DD/MM](https://link-da-edicao))
+
+### Política
+
+Panorama em 1 a 3 frases.
+
+- **Título curto do item.** Resumo de 1 a 2 frases. ([edição de DD/MM](https://link-da-edicao))
+
+### Economia e mercado
+
+Panorama em 1 a 3 frases.
+
+- **Título curto do item.** Resumo de 1 a 2 frases. ([edição de DD/MM](https://link-da-edicao))
 
 ### Negócios
 
-- Resumo curto. ([edição de DD/MM](https://link-da-edicao))
+Panorama em 1 a 3 frases.
+
+- **Título curto do item.** Resumo de 1 a 2 frases. ([edição de DD/MM](https://link-da-edicao))
+
+### Saúde e ciência
+
+Panorama em 1 a 3 frases.
+
+- **Título curto do item.** Resumo de 1 a 2 frases. ([edição de DD/MM](https://link-da-edicao))
+
+### Clima e meio ambiente
+
+Panorama em 1 a 3 frases.
+
+- **Título curto do item.** Resumo de 1 a 2 frases. ([edição de DD/MM](https://link-da-edicao))
+
+### Educação
+
+Panorama em 1 a 3 frases.
+
+- **Título curto do item.** Resumo de 1 a 2 frases. ([edição de DD/MM](https://link-da-edicao))
+
+### Esportes
+
+Panorama em 1 a 3 frases.
+
+- **Título curto do item.** Resumo de 1 a 2 frases. ([edição de DD/MM](https://link-da-edicao))
+
+### Cultura e curiosidades
+
+Panorama em 1 a 3 frases.
+
+- **Título curto do item.** Resumo de 1 a 2 frases. ([edição de DD/MM](https://link-da-edicao))
 
 ## Temas recorrentes
 

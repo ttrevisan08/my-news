@@ -116,3 +116,40 @@ body {
   border-top: 1px solid var(--line);
   margin: 2rem 0;
 }
+
+/* Âncoras (/coletanea/<semana>#politica) não ficam escondidas sob o cabeçalho fixo */
+.prose [id] {
+  scroll-margin-top: 4.5rem;
+}
+
+/* Cor de destaque por tópico: --t-claro e --t-escuro vêm de src/config/topicos.ts (inline style) */
+.topico {
+  --tc: var(--t-claro);
+}
+@media (prefers-color-scheme: dark) {
+  .topico {
+    --tc: var(--t-escuro);
+  }
+}
+.topico-cor {
+  color: var(--tc);
+}
+.topico-fundo {
+  background: color-mix(in srgb, var(--tc) 14%, transparent);
+}
+.topico-borda {
+  border-left: 4px solid var(--tc);
+}
+.topico-link {
+  transition: background-color 0.15s, border-color 0.15s;
+}
+@media (hover: hover) {
+  .topico-link:hover {
+    background: color-mix(in srgb, var(--tc) 7%, var(--card));
+    border-color: color-mix(in srgb, var(--tc) 45%, var(--line));
+    border-left-color: var(--tc);
+  }
+}
+.topico-link:active {
+  background: color-mix(in srgb, var(--tc) 12%, var(--card));
+}

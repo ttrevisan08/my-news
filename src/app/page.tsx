@@ -1,13 +1,16 @@
 import Link from "next/link";
-import { ArtigoColetanea } from "@/components/ArtigoColetanea";
+import { CartaoTopico } from "@/components/CartaoTopico";
+import { DestaquesSemana } from "@/components/DestaquesSemana";
 import { ListaColetaneas } from "@/components/ListaColetaneas";
-import { listarColetaneas, obterColetanea } from "@/lib/conteudo";
+import { listarColetaneas, obterSemana } from "@/lib/conteudo";
+import { periodoSemana } from "@/lib/formatar";
+import { topicoPorSlug } from "@/lib/topicos";
 
 export default async function Home() {
   const todas = await listarColetaneas();
-  const ultima = todas[0] ? await obterColetanea(todas[0].semana) : null;
+  const visao = todas[0] ? await obterSemana(todas[0].semana) : null;
 
-  if (!ultima) {
+  if (!visao) {
     return (
       <div className="py-16 text-center">
         <h1 className="font-serif text-3xl font-bold">Sua coletânea semanal de notícias</h1>
@@ -21,10 +24,46 @@ export default async function Home() {
     );
   }
 
+  const { coletanea, top5, topicos } = visao;
   return (
     <>
-      <ArtigoColetanea c={ultima} />
+      <header>
+        <p className="text-sm font-medium uppercase tracking-wider text-accent">Semana de {periodoSemana(coletanea.semana)}</p>
+        <h1 className="mt-2 font-serif text-3xl font-bold leading-tight tracking-tight sm:text-4xl">{coletanea.titulo}</h1>
+        {coletanea.resumo && <p className="mt-3 text-lg leading-snug text-muted">{coletanea.resumo}</p>}
+      </header>
+
+      <DestaquesSemana itens={top5} semana={coletanea.semana} />
+
+      <section aria-labelledby="assuntos" className="mt-10">
+        <h2 id="assuntos" className="font-serif text-2xl font-bold">
+          Por assunto
+        </h2>
+        <p className="mt-1 text-muted">Escolha um tema para ver o que aconteceu nele durante a semana.</p>
+        <ul className="mt-4 grid gap-3 sm:grid-cols-2">
+          {topicos.map((resumo) => {
+            const topico = topicoPorSlug(resumo.slug);
+            return topico ? (
+              <li key={resumo.slug} className="flex">
+                <div className="flex-1 [&>a]:h-full">
+                  <CartaoTopico topico={topico} resumo={resumo} />
+                </div>
+              </li>
+            ) : null;
+          })}
+        </ul>
+      </section>
+
       <ListaColetaneas itens={todas.slice(1)} titulo="Coletâneas anteriores" />
+
+      <p className="mt-10">
+        <Link
+          href="/edicoes"
+          className="inline-flex min-h-12 w-full items-center justify-between rounded-2xl border border-line bg-card px-4 font-medium sm:w-auto sm:gap-6"
+        >
+          Ver todas as edições <span aria-hidden className="text-accent">→</span>
+        </Link>
+      </p>
     </>
   );
 }

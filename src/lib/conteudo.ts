@@ -4,7 +4,8 @@ import { readdir, readFile } from "node:fs/promises";
 import path from "node:path";
 import { cacheLife } from "next/cache";
 import matter from "gray-matter";
-import { Marked } from "marked";
+import { parseColetanea, renderizar, type ItemTop } from "./coletanea-parser";
+import { edicoesDaSemana, montarTopicos, temConteudo, type ResumoTopico } from "./semana";
 
 export type Manchete = { categoria: string; manchete: string };
 
@@ -31,17 +32,6 @@ export type Coletanea = ColetaneaResumo & { html: string };
 const DIR_COLETANEAS = path.join(process.cwd(), "content", "coletaneas");
 const DIR_EDICOES = path.join(process.cwd(), "data", "edicoes");
 const ISO = /^\d{4}-\d{2}-\d{2}$/;
-
-// Links externos abrem em nova aba; o conteúdo vem do próprio repositório.
-const marked = new Marked({
-  renderer: {
-    link({ href, title, tokens }) {
-      const texto = this.parser.parseInline(tokens);
-      const t = title ? ` title="${title}"` : "";
-      return `<a href="${href}"${t} target="_blank" rel="noopener noreferrer">${texto}</a>`;
-    },
-  },
-});
 
 async function arquivos(dir: string, ext: string): Promise<string[]> {
   try {
@@ -81,7 +71,7 @@ export async function obterColetanea(semana: string): Promise<Coletanea | null> 
   try {
     const bruto = await readFile(path.join(DIR_COLETANEAS, `${semana}.md`), "utf8");
     const { data, content } = matter(bruto);
-    return { ...meta(semana, data), html: await marked.parse(content) };
+    return { ...meta(semana, data), html: renderizar(content) };
   } catch {
     return null;
   }
@@ -93,4 +83,62 @@ export async function listarEdicoes(): Promise<Edicao[]> {
   return Promise.all(
     nomes.map(async (nome) => JSON.parse(await readFile(path.join(DIR_EDICOES, nome), "utf8")) as Edicao),
   );
+}
+
+export type VisaoSemana = {
+  coletanea: ColetaneaResumo;
+  top5: ItemTop[];
+  /** Tópicos com conteúdo na semana, na ordem do config. */
+  topicos: ResumoTopico[];
+};
+
+type Carregada = { coletanea: ColetaneaResumo; top5: ItemTop[]; todos: ResumoTopico[] };
+
+async function carregar(semana: string): Promise<Carregada | null> {
+  if (!ISO.test(semana)) return null;
+  let bruto: string;
+  try {
+    bruto = await readFile(path.join(DIR_COLETANEAS, `${semana}.md`), "utf8");
+  } catch {
+    return null;
+  }
+  const { data, content } = matter(bruto);
+  const estrutura = parseColetanea(content);
+  const edicoes = edicoesDaSemana(await listarEdicoes(), semana);
+  return { coletanea: meta(semana, data), top5: estrutura.top5, todos: montarTopicos(estrutura, edicoes) };
+}
+
+/** Destaques e tópicos de uma semana (home e páginas de tópico). */
+export async function obterSemana(semana: string): Promise<VisaoSemana | null> {
+  cacheLife("max");
+  const c = await carregar(semana);
+  return c ? { coletanea: c.coletanea, top5: c.top5, topicos: c.todos.filter(temConteudo) } : null;
+}
+
+export type TopicoDaSemana = {
+  coletanea: ColetaneaResumo;
+  topico: ResumoTopico;
+  /** A coletânea tem uma seção própria para o tópico (alvo da âncora em /coletanea/<semana>). */
+  naColetanea: boolean;
+};
+
+export async function obterTopicoDaSemana(slug: string, semana: string): Promise<TopicoDaSemana | null> {
+  cacheLife("max");
+  const c = await carregar(semana);
+  const topico = c?.todos.find((t) => t.slug === slug);
+  if (!c || !topico) return null;
+  return { coletanea: c.coletanea, topico, naColetanea: topico.panorama !== null || topico.itens.length > 0 };
+}
+
+export type SemanaDoTopico = { semana: string; titulo: string; historias: number };
+
+/** Semanas (mais recente primeiro) em que o tópico teve conteúdo. */
+export async function listarSemanasDoTopico(slug: string): Promise<SemanaDoTopico[]> {
+  cacheLife("max");
+  const nomes = await arquivos(DIR_COLETANEAS, ".md");
+  const semanas = await Promise.all(nomes.map((n) => carregar(n.slice(0, 10))));
+  return semanas.flatMap((c) => {
+    const t = c?.todos.find((x) => x.slug === slug);
+    return c && t && temConteudo(t) ? [{ semana: c.coletanea.semana, titulo: c.coletanea.titulo, historias: t.historias }] : [];
+  });
 }

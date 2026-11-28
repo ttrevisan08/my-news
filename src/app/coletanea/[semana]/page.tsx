@@ -22,7 +22,7 @@ export default async function PaginaColetanea({ params }: PageProps<"/coletanea/
   return (
     <>
       <Link href="/" className="mb-6 inline-flex min-h-11 items-center text-[15px] text-muted">
-        ← Coletânea mais recente
+        ← Início
       </Link>
       <ArtigoColetanea c={c} />
     </>
