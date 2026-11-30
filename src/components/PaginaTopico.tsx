@@ -1,9 +1,13 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { listarColetaneas, listarSemanasDoTopico, obterSemana, obterTopicoDaSemana } from "@/lib/conteudo";
-import { dataCurta, diaCurto, periodoSemana } from "@/lib/formatar";
+import { diaCurto, periodoSemana } from "@/lib/formatar";
+import { diasSemDestaque } from "@/lib/semana";
+import type { ItemIndice } from "@/lib/coletanea-parser";
 import { topicoPorSlug } from "@/lib/topicos";
 import { estiloTopico } from "./estiloTopico";
+import { HistoriasTopico } from "./HistoriasTopico";
+import { Indice } from "./Indice";
 
 /** Visão de um tópico em uma semana. `semana` null = coletânea mais recente. */
 export async function PaginaTopico({ slug, semana }: { slug: string; semana: string | null }) {
@@ -48,7 +52,14 @@ export async function PaginaTopico({ slug, semana }: { slug: string; semana: str
   const anterior = vizinho(i - 1);
   const proximo = vizinho(i + 1);
   const outrasSemanas = semanas.filter((s) => s.semana !== alvo);
-  const temManchetes = resumo.dias.length > 0;
+  const indice: ItemIndice[] = [
+    ...(resumo.panorama ? [{ id: "panorama", rotulo: "Panorama" }] : []),
+    ...(resumo.itens.length ? [{ id: "destaques-topico", rotulo: "Destaques" }] : []),
+    ...diasSemDestaque(resumo).map((d) => {
+      const t = diaCurto(d.data);
+      return { id: `dia-${d.data}`, rotulo: t.charAt(0).toUpperCase() + t.slice(1) };
+    }),
+  ];
   const vazio = resumo.historias === 0 && !resumo.panorama;
 
   return (
@@ -75,72 +86,22 @@ export async function PaginaTopico({ slug, semana }: { slug: string; semana: str
 
       {vazio && <p className="mt-8 text-muted">Nenhuma notícia deste tema nesta semana.</p>}
 
-      <div className={temManchetes ? "lg:grid lg:grid-cols-[minmax(0,1fr)_21rem] lg:grid-rows-[auto_1fr] lg:items-start lg:gap-x-12 xl:grid-cols-[minmax(0,1fr)_24rem]" : "max-w-3xl"}>
-      <div className="min-w-0 lg:col-start-1 lg:row-start-1">
-      {resumo.panorama && (
-        <section aria-labelledby="panorama" className="mt-8">
-          <h2 id="panorama" className="font-serif text-2xl font-bold">
-            Panorama
-          </h2>
-          <div className="prose mt-2" dangerouslySetInnerHTML={{ __html: resumo.panorama }} />
-        </section>
-      )}
+      <div className={`pb-20 lg:pb-0 ${indice.length >= 3 ? "lg:mt-2 lg:grid lg:grid-cols-[14rem_minmax(0,1fr)] lg:gap-12" : ""}`}>
+        {indice.length >= 3 && <Indice itens={indice} titulo="Neste tópico" rotuloAria={`Índice de ${topico.titulo}`} />}
+        <div className="min-w-0 max-w-3xl">
+          <HistoriasTopico resumo={resumo} titulos />
 
-      {resumo.itens.length > 0 && (
-        <section aria-labelledby="destaques-topico" className="mt-8">
-          <h2 id="destaques-topico" className="font-serif text-2xl font-bold">
-            Destaques
-          </h2>
-          <ul className="mt-3 space-y-3">
-            {resumo.itens.map((item, k) => (
-              <li key={k} className="prose rounded-2xl border border-line bg-card p-4 text-[16px] leading-relaxed" dangerouslySetInnerHTML={{ __html: item.html }} />
-            ))}
-          </ul>
-        </section>
-      )}
-
-      </div>
-
-      {resumo.dias.length > 0 && (
-        <section aria-labelledby="manchetes" className="mt-10 min-w-0 lg:col-start-2 lg:row-span-2 lg:row-start-1 lg:mt-8 lg:rounded-2xl lg:border lg:border-line lg:bg-card lg:p-5">
-          <h2 id="manchetes" className="font-serif text-2xl font-bold">
-            Manchetes da semana
-          </h2>
-          {resumo.dias.map((d) => (
-            <div key={d.data} className="mt-5">
-              <h3 className="text-sm font-semibold uppercase tracking-wider text-muted first-letter:uppercase">{diaCurto(d.data)}</h3>
-              <ul className="mt-1 divide-y divide-line">
-                {d.manchetes.map((m, k) => (
-                  <li key={k}>
-                    <a
-                      href={d.link}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="block min-h-11 py-3 active:opacity-70"
-                      aria-label={`${m.manchete} — edição de ${dataCurta(d.data)}`}
-                    >
-                      <span className="block text-[17px] leading-snug">{m.manchete}</span>
-                      <span className="topico-cor mt-0.5 block text-sm font-medium">edição de {dataCurta(d.data)} ↗</span>
-                    </a>
-                  </li>
-                ))}
-              </ul>
-            </div>
-          ))}
-        </section>
-      )}
-
-      {!vazio && (
-        <p className="mt-8 lg:col-start-1 lg:row-start-2">
-          <Link
-            href={naColetanea ? `/resumos/${alvo}#${slug}` : `/resumos/${alvo}`}
-            className="inline-flex min-h-12 items-center rounded-full border border-line bg-card px-5 font-medium text-accent transition-colors hover:border-accent"
-          >
-            Ver no resumo da semana →
-          </Link>
-        </p>
-      )}
-
+          {!vazio && (
+            <p className="mt-10">
+              <Link
+                href={naColetanea ? `/resumos/${alvo}#${slug}` : `/resumos/${alvo}`}
+                className="inline-flex min-h-12 items-center rounded-full border border-line bg-card px-5 font-medium text-accent transition-colors hover:border-accent"
+              >
+                Ver no resumo da semana →
+              </Link>
+            </p>
+          )}
+        </div>
       </div>
 
       {(anterior || proximo) && (

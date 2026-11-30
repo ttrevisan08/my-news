@@ -53,10 +53,21 @@ async function main() {
         titulo: ed.titulo,
         link: ed.link,
         categorias: [...new Set(secoesIdx.map((s) => s.categoria))],
-        manchetes: secoesIdx.map((s) => ({ categoria: s.categoria, manchete: s.manchete })),
+        // Exceção consciente: o corpo da história (explicação) e as imagens/créditos vão para o índice,
+        // porque o .cache não existe em produção. ABERTURA e QUICK TAKES ficam só com a manchete.
+        manchetes: secoesIdx.map((s) => {
+          const leve = /^(ABERTURA|QUICK TAKES)$/i.test(s.categoria);
+          return {
+            categoria: s.categoria,
+            manchete: s.manchete,
+            imagens: leve ? [] : s.imagens,
+            texto: leve ? "" : s.texto,
+          };
+        }),
       };
       await writeFile(path.join(idx, `${data}.json`), JSON.stringify(light, null, 2));
-      console.log(`${data}: ${ed.secoes.length} seções — ${light.categorias.join(", ")}`);
+      const comImg = light.manchetes.filter((m) => m.imagens.length).length;
+      console.log(`${data}: ${ed.secoes.length} seções, ${comImg} com imagem — ${light.categorias.join(", ")}`);
     } catch (e) {
       console.error(`${data}: erro — ${(e as Error).message}`);
     }

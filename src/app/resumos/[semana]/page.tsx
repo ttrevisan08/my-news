@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArtigoColetanea } from "@/components/ArtigoColetanea";
-import { IndiceSemana } from "@/components/IndiceSemana";
+import { Indice } from "@/components/Indice";
 import { NavegacaoSemanas } from "@/components/NavegacaoSemanas";
-import { listarColetaneas, obterColetanea } from "@/lib/conteudo";
+import { listarColetaneas, obterColetanea, obterResumoSemana } from "@/lib/conteudo";
 
 export async function generateStaticParams() {
   const semanas = (await listarColetaneas()).map((c) => ({ semana: c.semana }));
@@ -21,8 +21,8 @@ export async function generateMetadata({ params }: PageProps<"/resumos/[semana]"
 
 export default async function PaginaResumo({ params }: PageProps<"/resumos/[semana]">) {
   const { semana } = await params;
-  const c = await obterColetanea(semana);
-  if (!c) notFound();
+  const r = await obterResumoSemana(semana);
+  if (!r) notFound();
   const todas = await listarColetaneas();
   const i = todas.findIndex((x) => x.semana === semana);
   const proxima = i > 0 ? todas[i - 1] : null;
@@ -32,10 +32,11 @@ export default async function PaginaResumo({ params }: PageProps<"/resumos/[sema
       <Link href="/resumos" className="mb-6 inline-flex min-h-11 items-center rounded-lg text-[15px] text-muted hover:text-fg">
         ← Resumos
       </Link>
-      <div className="lg:grid lg:grid-cols-[14rem_minmax(0,1fr)] lg:gap-12">
-        <IndiceSemana itens={c.indice} />
+      {/* Uma única célula de grid para o índice: ela estica até a altura do artigo e dá curso ao sticky. */}
+      <div className="pb-20 lg:grid lg:grid-cols-[14rem_minmax(0,1fr)] lg:gap-12 lg:pb-0">
+        <Indice itens={r.indice} titulo="Nesta semana" rotuloAria="Índice desta semana" />
         <div className="min-w-0 max-w-3xl">
-          <ArtigoColetanea c={c} />
+          <ArtigoColetanea r={r} />
           <NavegacaoSemanas anterior={anterior} proxima={proxima} />
         </div>
       </div>

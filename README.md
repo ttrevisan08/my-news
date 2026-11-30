@@ -27,7 +27,7 @@ SITE_PASSWORD=minha-senha npm run dev
 
 ## Conteúdo
 
-- `data/edicoes/`: índices leves das edições (gerados por `npm run coletar -- --semana AAAA-MM-DD`).
+- `data/edicoes/`: índices das edições (gerados por `npm run coletar -- --semana AAAA-MM-DD`): manchetes, imagens (URL + crédito) e o texto de cada história, usados nos cartões do site.
 - `content/coletaneas/AAAA-MM-DD.md`: um resumo por semana (publicado em `/resumos/AAAA-MM-DD`), nomeada pelo domingo que abre a semana.
 - `content/TEMPLATE-coletanea.md`: modelo das coletâneas.
 - `perfil.md`: seus interesses, que guiam a seção "Para você".

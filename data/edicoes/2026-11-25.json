@@ -14,27 +14,59 @@
   "manchetes": [
     {
       "categoria": "BRASIL",
-      "manchete": "Um giro pelas notícias mais relevantes desta quarta"
+      "manchete": "Um giro pelas notícias mais relevantes desta quarta",
+      "imagens": [
+        {
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/8e9fe4b2-5891-4dfa-82be-4cb161a971be/image.png?t=1795550563",
+          "credito": "Imagem: Marcelo Camargo | Agência Brasil"
+        }
+      ],
+      "texto": "Dividendo abaixo da meta. A tributação de dividendos, em vigor desde este ano, rendeu R$ 6,36 bilhões de janeiro a outubro. No início, o governo previa arrecadar R$ 28 bilhões, número que não será mais alcançado. Até dezembro, a Receita espera chegar a R$ 10,5 bilhões.\n\nCaneta sem borracha. Lula sancionou sem vetos o pacote de ajuste fiscal, poucas horas depois de a Câmara concluir a votação. Pelas projeções da equipe econômica, as medidas devem aliviar as contas de 2027 entre R$ 45,1 bilhões e R$ 56,1 bilhões.\n\nEsplanada com line-up. A posse de Lula, em 5 de janeiro, deve ter atrações internacionais como Bad Bunny e Roger Waters, que já teriam acertado participação. O formato repete o Festival do Futuro de 2023, e o governo do DF espera cerca de 1 milhão de pessoas. Já Milei não será convidado, segundo auxiliares de Lula.\n\nMais um capítulo. Nunes Marques vai relatar o pedido de Vorcaro para tirar a investigação do caso Master da presidência do STF. A defesa contesta a decisão de Edson Fachin de reunir o material no próprio gabinete. Em setembro, Nunes Marques tinha se declarado impedido num julgamento ligado ao caso.\n\nSticker com efeito sonoro. O WhatsApp começou a liberar figurinhas com som, que logo viraram um dos assuntos mais comentados do X. Para ouvir, é só tocar no ícone no canto do sticker. Junto com a novidade, o agendamento de mensagens começou a chegar aos poucos para alguns usuários no Brasil."
     },
     {
       "categoria": "MUNDO",
-      "manchete": "Dobradinha de ataques hackers: CIA e Tesouro Americano"
+      "manchete": "Dobradinha de ataques hackers: CIA e Tesouro Americano",
+      "imagens": [],
+      "texto": "Caça ao tesouro versão “era da AI”. No início da madrugada, o Departamento do Tesouro dos Estados Unidos confirmou um ataque cibernético, que deixou vários sistemas offline após hackers obterem acesso não autorizado.\n\nIronicamente, o ataque foi ao FinCEN, o órgão do Tesouro responsável por rastrear lavagem de dinheiro e financiamento do terrorismo.\n\nO mais impressionante é que, um pouco antes, a CIA tinha sofrido um ataque que atingiu sistemas de inteligência não classificados do órgão.\n\nOs dois eventos se somam à onda crescente de ataques cibernéticos que diferentes agências do governo dos Estados Unidos têm sofrido."
     },
     {
       "categoria": "SAÚDE",
-      "manchete": "O Brasil vai testar uma vacina contra o câncer"
+      "manchete": "O Brasil vai testar uma vacina contra o câncer",
+      "imagens": [
+        {
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/180f6c0b-6642-4b5c-abbb-9108037331a2/image__5435___1_.png?t=1795574545",
+          "credito": "Imagem: João Risi | MS"
+        }
+      ],
+      "texto": "O Zé Gotinha vai ganhar uma nova aliada… O ministro da Saúde, Alexandre Padilha, anunciou que o Brasil vai começar a testar em pacientes uma vacina terapêutica contra o câncer em 2027, em parceria com a Universidade de Oxford.\n\nO que é uma vacina “terapêutica”? Diferente das vacinas tradicionais, feitas para prevenção, ela é aplicada em quem já tem a doença. Na prática, ela treina o sistema imunológico para reconhecer e destruir as células do tumor.\n\nDo lado brasileiro, a Fiocruz já atua no desenvolvimento com hospitais do SUS. Além disso, desde abril, uma lei garante prioridade para pesquisa, registro e incorporação gratuita de vacinas contra o câncer e outros tratamentos inovadores no SUS.\n\nA ideia é avaliar a tecnologia em pacientes brasileiros e adaptá-la à realidade do país. O teste chega por aqui depois de bons resultados de vacinas do tipo lá fora…\n\nContra câncer de pele: Vacina personalizada, da Moderna e da MSD, que, somada à imunoterapia, reduziu em 42% o risco de morte ou retorno do melanoma em estudo de Fase 3.\n\nContra um tipo de leucemia: Vacina \"pronta para uso\", que ensina o sistema imune a atacar as células cancerígenas e que reduziu em 41% o risco de morte em estudo de Fase 3\n\nPor enquanto, o Brasil só está na largada. Os testes começam em 2027 e ainda não garantem eficácia. Mas, com resultados promissores lá fora, a expectativa é que a ciência brasileira não fique só assistindo.\n\nSe você é do setor de saúde ou gosta de acompanhar notícias do assunto, vai gostar dessa newsletter aqui."
     },
     {
       "categoria": "TECH",
-      "manchete": "A batalha dos tech advogados vai começar"
+      "manchete": "A batalha dos tech advogados vai começar",
+      "imagens": [
+        {
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/109b2a3f-1a71-4071-ae68-63580b8d7e0c/image__5437___1_.png?t=1795574913",
+          "credito": "Imagem: Harvey | X"
+        }
+      ],
+      "texto": "Na disputa de gente grande no mundo jurídico, a Harvey pediu direito de palavra por aqui: a legaltech americana anunciou que vai expandir para o Brasil. Hoje, quem domina o segmento por aqui é a brasileira Enter.\n\nAs duas empresas são AIs específicas para atividades de advogados, como escrita e revisão de documentos jurídicos.\n\n🇺🇸 Harvey: Em setembro, a companhia captou US$ 550 milhões, sendo avaliada em US$ 15,5 bilhões. Atualmente, mais de 200 mil advogados utilizam os serviços. A marca já patrocina eventos como o US Open, para ter uma ideia.\n\n🇧🇷 Enter: Em maio, captou mais de US$ 100 milhões e atingiu um valuation de US$ 1,2 bilhão, virando o primeiro unicórnio de AI da América Latina. É utilizada pelo jurídico de 45 grandes empresas, como Nubank e Mercado Livre.\n\nO que está por trás? Tecnologia aplicada ao setor jurídico tem uma baita oportunidade no Brasil. Os 75 milhões de processos pendentes no país são um bom indício dessa oportunidade — e a vinda de uma gringa para cá só confirma isso.\n\nNo fim das contas, a chegada da Harvey coloca o Brasil no centro desse desenvolvimento tech no setor. Como cereja do bolo, a competição entre os dois players deve dar um boost — e adicionar uma pimenta — nesse avanço."
     },
     {
       "categoria": "ECONOMIA",
-      "manchete": "A Estônia quer empreendedores brasileiros"
+      "manchete": "A Estônia quer empreendedores brasileiros",
+      "imagens": [
+        {
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/87830646-0e12-4c62-84e6-d415accbd44f/image.png?t=1795575214",
+          "credito": "Imagem: E-RESIDENTE | Reprodução"
+        }
+      ],
+      "texto": "Nunca foi tão fácil ter um pé na Europa sem sair do Brasil. A Embaixada da Estônia em Brasília vai emitir cartões de residência virtual no começo do ano que vem, com retirada na capital. Antes, era preciso viajar até a Europa para conseguir o documento.\n\nQue documento é esse? Ele basicamente serve para que estrangeiros abram empresas em poucas horas na Estônia sem precisar viajar para o país. O pedido é feito de forma totalmente online. A ideia por trás é simples:\n\nPor um lado, o governo estoniano permite que o empreendedor se conecte com o mercado europeu sem sair de casa — abrindo novos mercados e dando mais credibilidade para a empresa.\n\nPor outro lado, o empresário ajuda a movimentar a economia estoniana com os serviços da empresa e pagando impostos.\n\nO Brasil lidera o interesse na América Latina, com alta de 25% nos pedidos no ano passado, e soma +1,7 mil residentes virtuais, responsáveis por 550 negócios. Ao todo, as mais de mil empresas latinas faturaram € 205 milhões nos últimos dois anos."
     },
     {
       "categoria": "QUICK TAKES",
-      "manchete": "Quick takes"
+      "manchete": "Quick takes",
+      "imagens": [],
+      "texto": ""
     }
   ]
 }

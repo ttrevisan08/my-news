@@ -4,10 +4,15 @@ import { readdir, readFile } from "node:fs/promises";
 import path from "node:path";
 import { cacheLife } from "next/cache";
 import matter from "gray-matter";
-import { indiceColetanea, parseColetanea, renderizar, type ItemIndice, type ItemTop } from "./coletanea-parser";
-import { edicoesDaSemana, montarTopicos, temConteudo, type ResumoTopico } from "./semana";
+import { indiceColetanea, parseColetanea, renderizar, type ItemIndice, type ItemTop, type SecaoGenerica } from "./coletanea-parser";
+import { casarItens, type Historia } from "./casar";
+import { edicoesDaSemana, historiasDaSemana, montarTopicos, temConteudo, type ResumoTopico } from "./semana";
+import { normalizar, slugificar, topicoPorSlug } from "./topicos";
 
-export type Manchete = { categoria: string; manchete: string };
+export type ImagemHistoria = { url: string; alt?: string; credito?: string };
+
+/** Uma história do índice: `imagens` e `texto` podem faltar em arquivos antigos. */
+export type Manchete = { categoria: string; manchete: string; imagens?: ImagemHistoria[]; texto?: string };
 
 export type Edicao = {
   data: string;
@@ -81,8 +86,56 @@ export async function listarEdicoes(): Promise<Edicao[]> {
   cacheLife("max");
   const nomes = await arquivos(DIR_EDICOES, ".json");
   return Promise.all(
-    nomes.map(async (nome) => JSON.parse(await readFile(path.join(DIR_EDICOES, nome), "utf8")) as Edicao),
+    nomes.map(async (nome) => {
+      const e = JSON.parse(await readFile(path.join(DIR_EDICOES, nome), "utf8")) as Edicao;
+      // arquivos antigos não têm imagens/texto: normaliza para não quebrar a UI
+      return { ...e, manchetes: e.manchetes.map((m) => ({ ...m, imagens: m.imagens ?? [], texto: m.texto ?? "" })) };
+    }),
   );
+}
+
+export type ItemTopComHistoria = ItemTop & { historia: Historia | null };
+
+export type ResumoSemanaCompleto = {
+  coletanea: ColetaneaResumo;
+  tituloTop: string;
+  top5: ItemTopComHistoria[];
+  tituloPorTema: string;
+  /** Tópicos com conteúdo, na ordem do config. */
+  topicos: ResumoTopico[];
+  /** Demais seções "##" (Temas recorrentes, Para você...). */
+  secoes: SecaoGenerica[];
+  indice: ItemIndice[];
+};
+
+/** Semana estruturada para /resumos/<semana>: coletânea + histórias do índice (imagens e explicações). */
+export async function obterResumoSemana(semana: string): Promise<ResumoSemanaCompleto | null> {
+  cacheLife("max");
+  const c = await carregar(semana);
+  if (!c) return null;
+  const { content } = matter(await readFile(path.join(DIR_COLETANEAS, `${semana}.md`), "utf8"));
+  const estrutura = parseColetanea(content);
+  const universo = historiasDaSemana(edicoesDaSemana(await listarEdicoes(), semana));
+  const casados = casarItens(c.top5, universo);
+  const topicos = c.todos.filter(temConteudo);
+  const indice: ItemIndice[] = [];
+  const ach = (prefixo: string) => estrutura.titulosH2.find((t) => normalizar(t).startsWith(prefixo));
+  const tituloTop = ach("top ") ?? "Top 5 da semana";
+  if (c.top5.length) indice.push({ id: slugificar(tituloTop), rotulo: tituloTop });
+  for (const t of topicos) {
+    const meta = topicoPorSlug(t.slug);
+    if (meta) indice.push({ id: t.slug, rotulo: meta.titulo });
+  }
+  for (const s of estrutura.secoes) if (s.id) indice.push({ id: s.id, rotulo: s.titulo });
+  return {
+    coletanea: c.coletanea,
+    tituloTop,
+    top5: c.top5.map((item, i) => ({ ...item, historia: casados[i] })),
+    tituloPorTema: ach("por tema") ?? "Por tema",
+    topicos,
+    secoes: estrutura.secoes,
+    indice,
+  };
 }
 
 export type VisaoSemana = {

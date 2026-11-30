@@ -95,6 +95,22 @@ body {
   padding-top: 1.5rem;
   border-top: 1px solid var(--line);
 }
+/* Títulos do resumo da semana, fora de .prose (o resto da página mistura markdown e cartões) */
+.titulo-secao {
+  font-family: var(--font-serif);
+  font-size: 1.5rem;
+  line-height: 1.25;
+  font-weight: 700;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--line);
+}
+.titulo-tema {
+  font-family: var(--font-serif);
+  font-size: 1.375rem;
+  line-height: 1.25;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
 .prose h2:first-child {
   margin-top: 0;
   padding-top: 0;
@@ -150,8 +166,8 @@ body {
   margin: 2rem 0;
 }
 
-/* Âncoras (/resumos/<semana>#politica) não ficam escondidas sob o cabeçalho fixo */
-.prose [id] {
+/* Âncoras (/resumos/<semana>#politica, índice flutuante) não ficam escondidas sob o cabeçalho fixo */
+main [id] {
   scroll-margin-top: 4.5rem;
 }
 

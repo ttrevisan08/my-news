@@ -1,7 +1,13 @@
 import * as cheerio from "cheerio";
 import type { AnyNode, Element } from "domhandler";
 
-export type Secao = { categoria: string; manchete: string; texto: string };
+export type ImagemHistoria = {
+  url: string;
+  alt?: string;
+  /** Legenda de crédito ("Imagem: Fulano | Agência"), sem os parênteses. */
+  credito?: string;
+};
+export type Secao = { categoria: string; manchete: string; texto: string; imagens: ImagemHistoria[] };
 export type Edicao = {
   data: string; // AAAA-MM-DD
   fonte: "the-news";
@@ -23,6 +29,11 @@ const SKIP_EXATO = new Set([
   "PROGRAMA DE INDICAÇÃO",
   "PERGUNTA DO TIME",
 ]);
+/** Imagens que nunca são de notícia: tracking, cabeçalho, rodapé, enquete e criativos de patrocinadores. */
+const IMAGEM_IGNORADA =
+  /pixel|testeswaffle|\{\{|capas?[_-]newsletter|capa-thenews|rodape|termometro|magalu|kto|banner|gemini_generated|PI_20\d\d|comfort_gif|btg_pactual|cacau|iplace|hoomy|motorola|\bncl\b/i;
+const HOST_IMAGEM = /^https:\/\/media\.beehiiv\.com\//;
+const LEGENDA = /^\(?\s*(Imagem|Foto|Crédito|Fonte da imagem)\s*:/i;
 const EDICAO_IGNORADA = /OFFERTINHAS|BRANDLIFT|MKT/i;
 
 export function urlEdicao(data: string): string {
@@ -50,7 +61,9 @@ export function parseEdicao(html: string, data: string, link: string): Edicao | 
 
   let categoria = "ABERTURA";
   let skip = false;
-  let atual: { categoria: string; manchete: string; partes: string[] } | null = null;
+  type Rascunho = { categoria: string; manchete: string; partes: string[]; imagens: ImagemHistoria[] };
+  let atual: Rascunho | null = null;
+  const novo = (): Rascunho => ({ categoria, manchete: "", partes: [], imagens: [] });
 
   const fechar = () => {
     if (atual && (atual.manchete || atual.partes.length)) {
@@ -58,6 +71,7 @@ export function parseEdicao(html: string, data: string, link: string): Edicao | 
         categoria: atual.categoria,
         manchete: atual.manchete,
         texto: atual.partes.join("\n\n"),
+        imagens: atual.imagens,
       });
     }
     atual = null;
@@ -82,6 +96,24 @@ export function parseEdicao(html: string, data: string, link: string): Edicao | 
     return blocos;
   };
 
+  const limparLegenda = (t: string) => norm(t).replace(/^\(\s*/, "").replace(/\s*\)$/, "");
+
+  /** Imagens de notícia do bloco (só em histórias com manchete; nunca ABERTURA/QUICK TAKES nem patrocinadores). */
+  const imagensDoBloco = (el: cheerio.Cheerio<AnyNode>) => {
+    if (!atual || !atual.manchete || /^(ABERTURA|QUICK TAKES)$/i.test(atual.categoria)) return;
+    const alvo = atual;
+    el.find("img").each((_, img) => {
+      const src = ($(img).attr("src") || "").trim().replace(/&amp;/g, "&");
+      if (!HOST_IMAGEM.test(src) || IMAGEM_IGNORADA.test(src) || !/\/uploads\/asset\/file\//.test(src)) return;
+      if ($(img).closest("a[href]").length) return; // imagem com link externo = criativo
+      const w = Number($(img).attr("width") || 0);
+      if (w && w <= 5) return;
+      if (alvo.imagens.some((i) => i.url === src)) return;
+      const alt = norm($(img).attr("alt") || "");
+      alvo.imagens.push({ url: src, ...(LEGENDA.test(alt) ? { credito: limparLegenda(alt) } : {}) });
+    });
+  };
+
   root.children().each((_, node) => {
     const el = $(node);
     const h6 = el.find("h6").addBack("h6").first();
@@ -92,7 +124,7 @@ export function parseEdicao(html: string, data: string, link: string): Edicao | 
       categoria = norm(h6.text());
       skip = pularCategoria(categoria);
       if (!skip) {
-        atual = { categoria, manchete: "", partes: [] };
+        atual = novo();
         if (/^QUICK TAKES$/i.test(categoria)) atual.manchete = "Quick takes";
       }
       // h6 e h1 podem estar no mesmo bloco
@@ -103,21 +135,27 @@ export function parseEdicao(html: string, data: string, link: string): Edicao | 
       if (!h6.length && atual && (atual.manchete && !/^Quick takes$/.test(atual.manchete))) {
         fechar();
       }
-      if (!atual) atual = { categoria, manchete: "", partes: [] };
+      if (!atual) atual = novo();
       if (atual.manchete && atual.manchete !== "Quick takes") {
         fechar();
-        atual = { categoria, manchete: "", partes: [] };
+        atual = novo();
       }
       if (!atual.manchete || atual.manchete === "Quick takes") {
         if (atual.manchete !== "Quick takes") atual.manchete = norm(h1.text());
       }
+      imagensDoBloco(el);
       return;
     }
     if (skip) return;
-    if (!atual) atual = { categoria, manchete: "", partes: [] };
+    if (!atual) atual = novo();
+    imagensDoBloco(el);
     for (const t of textoBloco(el)) {
       if (/^…+\.?$|Registre seu Streak|^Compartilhe essa notícia|^(SEGUNDA|TERÇA|QUARTA|QUINTA|SEXTA|SÁBADO|DOMINGO)-?(FEIRA)?, \d/i.test(t)) continue;
-      if (/^\(?\s*Imagem:/i.test(t) || /^\(?\s*(Foto|Crédito|Fonte da imagem):/i.test(t)) continue;
+      if (LEGENDA.test(t)) {
+        const ultima = atual.imagens[atual.imagens.length - 1];
+        if (ultima && !ultima.credito) ultima.credito = limparLegenda(t);
+        continue;
+      }
       atual.partes.push(t);
     }
   });
