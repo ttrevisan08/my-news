@@ -24,7 +24,7 @@ export function CartaoTopico({ topico, resumo }: { topico: Topico; resumo: Resum
         </span>
         {resumo.destaques.length > 0 && (
           <span className="mt-2 block space-y-1 text-[15px] leading-snug text-muted">
-            {resumo.destaques.map((d, i) => (
+            {resumo.destaques.slice(0, 2).map((d, i) => (
               <span key={i} className="line-clamp-2">
                 {d}
               </span>

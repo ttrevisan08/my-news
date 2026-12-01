@@ -1,0 +1,89 @@
+{
+  "data": "2026-11-23",
+  "fonte": "the-news-night",
+  "titulo": "The News At Night #356 — 23/11/2026",
+  "link": "https://thenewscc.beehiiv.com/p/night-356",
+  "categorias": [
+    "TECNOLOGIA",
+    "BRASIL",
+    "NIGHT",
+    "ECONOMIA",
+    "MUNDO",
+    "SAÚDE",
+    "NEED TO KNOW",
+    "FOTO DO DIA"
+  ],
+  "manchetes": [
+    {
+      "categoria": "TECNOLOGIA",
+      "manchete": "He is back",
+      "imagens": [],
+      "texto": "O conselho da Nvidia aprovou por unanimidade o retorno de Jensen Huang ao comando. Já tem vídeo dele sendo recebido pelo time no escritório, 11 dias depois de ter renunciado ao cargo após o caso com uma suposta espiã chinesa.\n\nNa semana passada, a companhia descartava a volta. Agora, afirma ter ouvido o alto escalão do governo dos EUA e concluído que o retorno não traz riscos à segurança nacional. Trump foi além e afirmou ter convencido a Nvidia pessoalmente.\n\nAparentemente, Wall Street também gostou: as ações chegaram a subir cerca de 30%, depois de o escândalo tirar mais de US$ 1 trilhão do valor da empresa. Mesmo com Huang de volta, um comitê independente segue investigando o caso. (Aprofunde)"
+    },
+    {
+      "categoria": "BRASIL",
+      "manchete": "Segunda tentativa?",
+      "imagens": [],
+      "texto": "A cadeira deixada por Barroso, que se aposentou do STF em 2025, voltou à pauta. Em um jantar com Zanin, Moraes, Gilmar Mendes, Flávio Dino e Alcolumbre, Lula reafirmou que pretende indicar de novo Jorge Messias — mas que também considera uma mulher.\n\nSe o nome soa familiar, é porque Messias já foi barrado pelo Senado em abril. Alcolumbre e Moraes voltaram a defender Rodrigo Pacheco, ex-senador que está no TCU. Lula teria resistido, mas não descartou o nome.\n\nO novo nome precisa agradar ao Supremo e ter chance de passar no Senado. A ideia é bater o martelo ainda neste ano. Procurado, Alcolumbre preferiu não comentar. (Aprofunde)"
+    },
+    {
+      "categoria": "NIGHT",
+      "manchete": "Passa aqui, examina ali",
+      "imagens": [],
+      "texto": "Pesquisadores de uma universidade de Hong Kong criaram um fio dental que faz exames. Com 20seg de contato com a gengiva, ele coleta amostras e, em 3min, mede a glicose no sangue e a inflamação bucal. O resultado vai direto para o celular.\n\nOs pesquisadores lembram que a ligação entre diabetes e doenças bucais é conhecida, mas pouco explorada. Pense que a boca só é examinada no dentista, o que costuma atrasar o diagnóstico.\n\nO estudo foi publicado na revista Science Advances, e os dados do fio foram comparados com exames de sangue completos e avaliações odontológicas. Agora, o time quer testá-lo em grupos maiores e avaliar a chegada ao mercado. (Aprofunde)"
+    },
+    {
+      "categoria": "BRASIL",
+      "manchete": "Ministério da Fazenda revisou para baixo a projeção de crescimento da economia brasileira",
+      "imagens": [],
+      "texto": ""
+    },
+    {
+      "categoria": "ECONOMIA",
+      "manchete": "Câmara vota hoje o projeto de ajuste fiscal",
+      "imagens": [],
+      "texto": ""
+    },
+    {
+      "categoria": "ECONOMIA",
+      "manchete": "Após bater R$ 6, dólar fecha estável com atenções voltadas ao pacote fiscal",
+      "imagens": [],
+      "texto": ""
+    },
+    {
+      "categoria": "MUNDO",
+      "manchete": "Trump sanciona lei que encerra a produção da moeda de 1 centavo, o penny, nos EUA",
+      "imagens": [],
+      "texto": ""
+    },
+    {
+      "categoria": "SAÚDE",
+      "manchete": "São Paulo começa a distribuir hoje a vacina contra Mpox",
+      "imagens": [],
+      "texto": ""
+    },
+    {
+      "categoria": "NEED TO KNOW",
+      "manchete": "Need to know",
+      "imagens": [],
+      "texto": "• Escolas na Alemanha e na Dinamarca recebem ameaças de bomba\n\n• Ex-presidente Jair Bolsonaro está internado com pneumonia\n\n• Voos são cancelados na Bélgica devido à greve contra o aumento do custo de vida"
+    },
+    {
+      "categoria": "FOTO DO DIA",
+      "manchete": "Foto do dia",
+      "imagens": [
+        {
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/a5320ffd-34cd-4394-b4fc-a095b7b3e438/image.png?t=1795469614",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "Tem que respeitar a Fadinha. Rayssa Leal conquistou a medalha de ouro na Copa do Mundo de Skate Street no Japão, superando a atual campeã olímpica. Inclusive, a competição soma pontos para a classificação a Los Angeles 2028. (Foto: Kenji Haruta)"
+    },
+    {
+      "categoria": "ECONOMIA",
+      "manchete": "Fechamento do mercado",
+      "imagens": [],
+      "texto": "DÓLAR: -0,25% | R$ 5,93 · BITCOIN: +0,58% | US$ 61.382 · EURO: -0,80% | R$ 6,46 · IBOVESPA: -0,92% | 164.844 pts · S&P 500: +4,72% | 7.237,17 pts · NASDAQ: +6,51% | 24.089,56 pts"
+    }
+  ]
+}

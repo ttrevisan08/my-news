@@ -1,6 +1,7 @@
 import { mkdir, writeFile } from "node:fs/promises";
 import path from "node:path";
-import { buscarEdicao } from "./fontes/thenews";
+import { buscarEdicao, type Edicao as EdicaoColetada } from "./fontes/thenews";
+import { buscarNights } from "./fontes/thenews-night";
 
 const args = process.argv.slice(2);
 const arg = (nome: string) => {
@@ -23,6 +24,40 @@ function ultimoDomingo(): string {
 
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
 
+const cache = path.join(".cache", "thenews");
+const idx = path.join("data", "edicoes");
+
+/** Grava o conteúdo completo em .cache (fora do git) e o índice leve em data/edicoes. `nome` = AAAA-MM-DD ou AAAA-MM-DD-night. */
+async function salvar(ed: EdicaoColetada, nome: string) {
+  await writeFile(path.join(cache, `${nome}.json`), JSON.stringify(ed, null, 2));
+  // ABERTURA sem manchete não agrega nada ao índice leve
+  const secoesIdx = ed.secoes.filter((s) => !(s.categoria === "ABERTURA" && !s.manchete.trim()));
+  const light = {
+    data: ed.data,
+    fonte: ed.fonte,
+    titulo: ed.titulo,
+    link: ed.link,
+    categorias: [...new Set(secoesIdx.map((s) => s.categoria))],
+    // Exceção consciente: o corpo da história (explicação) e as imagens/créditos vão para o índice,
+    // porque o .cache não existe em produção. ABERTURA e QUICK TAKES ficam só com a manchete.
+    manchetes: secoesIdx.map((s) => {
+      const leve = /^(ABERTURA|QUICK TAKES)$/i.test(s.categoria);
+      return {
+        categoria: s.categoria,
+        manchete: s.manchete,
+        imagens: leve ? [] : s.imagens,
+        texto: leve ? "" : s.texto,
+      };
+    }),
+  };
+  await writeFile(path.join(idx, `${nome}.json`), JSON.stringify(light, null, 2));
+  return {
+    categorias: light.categorias,
+    comImg: light.manchetes.filter((m) => m.imagens.length).length,
+    totalImg: light.manchetes.reduce((n, m) => n + m.imagens.length, 0),
+  };
+}
+
 async function main() {
   const dia = arg("data");
   const semana = arg("semana") ?? ultimoDomingo();
@@ -31,8 +66,6 @@ async function main() {
   }
   const datas = dia ? [dia] : Array.from({ length: 7 }, (_, i) => somaDias(semana, i));
 
-  const cache = path.join(".cache", "thenews");
-  const idx = path.join("data", "edicoes");
   await mkdir(cache, { recursive: true });
   await mkdir(idx, { recursive: true });
 
@@ -44,32 +77,25 @@ async function main() {
         console.log(`${data}: sem edição (404 ou ignorada)`);
         continue;
       }
-      await writeFile(path.join(cache, `${data}.json`), JSON.stringify(ed, null, 2));
-      // ABERTURA sem manchete não agrega nada ao índice leve
-      const secoesIdx = ed.secoes.filter((s) => !(s.categoria === "ABERTURA" && !s.manchete.trim()));
-      const light = {
-        data: ed.data,
-        fonte: ed.fonte,
-        titulo: ed.titulo,
-        link: ed.link,
-        categorias: [...new Set(secoesIdx.map((s) => s.categoria))],
-        // Exceção consciente: o corpo da história (explicação) e as imagens/créditos vão para o índice,
-        // porque o .cache não existe em produção. ABERTURA e QUICK TAKES ficam só com a manchete.
-        manchetes: secoesIdx.map((s) => {
-          const leve = /^(ABERTURA|QUICK TAKES)$/i.test(s.categoria);
-          return {
-            categoria: s.categoria,
-            manchete: s.manchete,
-            imagens: leve ? [] : s.imagens,
-            texto: leve ? "" : s.texto,
-          };
-        }),
-      };
-      await writeFile(path.join(idx, `${data}.json`), JSON.stringify(light, null, 2));
-      const comImg = light.manchetes.filter((m) => m.imagens.length).length;
-      console.log(`${data}: ${ed.secoes.length} seções, ${comImg} com imagem — ${light.categorias.join(", ")}`);
+      const resumo = await salvar(ed, ed.data);
+      console.log(`${data}: ${ed.secoes.length} seções, ${resumo.comImg} com imagem (${resumo.totalImg} imagens) — ${resumo.categorias.join(", ")}`);
     } catch (e) {
       console.error(`${data}: erro — ${(e as Error).message}`);
+    }
+  }
+
+  // The News At Night: descobre pelo sitemap e confirma a data de cada página. --sem-night pula esta etapa.
+  if (!args.includes("--sem-night")) {
+    const [ini, fim] = dia ? [dia, dia] : [datas[0], datas[datas.length - 1]];
+    try {
+      const nights = await buscarNights(ini, fim);
+      if (!nights.length) console.log("night: nenhuma edição noturna no período");
+      for (const n of nights) {
+        const r = await salvar(n, `${n.data}-night`);
+        console.log(`${n.data} (night): ${n.secoes.length} seções, ${r.comImg} com imagem (${r.totalImg} imagens) — ${r.categorias.join(", ")}`);
+      }
+    } catch (e) {
+      console.error(`night: erro — ${(e as Error).message}`);
     }
   }
 }

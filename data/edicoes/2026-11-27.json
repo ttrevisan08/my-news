@@ -25,11 +25,13 @@
       "imagens": [
         {
           "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/cc744e39-de14-413e-928d-6dc58f67422d/image.png?t=1795756018",
-          "credito": "Imagem: Ricardo Matsukawa | Folhapress"
+          "credito": "Imagem: Ricardo Matsukawa | Folhapress",
+          "tipo": "foto"
         },
         {
           "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/36d89c12-2161-413d-83ca-7b625c407e8b/image.png?t=1795754612",
-          "credito": "Imagem: Google Finance"
+          "credito": "Imagem: Google Finance",
+          "tipo": "grafico"
         }
       ],
       "texto": "Fim do suspense: Trabuco topou. Após reunião no Palácio do Planalto, o banqueiro aceitou o convite de Lula para comandar o Ministério da Fazenda. Já fazia alguns dias que ele era especulado ao lado de nomes como Haddad, Alckmin e Bruno Moretti.\n\nQuem é Trabuco: O banqueiro já foi CEO do Bradesco, onde fez carreira desde os 17 anos, e atualmente é presidente do Conselho de Administração do banco. Ele tem 75 anos e é formado em Filosofia, com pós em Sociopsicologia.\n\nO que estão falando sobre ele?\n\nO mercado financeiro enxerga com bons olhos a indicação, já que ele possui perfil técnico e pode indicar uma maior preocupação de Lula com a responsabilidade fiscal do governo.\n\nA confirmação veio depois da bolsa fechar ontem, mas só a especulação de que Trabuco aceitaria o convite do presidente Lula fez o Ibovespa subir 6% ontem — e o dólar cair 1,25%.\n\nApesar disso, uma ala do PT não gostou, classificando o movimento como um indício de que Lula vai ceder ao discurso de controle de contas e corte de gastos. As críticas desse grupo vêm na esteira da insatisfação com o recém sancionado ajuste fiscal.\n\nMuitos ainda relembraram o convite de Dilma a Joaquim Levy, também do Bradesco, para comandar a Fazenda. Ao longo de 2015, a crise no país piorou e Levy saiu da cadeira em um ano.\n\nCuriosamente, o mesmo episódio faz parcela da Faria Lima ter um pé atrás, porque Levy durou apenas 11 meses no cargo e não teve autonomia para aplicar as medidas que defendia. Relembre nessa matéria da época.\n\nNo fim, após tanta especulação, Trabuco chegou à cadeira, sendo o primeiro ministro confirmado do Lula 4. Mas o dever de casa continua grande: equilibrar as contas, agradar à base do governo e fazer o dólar e os juros darem uma folga aos brasileiros."
@@ -40,7 +42,8 @@
       "imagens": [
         {
           "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/171d284b-94d4-43a6-90d5-7d572dd5d8fb/image.png?t=1795719733",
-          "credito": "Imagem: Ricardo Stuckert"
+          "credito": "Imagem: Ricardo Stuckert",
+          "tipo": "foto"
         }
       ],
       "texto": "Tesoura nos privilégios? O governo discute rever supersalários, emendas parlamentares e a aposentadoria de militares em uma nova PEC fiscal, segundo o ministro da Fazenda, Dario Durigan. A proposta deve ir ao Congresso ainda neste ano, como o segundo passo depois do \"plano Moretti\", aprovado na Câmara na segunda. A ideia é frear os gastos obrigatórios sem cortar programas sociais.\n\nOperação Dinheiro Fictício. A Polícia Civil de São Paulo fez uma operação contra o Grupo Fictor, suspeito de captar mais de R$ 4 bilhões com promessa de rendimento fixo sem lastro. A Justiça mandou bloquear até R$ 4,3 bilhões de 233 investigados. É o mesmo grupo que anunciou a compra do Banco Master um dia antes de o banco ser liquidado.\n\nUai, vamos negociar? O governador eleito de Minas Gerais, Cleitinho Azevedo, se reuniu com Lula para tentar reduzir os juros da dívida do Estado com a União, que já passa de R$ 188 bilhões. A resposta do ministério da Fazenda só sai depois da análise da proposta mineira. Na saída, Cleitinho culpou a gestão de Romeu Zema.\n\nRugido em SP. A Furia, time brasileiro de e-sport, fechou uma parceria com o Novorizontino, time campeão da Série B, que passará a se chamar Furia Novorizontino. A ideia é que a equipe de jogos online lidere frentes de marca, como marketing, e a gestão do time de futebol continue cuidando da parte esportiva.\n\nPardon… Carne o quê? O presidente da França, Emmanuel Macron, chamou a carne brasileira de \"dopada\" ao comemorar o bloqueio da União Europeia aos produtos de origem animal do Brasil. Os exportadores reagiram e lembraram que uma auditoria do próprio bloco aprovou, em setembro, o sistema brasileiro para frango e mel."
@@ -51,11 +54,13 @@
       "imagens": [
         {
           "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/a3a57826-b8d2-4ca8-bad9-fe5bbc8a7dbb/image.png?t=1795574049",
-          "credito": "Imagem: Marvin Recinos | AFP"
+          "credito": "Imagem: Marvin Recinos | AFP",
+          "tipo": "foto"
         },
         {
           "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/7c140a45-e877-4780-a43f-74a1bedf8a57/image.png?t=1795546269",
-          "credito": "Imagem: O Globo | Criminal Governance in Latin America: Prevalence and Correlates"
+          "credito": "Imagem: O Globo | Criminal Governance in Latin America: Prevalence and Correlates",
+          "tipo": "grafico"
         }
       ],
       "texto": "Nem toda missão de paz sai como o planejado. Nayib Bukele, presidente de El Salvador, acabou de permitir que militares deixem o Haiti após 3 soldados salvadorenhos morrerem na última semana. Segundo ele, os desistentes serão substituídos por outros.\n\nO anúncio é a mais recente decisão relacionada aos +2 mil militares salvadorenhos que chegaram ao Haiti nas últimas semanas para combater as gangues do país.\n\nDesde o início das operações, milhares de haitianos passaram a apoiar Bukele, e um líder de facção chegou a pedir à ONU uma trégua e um canal de negociação, o que não foi aceito. Só que esse caos não é um caso isolado: ele se repete em boa parte da América Latina.\n\nUm estudo recente aponta que entre 77 e 101 milhões de pessoas da América Latina (cerca de 14% da população) vivem sob regras do crime organizado.\n\nAqui no Brasil, a estimativa é que entre 50 e 62 milhões (26%) estejam nessa situação — o maior índice da região. Ao todo, são 64 facções brasileiras espalhadas pelos 26 estados e pelo DF.\n\nEntre o sucesso das políticas de El Salvador e acusações de fortes violações aos direitos humanos, a ideia de replicar a “bukelização” tem se espalhado.\n\nAlém do Haiti, países como Peru, Costa Rica e Colômbia adotaram ou farão políticas parecidas com a de El Salvador — como a construção dos megapresídios — para tentar frear as organizações criminosas.\n\nZoom out: Esse combate também ajuda na economia. Só para se ter ideia, estima-se que a criminalidade custe cerca de 3% do PIB da América Latina. Ou seja, mais segurança libera tanto as ruas quanto o bolso dos governos."
@@ -66,7 +71,8 @@
       "imagens": [
         {
           "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/fbb80650-4745-48ce-a1e9-aeb78fca40d9/image.png?t=1795720309",
-          "credito": "Imagem: X | Neuralink"
+          "credito": "Imagem: X | Neuralink",
+          "tipo": "foto"
         }
       ],
       "texto": "Ontem foi a vez dos satélites, mas o Musk também ganhou aprovação para mexer no cérebro. A Neuralink recebeu o aval da \"Anvisa americana\" para iniciar um novo estudo com seu chip cerebral, focado em pessoas com paralisia grave causada pela ELA (esclerose lateral amiotrófica).\n\nA ideia é avaliar a segurança e eficácia da tecnologia, com os resultados podendo ajudar em futuras decisões regulatórias.\n\nMas o que ele faz? Esse chip permite transformar sinais de atividade cerebral em comandos para equipamentos externos. No caso da Neuralink, o objetivo é permitir que os pacientes controlem computadores e outros dispositivos sem movimentar as mãos.\n\nNa prática, o usuário imagina movimentos, como mexer as mãos, e o sistema identifica padrões de atividade cerebral associados a essa intenção. Esses sinais são interpretados por um software e convertidos em comandos, como movimentar o cursor na tela ou realizar cliques.\n\nEsse estudo dá continuidade ao trabalho feito em outros testes. Inclusive, a companhia já disse que participantes de estudos anteriores já utilizaram o implante para jogar videogames, estudar, produzir conteúdo e conversar com pessoas.\n\nA empresa está entre as líderes do setor de interfaces cérebro-computador, com um valor de mercado de US$ 9 bilhões. Se tudo der certo, controlar dispositivos só com a mente pode deixar de ser filme e virar rotina."
@@ -77,11 +83,13 @@
       "imagens": [
         {
           "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/c61521f2-4b6c-4061-8dce-7d6ec5bff31c/image.png?t=1795749462",
-          "credito": "Imagem: Axios | Reprodução"
+          "credito": "Imagem: Axios | Reprodução",
+          "tipo": "foto"
         },
         {
           "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/440bce0c-f0c3-4ee9-b37e-e1df0baf766d/image.png?t=1795727881",
-          "credito": "Imagem: Folha de S. Paulo | INEP | MEC"
+          "credito": "Imagem: Folha de S. Paulo | INEP | MEC",
+          "tipo": "grafico"
         }
       ],
       "texto": "A sala de aula nunca esteve tão cheia. O Brasil atingiu o recorde de 10,6 milhões de alunos matriculados em cursos de graduação e registrou, pela primeira vez, maioria de estudantes pretos, pardos e indígenas nas universidades federais.\n\nO que está por trás? O ministro da Educação disse que políticas públicas, como o aumento do salário mínimo, ajudaram no resultado.\n\nDos 10,6 milhões de estudantes, 5,4 milhões estudam no EAD e 5,1 milhões estão matriculados na modalidade presencial — que teve sua primeira alta (1,8%) em 9 anos.\n\nEm meio ao crescimento, a participação de pretos, pardos e indígenas nas universidades federais saiu de 22,5% em 2013 para 50,1% no ano passado.\n\nApesar disso… O levantamento acende um alerta sobre a permanência. Entre 2016 e 2025, a taxa de evasão subiu de 12,2% para 16,8% e a conclusão no tempo esperado caiu de 69,3% para 62,3%.\n\nEspecialistas apontam que o abandono geralmente está relacionado à falta de dinheiro para pagar mensalidades ou bancar os custos básicos de estudo.\n\nNo fundo, o Brasil está aprendendo a abrir a porta da faculdade, mas ainda precisa aprender a manter o aluno lá dentro. Afinal, de nada adianta entrar de cabeça se o bolso não deixa chegar ao diploma."

@@ -1,22 +1,25 @@
 import * as cheerio from "cheerio";
 import type { AnyNode, Element } from "domhandler";
+import { tipoDaImagem, type TipoImagem } from "../../src/lib/imagem";
 
 export type ImagemHistoria = {
   url: string;
   alt?: string;
   /** Legenda de crédito ("Imagem: Fulano | Agência"), sem os parênteses. */
   credito?: string;
+  /** "grafico" = gráfico/infográfico/dados (a interface nunca corta); "foto" = fotografia. */
+  tipo?: TipoImagem;
 };
 export type Secao = { categoria: string; manchete: string; texto: string; imagens: ImagemHistoria[] };
 export type Edicao = {
   data: string; // AAAA-MM-DD
-  fonte: "the-news";
+  fonte: "the-news" | "the-news-night";
   titulo: string;
   link: string;
   secoes: Secao[];
 };
 
-const UA =
+export const UA =
   "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleGeneratedWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36".replace(
     "AppleGeneratedWebKit",
     "AppleWebKit",
@@ -28,24 +31,63 @@ const SKIP_EXATO = new Set([
   "QUEM SOMOS",
   "PROGRAMA DE INDICAÇÃO",
   "PERGUNTA DO TIME",
+  "RECADO DO TIME",
+  "DESAFIO DO DIA",
 ]);
-/** Imagens que nunca são de notícia: tracking, cabeçalho, rodapé, enquete e criativos de patrocinadores. */
-const IMAGEM_IGNORADA =
-  /pixel|testeswaffle|\{\{|capas?[_-]newsletter|capa-thenews|rodape|termometro|magalu|kto|banner|gemini_generated|PI_20\d\d|comfort_gif|btg_pactual|cacau|iplace|hoomy|motorola|\bncl\b/i;
+/**
+ * Nomes de arquivo que nunca são de notícia: tracking, cabeçalho, rodapé, enquete e criativos de patrocinadores.
+ * Comparado só com o NOME do arquivo (não com a URL inteira, que tem ids aleatórios).
+ */
+const ARQUIVO_IGNORADO =
+  /pixel|testeswaffle|\{\{|capas?[_-]newsletter|capa-thenews|rodape|termometro|gemini_generated|PI_20\d\d|comfort_gif|btg_pactual|cacau|iplace|hoomy|motorola|banner|streak|(^|[^a-z0-9])(magalu|kto|ncl|deel)([^a-z0-9]|$)/i;
+/**
+ * Um link em volta da imagem só desqualifica quando parece anúncio: parâmetros de campanha/afiliado
+ * ou domínios de patrocinadores/formulários. Gráfico editorial com link para a fonte continua valendo.
+ */
+const LINK_PATROCINADO =
+  /[?&](utm_[a-z]+|partner_id|cid|aff[a-z_]*|gclid|fbclid)=|magazineluiza|iplace\.com|ncl\.com|hoomy\.com|openenglish|deel\.com|motorola\.com|lovable\.app|typeform\.com|\/\/(?:[a-z0-9-]+\.)?(?:thenews\.com\.br|beehiiv\.com)\/(?:subscribe|upgrade|referral)/i;
 const HOST_IMAGEM = /^https:\/\/media\.beehiiv\.com\//;
-const LEGENDA = /^\(?\s*(Imagem|Foto|Crédito|Fonte da imagem)\s*:/i;
+export const LEGENDA = /^\(?\s*(Imagem|Foto|Crédito|Fonte da imagem)\s*:/i;
 const EDICAO_IGNORADA = /OFFERTINHAS|BRANDLIFT|MKT/i;
+
+export const limparLegendaTexto = (t: string) => norm(t).replace(/^\(\s*/, "").replace(/\s*\)$/, "");
+
+/** Define `tipo` (foto/gráfico) para as imagens de uma história já completa (o crédito pode chegar depois da imagem). */
+export const classificarImagensHistoria = (imgs: ImagemHistoria[]): ImagemHistoria[] =>
+  imgs.map((im, i) => ({ ...im, tipo: tipoDaImagem(im, i) }));
+
+/**
+ * Imagens editoriais de um bloco: só do CDN do Beehiiv (`/uploads/asset/file/`), sem pixels, capas, rodapé,
+ * enquete nem criativos de patrocinador. Imagem dentro de link só é descartada se o link parecer anúncio.
+ */
+export function imagensEditoriais($: cheerio.CheerioAPI, el: cheerio.Cheerio<AnyNode>): ImagemHistoria[] {
+  const saida: ImagemHistoria[] = [];
+  el.find("img").each((_, img) => {
+    const src = ($(img).attr("src") || "").trim().replace(/&amp;/g, "&");
+    if (!HOST_IMAGEM.test(src) || !/\/uploads\/asset\/file\//.test(src)) return;
+    const arquivo = decodeURIComponent(src.split("?")[0].split("/").pop() || "");
+    if (ARQUIVO_IGNORADO.test(arquivo)) return;
+    const href = $(img).closest("a[href]").attr("href") || "";
+    if (href && LINK_PATROCINADO.test(href)) return; // criativo de patrocinador
+    const w = Number($(img).attr("width") || 0);
+    if (w && w <= 5) return;
+    if (saida.some((i) => i.url === src)) return;
+    const alt = norm($(img).attr("alt") || "");
+    saida.push({ url: src, ...(LEGENDA.test(alt) ? { credito: limparLegendaTexto(alt) } : {}) });
+  });
+  return saida;
+}
 
 export function urlEdicao(data: string): string {
   const [a, m, d] = data.split("-");
   return `${BASE}/${d}-${m}-${a}`;
 }
 
-const norm = (s: string) => s.replace(/[\s ]+/g, " ").trim();
+export const norm = (s: string) => s.replace(/[\s ]+/g, " ").trim();
 
 function pularCategoria(cat: string): boolean {
   const c = cat.toUpperCase();
-  return c.startsWith("APRESENTADO POR") || SKIP_EXATO.has(c);
+  return c.startsWith("APRESENTADO POR") || c.startsWith("GIVEAWAY") || SKIP_EXATO.has(c);
 }
 
 export function parseEdicao(html: string, data: string, link: string): Edicao | null {
@@ -71,7 +113,7 @@ export function parseEdicao(html: string, data: string, link: string): Edicao | 
         categoria: atual.categoria,
         manchete: atual.manchete,
         texto: atual.partes.join("\n\n"),
-        imagens: atual.imagens,
+        imagens: classificarImagens(atual.imagens),
       });
     }
     atual = null;
@@ -96,23 +138,17 @@ export function parseEdicao(html: string, data: string, link: string): Edicao | 
     return blocos;
   };
 
-  const limparLegenda = (t: string) => norm(t).replace(/^\(\s*/, "").replace(/\s*\)$/, "");
-
+  const limparLegenda = limparLegendaTexto;
   /** Imagens de notícia do bloco (só em histórias com manchete; nunca ABERTURA/QUICK TAKES nem patrocinadores). */
   const imagensDoBloco = (el: cheerio.Cheerio<AnyNode>) => {
     if (!atual || !atual.manchete || /^(ABERTURA|QUICK TAKES)$/i.test(atual.categoria)) return;
     const alvo = atual;
-    el.find("img").each((_, img) => {
-      const src = ($(img).attr("src") || "").trim().replace(/&amp;/g, "&");
-      if (!HOST_IMAGEM.test(src) || IMAGEM_IGNORADA.test(src) || !/\/uploads\/asset\/file\//.test(src)) return;
-      if ($(img).closest("a[href]").length) return; // imagem com link externo = criativo
-      const w = Number($(img).attr("width") || 0);
-      if (w && w <= 5) return;
-      if (alvo.imagens.some((i) => i.url === src)) return;
-      const alt = norm($(img).attr("alt") || "");
-      alvo.imagens.push({ url: src, ...(LEGENDA.test(alt) ? { credito: limparLegenda(alt) } : {}) });
-    });
+    for (const im of imagensEditoriais($, el)) {
+      if (!alvo.imagens.some((i) => i.url === im.url)) alvo.imagens.push(im);
+    }
   };
+  /** Define `tipo` quando a história está completa (o crédito pode chegar depois da imagem). */
+  const classificarImagens = classificarImagensHistoria;
 
   root.children().each((_, node) => {
     const el = $(node);

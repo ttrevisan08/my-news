@@ -1,0 +1,86 @@
+{
+  "data": "2026-11-25",
+  "fonte": "the-news-night",
+  "titulo": "The News At Night #358 — 25/11/2026",
+  "link": "https://thenewscc.beehiiv.com/p/night-358",
+  "categorias": [
+    "ECONOMIA",
+    "BRASIL",
+    "MUNDO",
+    "TECNOLOGIA",
+    "FOTO DO DIA"
+  ],
+  "manchetes": [
+    {
+      "categoria": "ECONOMIA",
+      "manchete": "De presente, mais tarifa",
+      "imagens": [],
+      "texto": "Os Estados Unidos propuseram uma taxa extra de 10% sobre aviões feitos no Brasil e uma cobrança maior sobre o açúcar fora das cotas definidas.\n\nSegundo o governo americano, os aviões são o quarto produto que o Brasil mais vende para lá, puxado pela Embraer. Lembre-se que eles ficaram livres do tarifaço de julho. O governo brasileiro já falou em contestar as novas medidas.\n\nNão estamos sozinhos: Trump também propôs tarifas de 20% a 40% contra 14 parceiros, como China, Japão e União Europeia, mesmo após as midterms. Nenhuma mudança vale antes da audiência pública por lá, em janeiro. (Aprofunde)"
+    },
+    {
+      "categoria": "BRASIL",
+      "manchete": "Supremo julgará van Hattem no presencial",
+      "imagens": [],
+      "texto": "O julgamento que pode tornar Marcel van Hattem — deputado federal e senador eleito pelo NOVO — réu no STF vai ser retomado em sessão presencial, a pedido de Zanin. Dino e Moraes já tinham votado para aceitar a denúncia, mas o julgamento se reinicia.\n\nA acusação: A PGR denunciou Van Hattem por calúnia e injúria por discursos na Câmara e em posts de 2024, quando ele acusou um delegado da PF de fazer relatórios fraudulentos contra Filipe Martins, ex-assessor de Jair Bolsonaro.\n\nPara a Procuradoria, ele foi além da crítica e atribuiu crimes ao delegado.\n\nVan Hattem diz estar protegido pela imunidade parlamentar, e o Senado vai atuar no caso em defesa dessa prerrogativa. A disputa vem na esteira da eleição de diversos senadores que defendem o impeachment de ministros do STF. (Aprofunde)"
+    },
+    {
+      "categoria": "MUNDO",
+      "manchete": "Aí vou eu!",
+      "imagens": [],
+      "texto": "O paquistanês Zeeshan Ali virou o primeiro astronauta estrangeiro a embarcar na Tiangong, a estação espacial chinesa. Ele chegou nesta quarta, com dois chineses, e deve ficar por lá de 5 a 10 dias.\n\nForam sete meses de treino em Pequim, com aulas intensivas de chinês, músicas, caligrafia e até pingue-pongue. Lá em cima, ele vai ajudar em experimentos, como um que testa materiais capazes de reparar sozinhos pequenas rachaduras em naves.\n\nA missão é parte de uma estratégia maior. A China promove a Tiangong como um polo de cooperação internacional, enquanto a Estação Espacial Internacional, liderada pela Nasa, deve ser desativada em 2030. (Aprofunde)"
+    },
+    {
+      "categoria": "BRASIL",
+      "manchete": "Fernando Haddad não participará do primeiro escalão do governo no quarto mandato de Lula",
+      "imagens": [],
+      "texto": ""
+    },
+    {
+      "categoria": "BRASIL",
+      "manchete": "Andrei Rodrigues, diretor-geral da PF, diz que STF tem todo material sobre Moraes no caso Master",
+      "imagens": [],
+      "texto": ""
+    },
+    {
+      "categoria": "ECONOMIA",
+      "manchete": "Fachin e Moraes discutem com ministro do Planejamento e Orçamento de Lula projeto de lei sobre supersalários",
+      "imagens": [],
+      "texto": ""
+    },
+    {
+      "categoria": "TECNOLOGIA",
+      "manchete": "SpaceX recebe aprovação dos EUA para um milhão de satélites que operam como data centers",
+      "imagens": [],
+      "texto": ""
+    },
+    {
+      "categoria": "MUNDO",
+      "manchete": "Parlamento israelense aprova projeto de lei que pode impedir Netanyahu de formar governo",
+      "imagens": [],
+      "texto": ""
+    },
+    {
+      "categoria": "TECNOLOGIA",
+      "manchete": "Inteligência Nacional dos EUA sofre violação de segurança cibernética",
+      "imagens": [],
+      "texto": ""
+    },
+    {
+      "categoria": "FOTO DO DIA",
+      "manchete": "Foto do dia",
+      "imagens": [
+        {
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/f6138c46-0e48-4137-80bb-7017ae8f285c/image.png?t=1795617752",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "Um novo ciclone colocou o Paraná sob mais um alerta de ventos de até 100 km/h. Metade dos estados do país, incluindo as capitais São Paulo, Rio de Janeiro e Curitiba, está em alerta do Inmet para temporais nesta quarta, com risco de granizo. (Imagem: RPC | Reprodução)"
+    },
+    {
+      "categoria": "ECONOMIA",
+      "manchete": "Fechamento do mercado",
+      "imagens": [],
+      "texto": "DÓLAR: -1,58% | R$ 5,82 · BITCOIN: +0,88% | US$ 60.269 · EURO: -1,48% | R$ 6,39 · IBOVESPA: +1,58% | 166.684 pts · S&P 500: -0,25% | 7.182,78 pts · NASDAQ: -0,62% | 23.585,80 pts"
+    }
+  ]
+}

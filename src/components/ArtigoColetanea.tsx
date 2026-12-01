@@ -1,10 +1,11 @@
-import Image from "next/image";
 import Link from "next/link";
 import type { ResumoSemanaCompleto } from "@/lib/conteudo";
 import { periodoSemana } from "@/lib/formatar";
+import { tipoDaImagem } from "@/lib/imagem";
 import { slugificar, topicoPorSlug } from "@/lib/topicos";
 import { estiloTopico } from "./estiloTopico";
 import { HistoriasTopico } from "./HistoriasTopico";
+import { ImagemZoom } from "./ImagemZoom";
 
 /** Resumo da semana: coletânea (Top 5, panorama por tema, demais seções) + histórias do índice com imagem e explicação. */
 export function ArtigoColetanea({ r }: { r: ResumoSemanaCompleto }) {
@@ -26,7 +27,10 @@ export function ArtigoColetanea({ r }: { r: ResumoSemanaCompleto }) {
           </h2>
           <ol className="mt-4 space-y-4">
             {r.top5.map((item, i) => {
-              const capa = item.historia?.imagens?.[0];
+              const imagens = item.historia?.imagens ?? [];
+              const [capa, ...extras] = imagens;
+              const capaFigura = capa ? tipoDaImagem(capa, 0) === "grafico" : false;
+              const nome = item.historia?.manchete ?? item.titulo;
               return (
                 <li key={i} className="flex gap-4 rounded-2xl border border-line bg-card p-4">
                   <span aria-hidden className="mt-0.5 w-4 shrink-0 text-sm font-bold text-accent">
@@ -34,23 +38,36 @@ export function ArtigoColetanea({ r }: { r: ResumoSemanaCompleto }) {
                   </span>
                   <div className="min-w-0 flex-1 sm:flex sm:flex-row-reverse sm:gap-5">
                     {capa && (
-                      <figure className="mb-3 sm:mb-0 sm:w-44 sm:shrink-0">
-                        <div className="relative aspect-video overflow-hidden rounded-xl bg-badge">
-                          <Image
-                            src={capa.url}
-                            alt={`Imagem da notícia: ${item.historia?.manchete ?? item.titulo}`}
-                            fill
-                            unoptimized
-                            loading="lazy"
-                            decoding="async"
-                            sizes="(min-width: 40rem) 11rem, 100vw"
-                            className="object-cover"
-                          />
-                        </div>
-                        {capa.credito && <figcaption className="mt-1 text-xs leading-snug text-muted">{capa.credito}</figcaption>}
-                      </figure>
+                      <div className={`mb-3 sm:mb-0 sm:shrink-0 ${capaFigura ? "sm:w-60" : "sm:w-44"}`}>
+                        <ImagemZoom
+                          url={capa.url}
+                          credito={capa.credito}
+                          figura={capaFigura}
+                          rotulo="Gráfico"
+                          alt={`${capaFigura ? "Gráfico ou figura" : "Imagem"} da notícia: ${nome}`}
+                          sizes={capaFigura ? "(min-width: 40rem) 15rem, 100vw" : "(min-width: 40rem) 11rem, 100vw"}
+                        />
+                      </div>
                     )}
-                    <div className="prose min-w-0 flex-1 text-[16px] leading-relaxed [&_p]:m-0" dangerouslySetInnerHTML={{ __html: item.html }} />
+                    <div className="min-w-0 flex-1">
+                      <div className="prose text-[16px] leading-relaxed [&_p]:m-0" dangerouslySetInnerHTML={{ __html: item.html }} />
+                      {extras.length > 0 && (
+                        <ul aria-label={`Gráficos e imagens: ${nome}`} className="mt-3 grid max-w-md grid-cols-2 gap-3">
+                          {extras.map((img) => (
+                            <li key={img.url}>
+                              <ImagemZoom
+                                url={img.url}
+                                credito={img.credito}
+                                figura
+                                rotulo="Gráfico"
+                                alt={`Gráfico ou figura adicional: ${nome}`}
+                                sizes="(min-width: 40rem) 14rem, 45vw"
+                              />
+                            </li>
+                          ))}
+                        </ul>
+                      )}
+                    </div>
                   </div>
                 </li>
               );

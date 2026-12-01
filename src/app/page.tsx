@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { CartaoFoco } from "@/components/CartaoFoco";
 import { CartaoTopico } from "@/components/CartaoTopico";
 import { DestaquesSemana } from "@/components/DestaquesSemana";
 import { ListaColetaneas } from "@/components/ListaColetaneas";
@@ -25,6 +26,12 @@ export default async function Home() {
   }
 
   const { coletanea, top5, topicos } = visao;
+  // Focos do leitor (config: `destaque`) vêm primeiro e não se repetem na grade "Por assunto".
+  const focos = topicos.flatMap((resumo) => {
+    const topico = topicoPorSlug(resumo.slug);
+    return topico?.destaque ? [{ topico, resumo }] : [];
+  });
+  const demais = topicos.filter((r) => !topicoPorSlug(r.slug)?.destaque);
   return (
     <>
       <header>
@@ -33,15 +40,31 @@ export default async function Home() {
         {coletanea.resumo && <p className="mt-3 max-w-3xl text-lg leading-snug text-muted lg:text-xl">{coletanea.resumo}</p>}
       </header>
 
+      {focos.length > 0 && (
+        <section aria-labelledby="focos" className="mt-8">
+          <h2 id="focos" className="font-serif text-2xl font-bold">
+            Seus focos
+          </h2>
+          <p className="mt-1 text-muted">Os assuntos que você mais acompanha, com mais espaço e mais detalhes.</p>
+          <ul className="mt-4 grid gap-4 md:grid-cols-2 lg:gap-5">
+            {focos.map(({ topico, resumo }) => (
+              <li key={topico.slug}>
+                <CartaoFoco topico={topico} resumo={resumo} />
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
+
       <DestaquesSemana itens={top5} semana={coletanea.semana} />
 
       <section aria-labelledby="assuntos" className="mt-10">
         <h2 id="assuntos" className="font-serif text-2xl font-bold">
-          Por assunto
+          {focos.length ? "Mais assuntos da semana" : "Por assunto"}
         </h2>
         <p className="mt-1 text-muted">Escolha um tema para ver o que aconteceu nele durante a semana.</p>
         <ul className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-3 lg:gap-4">
-          {topicos.map((resumo) => {
+          {demais.map((resumo) => {
             const topico = topicoPorSlug(resumo.slug);
             return topico ? (
               <li key={resumo.slug} className="flex">

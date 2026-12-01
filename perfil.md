@@ -1,12 +1,16 @@
 # Perfil do leitor
 
-Este arquivo define o foco da seção **"Para você"**. Edite-o livremente: as notícias da semana são priorizadas e resumidas de acordo com o que está descrito aqui. Mudou de interesse? Altere o texto e gere o resumo novamente.
+Este arquivo define o foco da seção **"Para você"** e o peso de cada assunto na coletânea. Edite-o livremente: as notícias da semana são priorizadas e resumidas de acordo com o que está descrito aqui. Mudou de interesse? Altere o texto e gere o resumo novamente.
 
-## Interesses principais
+## Prioridade máxima: Tecnologia e Negócios
 
-- Inteligência artificial (modelos, produtos, regulação, impacto no trabalho)
-- Startups (rodadas, aquisições, ecossistema brasileiro)
-- SaaS B2B (negócios, métricas, tendências de mercado)
+**Tecnologia** e **Negócios** são os meus interesses número um. Em toda coletânea eles devem ter proporcionalmente **mais cobertura e explicações mais profundas** do que qualquer outro assunto (mais itens, mais contexto, números e nomes das empresas), e pelo menos um dos itens do Top 5 deve vir de um deles quando a semana tiver notícia relevante nessas áreas. Na home do site, os dois aparecem primeiro, em "Seus focos".
+
+- **Tecnologia:** inteligência artificial (modelos, produtos, regulação, impacto no trabalho), big techs, chips e infraestrutura (data centers, computação), segurança digital e produtos novos.
+- **Negócios:** empresas, startups (rodadas, aquisições, ecossistema brasileiro), SaaS B2B (métricas, tendências de mercado), IPOs e movimentos do setor.
+
+## Outros interesses
+
 - Mercado contábil (reforma tributária, contabilidade, obrigações fiscais, automação)
 - Porto Alegre e Rio Grande do Sul (economia local, negócios, cidade)
 

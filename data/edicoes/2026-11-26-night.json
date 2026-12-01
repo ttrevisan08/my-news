@@ -1,0 +1,87 @@
+{
+  "data": "2026-11-26",
+  "fonte": "the-news-night",
+  "titulo": "The News At Night #359 — 26/11/2026",
+  "link": "https://thenewscc.beehiiv.com/p/night-359",
+  "categorias": [
+    "MUNDO",
+    "NEGÓCIOS",
+    "ECONOMIA",
+    "BRASIL",
+    "TECNOLOGIA",
+    "FOTO DO DIA"
+  ],
+  "manchetes": [
+    {
+      "categoria": "MUNDO",
+      "manchete": "Refinaria em chamas",
+      "imagens": [],
+      "texto": "Os houthis, rebeldes do Iêmen aliados ao Irã, dizem ter atacado a maior refinaria da Arábia Saudita. Os sauditas só confirmam que derrubaram quatro drones, mas uma fonte ligada ao caso garante que Ras Tanura foi acertada.\n\nA refinaria tem o tamanho de Chicago, processa 550 mil barris/dia e fica próxima a um dos maiores terminais de exportação de petróleo do mundo. Para se ter uma ideia, a nuvem de fumaça foi vista do espaço — confira as imagens de um satélite aqui.\n\nNot the first... Na terça, a torre mais alta de Riad foi atacada pela segunda vez em menos de uma semana, e 11 pessoas ficaram feridas. Desde julho, na esteira da guerra entre EUA e Irã, a escalada já cancelou voos e adiou eventos no reino. (Aprofunde)"
+    },
+    {
+      "categoria": "NEGÓCIOS",
+      "manchete": "Bloqueio nada fictício",
+      "imagens": [],
+      "texto": "O Grupo Fictor foi alvo de uma operação da Polícia Civil de São Paulo nesta quinta. A suspeita é de captação fraudulenta, faturamento simulado e ocultação de patrimônio. A Justiça mandou bloquear até R$ 4,3 bilhões de 233 investigados.\n\nOs administradores teriam captado mais de R$ 4 bilhões, a maioria de pessoas físicas, com promessa de rendimento fixo sem lastro. As suspeitas de crimes apareceram depois que o grupo pediu recuperação judicial, em fevereiro.\n\nO seu sentimento de “o nome não é estranho” tem motivo. Em nov/2025, a Fictor anunciou que iria comprar o Master, de Daniel Vorcaro. No dia seguinte, a PF prendeu o banqueiro, e o Banco Central decretou a liquidação do banco. (Aprofunde)"
+    },
+    {
+      "categoria": "NEGÓCIOS",
+      "manchete": "Croc, croc, quem é?",
+      "imagens": [],
+      "texto": "É a sua comida pedindo para ser ouvida. A rede britânica de supermercados Waitrose apontou o texture-maxxing — maximizar a textura — como uma das tendências do ano: pratos que juntam “crocrância” e maciez na mesma mordida.\n\nSegundo a rede, as vendas de óleo de pimenta crocante cresceram 13x, a pasta de amendoim crocante vendeu mais que a lisa, e o guioza de frango vendeu 116% mais. Nas sobremesas, as vendas de pavê de chocolate dobraram em relação a 2025.\n\nVai além dos britânicos… Um levantamento da Nestlé nos EUA mostra que 75% da Geração Z e 80% dos millennials buscam textura quando bate a vontade de beliscar. No TikTok, a hashtag #crunchtok já soma 1,5 bilhão de visualizações. (Aprofunde)"
+    },
+    {
+      "categoria": "ECONOMIA",
+      "manchete": "Cotado para Fazenda, Trabuco vai a Brasília para reunião com Lula",
+      "imagens": [],
+      "texto": ""
+    },
+    {
+      "categoria": "MUNDO",
+      "manchete": "Tempestades nos EUA causam transtornos no tráfego aéreo, deixando quase 800 mil pessoas sem voos",
+      "imagens": [],
+      "texto": ""
+    },
+    {
+      "categoria": "MUNDO",
+      "manchete": "Presidente da França, Emmanuel Macron, chama a carne brasileira de “dopada”",
+      "imagens": [],
+      "texto": ""
+    },
+    {
+      "categoria": "BRASIL",
+      "manchete": "Lula e Cleitinho Azevedo se encontram e falam sobre omissão de dívidas de MG",
+      "imagens": [],
+      "texto": ""
+    },
+    {
+      "categoria": "TECNOLOGIA",
+      "manchete": "FIFA sofre ataque hacker e tem dados vazados",
+      "imagens": [],
+      "texto": ""
+    },
+    {
+      "categoria": "MUNDO",
+      "manchete": "No Afeganistão, um decreto ordena que os nomes das mulheres sejam substituídos por apelidos",
+      "imagens": [],
+      "texto": ""
+    },
+    {
+      "categoria": "FOTO DO DIA",
+      "manchete": "Foto do dia",
+      "imagens": [
+        {
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/884e9af1-28b7-4ca8-a476-a7546c94bec8/image.png?t=1795715639",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "O tradicional desfile de Ação de Graças da Macy's, em Nova York, foi reprogramado para sábado por causa do mau tempo. É a primeira vez em 100 anos de história que o evento foi adiado. (Imagem: AFP | Reprodução)"
+    },
+    {
+      "categoria": "ECONOMIA",
+      "manchete": "Fechamento do mercado",
+      "imagens": [],
+      "texto": "DÓLAR: -1,25% | R$ 5,74 · BITCOIN: +0,81% | US$ 60.874 · EURO: -1,31% | R$ 6,30 · IBOVESPA: +6,07% | 176.799 pts · S&P 500: 0,00% | 7.182,78 pts · NASDAQ: 0,00% | 23.585,80 pts"
+    }
+  ]
+}

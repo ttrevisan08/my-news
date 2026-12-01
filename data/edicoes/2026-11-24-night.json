@@ -1,0 +1,101 @@
+{
+  "data": "2026-11-24",
+  "fonte": "the-news-night",
+  "titulo": "The News At Night #357 — 24/11/2026",
+  "link": "https://thenewscc.beehiiv.com/p/night-357",
+  "categorias": [
+    "ECONOMIA",
+    "TECNOLOGIA",
+    "BRASIL",
+    "MUNDO",
+    "ESPORTES",
+    "NEGÓCIOS",
+    "NEED TO KNOW",
+    "FOTO DO DIA"
+  ],
+  "manchetes": [
+    {
+      "categoria": "ECONOMIA",
+      "manchete": "Caneta no papel",
+      "imagens": [],
+      "texto": "Lula sancionou sem vetos o pacote de ajuste fiscal, poucas horas depois de a Câmara concluir a votação. Pelas projeções da equipe econômica, as medidas devem aliviar as contas públicas de 2027 entre R$ 45 bilhões e R$ 56 bilhões.\n\nO texto desagradou aos dois lados: O mercado acha o corte tímido, e a esquerda teme que o aperto trave investimentos. O presidente da Câmara, Hugo Motta, defendeu um novo pacote ainda neste ano.\n\nEm paralelo, deputados do PT protocolaram um projeto para tirar a verba de universidades do arcabouço fiscal. Já Lula teria autorizado a Fazenda a preparar uma PEC para frear as despesas obrigatórias da União, o que pode mexer em saúde e educação. (Aprofunde)"
+    },
+    {
+      "categoria": "TECNOLOGIA",
+      "manchete": "Chip, chip, hurra?",
+      "imagens": [],
+      "texto": "🇺🇸\n\nDepois do retorno de Jensen Huang à Nvidia, as ações da empresa dispararam 31,5%. Quem saiu ganhando foi Donald Trump, com um lucro estimado de até US$ 15 milhões.\n\nO número não é cravado, porque as declarações financeiras do presidente mostram só faixas de valores. No último registro, em agosto, ele tinha entre US$ 13 e 62 milhões em ações da companhia de chips.\n\nA título de curiosidade, no fim de 2024, esse valor era inferior a US$ 1,3 milhão. O que se sabe é (i) que a fatia cresceu e (ii) que, desde então, ele negociou as ações pelo menos 103x em dois anos.\n\nUm senador democrata já pede investigação sobre negociações de ações feitas antes do anúncio do retorno do Jensen. A Casa Branca diz que a carteira dele é gerida por terceiros e que os bens estão em um fundo dos filhos. (Aprofunde)"
+    },
+    {
+      "categoria": "BRASIL",
+      "manchete": "Lula feat. Bad Bunny",
+      "imagens": [],
+      "texto": "A posse de Lula, em 5 de janeiro, deve ter sotaque internacional: Bad Bunny e Roger Waters já teriam acertado participação — e Manu Chao e Tom Morello estão em negociação. Entre os brasileiros, BaianaSystem e Igor Kannário são cotados.\n\nA ideia é repetir o Festival do Futuro de 2023, com palcos montados na Esplanada. Desta vez, o governo do DF estima receber cerca de 1 milhão de pessoas na capital.\n\nQuem fica de fora é Milei. Segundo auxiliares de Lula, nem ele nem seu chanceler serão convidados, após ataques do governo argentino às eleições brasileiras. Já os ex-presidentes Macri e Alberto Fernández devem receber convites. (Aprofunde)"
+    },
+    {
+      "categoria": "BRASIL",
+      "manchete": "Relatório da PF exclui mensagens e contrato de Vorcaro com esposa de Moraes",
+      "imagens": [],
+      "texto": ""
+    },
+    {
+      "categoria": "MUNDO",
+      "manchete": "Cantora iraniana e equipe recebem chibatadas após show sem hijab",
+      "imagens": [],
+      "texto": ""
+    },
+    {
+      "categoria": "BRASIL",
+      "manchete": "Nunes Marques vai relatar pedido de Vorcaro para tirar caso Master da presidência do STF",
+      "imagens": [],
+      "texto": ""
+    },
+    {
+      "categoria": "MUNDO",
+      "manchete": "Tempestades nas duas costas dos EUA ameaçam viagens de Ação de Graças",
+      "imagens": [],
+      "texto": ""
+    },
+    {
+      "categoria": "BRASIL",
+      "manchete": "Moraes se declara suspeito em inquérito que trata sobre interferência estrangeira nas eleições",
+      "imagens": [],
+      "texto": ""
+    },
+    {
+      "categoria": "ESPORTES",
+      "manchete": "Senegal continua vencedor da Copa Africana de Nações, após decisão do Tribunal Arbitral do Esporte",
+      "imagens": [],
+      "texto": ""
+    },
+    {
+      "categoria": "NEGÓCIOS",
+      "manchete": "Ações da Anthropic caem abaixo do preço do IPO, de US$ 83",
+      "imagens": [],
+      "texto": ""
+    },
+    {
+      "categoria": "NEED TO KNOW",
+      "manchete": "Need to know",
+      "imagens": [],
+      "texto": "• O diário do Papa Francisco revela que ele afirmou ter visto o diabo três vezes"
+    },
+    {
+      "categoria": "FOTO DO DIA",
+      "manchete": "Foto do dia",
+      "imagens": [
+        {
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/50fdcf41-1844-418f-a88a-3e780d7dc305/image.png?t=1795551497",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "Trump concedeu o tradicional perdão presidencial aos perus Freedom e Feathers, na Casa Branca, ritual ligado ao Thanksgiving. Brincando, ele disse que Feathers seria poupado mesmo depois de ter fugido para os arbustos. (Imagem: Fox News | Reprodução)"
+    },
+    {
+      "categoria": "ECONOMIA",
+      "manchete": "Fechamento do mercado",
+      "imagens": [],
+      "texto": "DÓLAR: -0,27% | R$ 5,91 · BITCOIN: -2,81% | US$ 59.442 · EURO: +0,31% | R$ 6,43 · IBOVESPA: -0,43% | 164.089 pts · S&P 500: -0,49% | 7.201,69 pts · NASDAQ: -1,48% | 23.733,54 pts"
+    }
+  ]
+}

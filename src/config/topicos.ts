@@ -19,6 +19,11 @@ export type Topico = {
   cor: { claro: string; escuro: string };
   /** Categorias (h6) do The News que alimentam o tópico. */
   categorias: string[];
+  /**
+   * Foco principal do leitor (ver perfil.md): a home mostra estes tópicos primeiro, em destaque
+   * ("Seus focos"), na ordem em que aparecem em TOPICOS, e os repete só aqui, não na grade "Por assunto".
+   */
+  destaque?: boolean;
 };
 
 export const TOPICOS: readonly Topico[] = [
@@ -33,10 +38,11 @@ export const TOPICOS: readonly Topico[] = [
   {
     slug: "tecnologia",
     titulo: "Tecnologia e IA",
-    descricao: "Inteligência artificial, big techs, chips e inovação.",
+    descricao: "Inteligência artificial, produtos, big techs, chips e infraestrutura.",
     emoji: "🤖",
     cor: { claro: "#7e22ce", escuro: "#d8b4fe" },
     categorias: ["TECNOLOGIA", "TECH"],
+    destaque: true,
   },
   {
     slug: "brasil",
@@ -65,10 +71,11 @@ export const TOPICOS: readonly Topico[] = [
   {
     slug: "negocios",
     titulo: "Negócios",
-    descricao: "Empresas, startups, varejo e grandes movimentos do setor.",
+    descricao: "Empresas, startups, SaaS B2B e os grandes movimentos do mercado.",
     emoji: "💼",
     cor: { claro: "#475569", escuro: "#cbd5e1" },
     categorias: ["NEGÓCIOS"],
+    destaque: true,
   },
   {
     slug: "saude",
@@ -108,7 +115,7 @@ export const TOPICOS: readonly Topico[] = [
     descricao: "Tendências, comportamento e assuntos que viralizaram.",
     emoji: "✨",
     cor: { claro: "#a21caf", escuro: "#f0abfc" },
-    categorias: ["TENDÊNCIA", "TRENDING"],
+    categorias: ["TENDÊNCIA", "TENDÊNCIAS", "TRENDING", "ENTRETENIMENTO", "VARIEDADES", "CURTINHAS", "DICAS", "HAPPY HOUR", "FOTO DO DIA"],
   },
 ];
 
@@ -123,4 +130,10 @@ export const TOPICO_FALLBACK: Topico = {
 };
 
 /** Categorias do The News que não entram nas páginas de tópico (QUICK TAKES é simplesmente ignorada). */
-export const CATEGORIAS_IGNORADAS: readonly string[] = ["ABERTURA", "QUICK TAKES"];
+export const CATEGORIAS_IGNORADAS: readonly string[] = ["ABERTURA", "QUICK TAKES", "NEED TO KNOW"];
+
+/**
+ * Categorias que de propósito não têm tópico: caem em "Outros assuntos" sem gerar aviso no `verificar`.
+ * "NIGHT" = notícia da edição noturna que a heurística de scripts/fontes/thenews-night.ts não soube classificar.
+ */
+export const CATEGORIAS_SEM_TOPICO_ESPERADO: readonly string[] = ["NIGHT"];

@@ -2,7 +2,7 @@ import { normalizar } from "./topicos";
 import type { Manchete } from "./conteudo";
 
 /** Uma história do índice, com o dia e o link da edição de origem. */
-export type Historia = Manchete & { data: string; link: string };
+export type Historia = Manchete & { data: string; link: string; fonte?: string };
 
 export type Candidato = { titulo: string; texto?: string; html?: string; links: { href: string }[] };
 
@@ -25,6 +25,8 @@ function dataDoLink(href: string): string | null {
   return m ? `${m[3]}-${m[2]}-${m[1]}` : null;
 }
 
+const semQuery = (u: string) => u.split(/[?#]/)[0].replace(/\/$/, "");
+
 const MINIMO = 7;
 const PANORAMA = /^um (tour|giro)\b/i;
 
@@ -44,10 +46,14 @@ export function casarItens(itens: Candidato[], candidatas: Historia[], universo:
   const pares: { i: number; h: Historia; score: number }[] = [];
   itens.forEach((it, i) => {
     const datas = new Set(it.links.map((l) => dataDoLink(l.href)).filter((d): d is string => !!d));
+    const links = it.links.map((l) => l.href);
     const a = palavras(`${it.titulo} ${it.texto ?? semTags(it.html ?? "")}`);
     for (const h of candidatas) {
       if (PANORAMA.test(h.manchete)) continue; // "Um tour pelas principais notícias…" reúne vários assuntos
-      if (datas.size && !datas.has(h.data)) continue;
+      // edição noturna (link /p/night-NNN, sem data na URL): só casa se o item linka exatamente essa edição
+      if (h.fonte === "the-news-night") {
+        if (!it.links.some((l) => semQuery(l.href) === semQuery(h.link))) continue;
+      } else if (datas.size ? !datas.has(h.data) : links.some((l) => /\/p\/night-/.test(l))) continue;
       let score = 0;
       for (const w of a) if (pals.get(h)!.has(w)) score += idf(w);
       if (normalizar(it.titulo) === normalizar(h.manchete)) score += 100;

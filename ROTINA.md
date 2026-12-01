@@ -6,16 +6,33 @@ Convenção: `<domingo>` é o domingo que abre a semana, no formato `AAAA-MM-DD`
 
 ## Passos
 
-1. **Coletar as edições.** Rode `npm run coletar -- --semana <domingo>`. O comando salva o conteúdo completo em `.cache/thenews/` e os índices em `data/edicoes/` (data, título, link e, para cada manchete: categoria, `imagens` e `texto`, o corpo da história que o site usa como explicação). O índice só inclui imagens editoriais da história (com o crédito, como "Imagem: Fulano | Agência"); pixels, cabeçalho, rodapé, enquete e criativos de patrocinadores são descartados, e `ABERTURA`/`QUICK TAKES` ficam só com a manchete. Anote quantas histórias saíram sem imagem na saída do comando: é normal que algumas não tenham.
-2. **Escrever a coletânea.** Leia `.cache/thenews/*.json`, o `perfil.md` e o `content/TEMPLATE-coletanea.md`. Escreva `content/coletaneas/<domingo>.md` seguindo o template, incluindo o frontmatter e a ordem das seções (veja "Estrutura da coletânea" abaixo). Leia as diretrizes de escrita no comentário do topo do template.
+1. **Coletar as edições.** Rode `npm run coletar -- --semana <domingo>`. O comando salva o conteúdo completo em `.cache/thenews/` e os índices em `data/edicoes/` (data, título, link e, para cada manchete: categoria, `imagens` e `texto`, o corpo da história que o site usa como explicação). Além das 7 edições da manhã, ele busca as edições noturnas (**The News At Night**, veja "Fontes" abaixo); use `--sem-night` para pular essa etapa. Anote quantas histórias saíram sem imagem na saída do comando: é normal que algumas não tenham.
+   - **Nunca deixe de fora gráficos e imagens explicativas.** O índice guarda todas as imagens editoriais de cada história (não só a primeira), com o crédito e um `tipo` (`grafico` ou `foto`). Só são descartados pixels de rastreamento, capas, rodapé, enquete e criativos de patrocinadores (arquivo de marca como Magalu/KTO, ou imagem cujo link tem cara de anúncio: `utm_*`, `partner_id`, domínio de patrocinador). Um gráfico que linka para a fonte **é mantido**. Depois de coletar, confira o resumo de imagens (histórias com imagem e total de imagens): se uma história saiu com menos imagens do que a edição original, ajuste as regras em `scripts/fontes/thenews.ts` (`ARQUIVO_IGNORADO`, `LINK_PATROCINADO`) antes de seguir.
+2. **Escrever a coletânea.** Leia `.cache/thenews/*.json` (inclui as noites, `AAAA-MM-DD-night.json`), o `perfil.md` e o `content/TEMPLATE-coletanea.md`. Escreva `content/coletaneas/<domingo>.md` seguindo o template, incluindo o frontmatter e a ordem das seções (veja "Estrutura da coletânea" abaixo). Leia as diretrizes de escrita no comentário do topo do template.
 3. **(Opcional) Em alta no X.** Se tiver acesso, use os trends públicos do X e cruze com as manchetes da semana para preencher a seção "Em alta no X". Sem acesso, mantenha a frase padrão do template.
 4. **Verificar a coletânea.** Rode `npm run verificar -- content/coletaneas/<domingo>.md`.
    - Qualquer linha `ERRO` precisa ser corrigida antes de seguir (seção faltando, `###` que não é um tópico, item sem link, Top 5 sem 5 itens...). O comando sai com código 1 nesse caso.
    - Leia as linhas `AVISO`. Em especial, **`categorias SEM tópico`**: são categorias do The News que apareceram nas edições da semana e não estão mapeadas. Elas caem no card "Outros assuntos". Adicione cada uma em `categorias` do tópico certo em `src/config/topicos.ts` (veja abaixo) e rode `verificar` de novo; depois, cubra o assunto em "### Outros assuntos" ou no tópico correto.
    - Linhas `INFO` indicam tópicos que têm manchetes no índice, mas ainda não têm seção na coletânea.
 5. **Validar o site.** Rode `npm run build && npm run lint`. Corrija o que falhar antes de seguir.
-6. **Conferir o site.** Você não precisa colar imagens nem explicações no markdown: `/resumos/<domingo>` e `/topicos/<slug>` mostram sozinhas, a partir de `data/edicoes`, a miniatura, a explicação curta e o "Ler mais" de cada história (e as miniaturas do Top 5, quando o item casa com uma história do índice). Escreva a coletânea como sempre, com as suas palavras e o link da edição.
+6. **Conferir o site.** Você não precisa colar imagens nem explicações no markdown: `/resumos/<domingo>` e `/topicos/<slug>` mostram sozinhas, a partir de `data/edicoes`, as imagens, a explicação curta e o "Ler mais" de cada história (e as imagens do Top 5, quando o item casa com uma história do índice). Fotos aparecem como miniatura; **gráficos e infográficos aparecem sem corte** e todas as imagens adicionais ficam visíveis no cartão (não só atrás do "Ler mais"); tocar numa imagem a amplia. Abra pelo menos uma história com gráfico para conferir. Escreva a coletânea como sempre, com as suas palavras e o link da edição.
 7. **Publicar.** Faça `git add content data` (e `src/config/topicos.ts`, se mudou), depois `git commit -m "coletânea <domingo>"` e `git push`. A Vercel faz o deploy automaticamente.
+
+## Prioridades de conteúdo (leia antes de escrever)
+
+1. **Gráficos e imagens explicativas nunca ficam de fora.** O site mostra as imagens do índice sozinho; a sua parte é garantir que o item da coletânea aponte para a edição certa (é isso que casa o item com a história e suas imagens) e citar o gráfico no texto quando ele for o ponto da notícia ("um gráfico do Financial Times mostra...").
+2. **Tecnologia e Negócios têm prioridade** (ver `perfil.md`). Na prática:
+   - **Top 5:** pelo menos 1 item de Tecnologia ou Negócios quando a semana tiver notícia relevante nessas áreas (idealmente 2). Se as manchetes macro (política, dólar) tomarem o Top 5 inteiro, reveja: tire ou funda itens parecidos.
+   - **Por tema:** as seções "Tecnologia e IA" e "Negócios" devem ser **mais ricas que a média**: panorama de 2 a 3 frases, mais itens, 2 a 3 frases por item com os números e nomes que explicam a notícia (valores, empresas, como funciona), sempre com o link da edição.
+   - **Para você:** pelo menos metade dos itens ligada a Tecnologia/Negócios (IA, startups, SaaS B2B), com o porquê para você; o resto segue os outros interesses do perfil.
+   - **Em alta no X:** priorize os assuntos de Tecnologia e Negócios entre os que estiverem em alta, sem inventar: só o que de fato apareceu nos trends públicos.
+   - Itens de Tecnologia e Negócios também podem citar as edições noturnas (links `/p/night-NNN`).
+
+## Fontes
+
+- **The News** (manhã): `https://thenewscc.beehiiv.com/p/DD-MM-AAAA`. Fonte principal, uma edição por dia, com categorias `h6`.
+- **The News At Night** (noite): `https://thenewscc.beehiiv.com/p/night-NNN` (fonte `the-news-night`; arquivo `data/edicoes/AAAA-MM-DD-night.json`, ao lado do da manhã, que continua intacto). O coletor descobre os números pelo `sitemap.xml` público (lastmod perto da semana) e **confirma a data lendo cada página** ("26/11/2026" na descrição). A edição noturna não tem `h6`: os blocos são separados por um título "…." e cada um começa com um rótulo em MAIÚSCULAS (NEED TO KNOW, FOTO DO DIA, FECHAMENTO DO MERCADO, COLLAB COM …, ASPAS DO DIA, AROUND THE WEB, EXTRA, DÊNIUS GAMES…) ou com a manchete da notícia (título com minúsculas). O parser (`scripts/fontes/thenews-night.ts`) mantém as notícias, o NEED TO KNOW, a FOTO DO DIA (com a imagem) e o FECHAMENTO DO MERCADO (dólar, bitcoin, euro, Ibovespa...), e descarta COLLAB (anúncio), jogos, enquete, indicação, extras, aspas e redes sociais. Como não há categoria, ela é inferida por palavras-chave (Tecnologia e Negócios pesam mais): é uma heurística de organização, ajustável em `REGRAS_CATEGORIA`. Notícia que não encaixa fica na categoria `NIGHT` (vai para "Outros assuntos", sem aviso no `verificar`); cada tópico do NEED TO KNOW que é classificado vira um item próprio (só com a manchete) e o restante fica junto em `NEED TO KNOW`, que não entra nos tópicos. No site, a noite aparece como "The News At Night" no dia correspondente, com link para a edição noturna.
+- **Não usadas, e por quê:** *The Bizness* (`the-bizness.beehiiv.com`) mostra "Account no longer exists", o feed dá 404 e `business.thenews.com.br` cai num muro de inscrição; *The Tech Drop* é outra newsletter (dicas de consumo), não é da família The News. Fontes em inglês (TechCrunch etc.) ficam de fora: o site é pt-BR e há fonte da família funcionando.
 
 ## Estrutura da coletânea
 
@@ -28,6 +45,7 @@ A home, as páginas `/topicos/<slug>` e `/resumos/<domingo>` leem a coletânea d
    - primeiro um parágrafo de **Panorama** (1 a 3 frases, com as suas palavras: o contexto e por que o assunto importou na semana);
    - depois uma lista com as principais histórias. Cada item: `**Título curto.**` + resumo de 1 a 2 frases + link(s) em markdown para a(s) edição(ões), por exemplo `([edição de 24/11](https://thenewscc.beehiiv.com/p/24-11-2026))`.
    - **Omita** os tópicos sem notícia na semana. Política não tem categoria própria no The News, então só aparece se você escrever essa seção.
+   Tecnologia e IA e Negócios vêm mais completos que os demais (ver "Prioridades de conteúdo").
 3. `## Temas recorrentes`, `## Para você`, `## Em alta no X` e `## Para acompanhar na próxima semana`, como no template.
 
 ## Tópicos e categorias (`src/config/topicos.ts`)
@@ -36,7 +54,8 @@ Esse é o único arquivo a editar para mudar a organização do site. Cada tópi
 
 - **Mapear uma categoria nova** a um tópico existente: acrescente o nome dela em `categorias` desse tópico.
 - **Criar um tópico novo**: acrescente um item em `TOPICOS` (a posição define a ordem dos cards, e as páginas `/topicos/<slug>` passam a existir sozinhas). Use o `titulo` dele como `###` nas coletâneas.
-- `ABERTURA` e `QUICK TAKES` são ignoradas nas páginas de tópico (`QUICK TAKES` é simplesmente ignorada).
+- `destaque: true` marca os focos do leitor (hoje **Tecnologia e IA** e **Negócios**): a home os mostra primeiro, em cards grandes na seção "Seus focos", e não os repete na grade "Mais assuntos da semana". Para mudar os focos, mexa só nessa flag.
+- `ABERTURA`, `QUICK TAKES` e `NEED TO KNOW` (resto da edição noturna) são ignoradas nas páginas de tópico.
 - **Categorias sem mapeamento** não somem: caem no tópico "Outros assuntos", que só aparece na home quando tem conteúdo. Por isso o passo 4 olha a saída do `verificar` e mapeia as categorias novas.
 
 ## Como o site usa os dados
@@ -49,7 +68,7 @@ Esse é o único arquivo a editar para mudar a organização do site. Cada tópi
 ## Regras de direitos autorais
 
 - O repositório guarda apenas **manchetes, links e resumos próprios**, escritos com as palavras da rotina.
-- **Exceção intencional:** `data/edicoes/` guarda também o corpo de cada história (campo `texto`, usado como explicação no site) e as URLs das imagens com seus créditos. As imagens são carregadas direto do CDN do Beehiiv (hotlink); nenhum arquivo de imagem é copiado para o repositório. Nunca grave texto ou imagem de patrocinador (APRESENTADO POR, Magalu, KTO etc.).
+- **Exceção intencional:** `data/edicoes/` guarda também o corpo de cada história (campo `texto`, usado como explicação no site) e as URLs das imagens com seus créditos. As imagens são carregadas direto do CDN do Beehiiv (hotlink); nenhum arquivo de imagem é copiado para o repositório. Nunca grave texto ou imagem de patrocinador (APRESENTADO POR, COLLAB COM …, Magalu, KTO etc.).
 - Na coletânea em markdown, continue sem copiar trechos longos: escreva com as suas palavras.
 - Todo cartão e todo item linkam a edição original ("Leia na edição de DD/MM").
 - A pasta `.cache/` guarda o texto completo de todas as seções (inclusive patrocinadores e Quick takes) só para consulta local e **nunca vai para o git** (já está no `.gitignore`). Não use `git add -f` nela.

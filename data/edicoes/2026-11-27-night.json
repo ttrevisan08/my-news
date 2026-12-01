@@ -1,0 +1,100 @@
+{
+  "data": "2026-11-27",
+  "fonte": "the-news-night",
+  "titulo": "The News At Night #360 — 27/11/2026",
+  "link": "https://thenewscc.beehiiv.com/p/night-360",
+  "categorias": [
+    "ECONOMIA",
+    "NIGHT",
+    "TECNOLOGIA",
+    "BRASIL",
+    "MUNDO",
+    "NEED TO KNOW",
+    "FOTO DO DIA"
+  ],
+  "manchetes": [
+    {
+      "categoria": "ECONOMIA",
+      "manchete": "Retrato do bolso brasileiro",
+      "imagens": [],
+      "texto": "🇧🇷\n\nO desemprego no Brasil igualou o menor nível da história. A taxa ficou em 5,1% no trimestre até outubro, com o recorde de 103,7 milhões de pessoas trabalhando. Em média, cada trabalhador ganha R$ 3.812 por mês, 3,5% a mais que há um ano.\n\nO IBGE ainda mostra que a renda familiar mensal chegou a R$ 9.255,53. Mas a média esconde um abismo: os 2,6% mais ricos concentram 19% da renda, e os 21,7% mais pobres ficam com 4,7%.\n\nSete em cada dez famílias vivem com até seis salários mínimos e dependem mais de aposentadorias e programas sociais. O Sudeste concentra, sozinho, metade da renda do país. (Aprofunde)"
+    },
+    {
+      "categoria": "NIGHT",
+      "manchete": "Dime quién manda",
+      "imagens": [],
+      "texto": "🇪🇸\n\nApós oito anos do governo de Pedro Sánchez, os espanhóis escolhem neste domingo entre manter ou não a esquerda no poder. As pesquisas colocam o PP, partido de centro-direito de Alberto Núñez Feijóo, um pouco à frente.\n\nContexto: Sánchez antecipou a eleição em oito meses após o Congresso rejeitar mudanças dele nas leis de moradia. A crise da habitação é o centro da campanha: os aluguéis e os imóveis subiram +80% em dez anos, e os salários não acompanharam.\n\nPara governar, é preciso ter 176 das 350 cadeiras. O PP dificilmente chega lá sem o Vox, partido de direita, que pode quase dobrar as 33 cadeiras que tem hoje. Já os aliados de Sánchez recuaram. (Aprofunde)"
+    },
+    {
+      "categoria": "TECNOLOGIA",
+      "manchete": "Corrida com assistência",
+      "imagens": [],
+      "texto": "O Uber Assist estreou ontem para pessoas com deficiência, idosos e gestantes. O motorista ajuda no embarque e no desembarque e guarda no porta-malas cadeiras de rodas e andadores dobráveis.\n\nComo funciona? A corrida só pode ser agendada pelo Uber Reserve, de 30 minutos a 90 dias antes, e tem preços similares ao Comfort. Os motoristas recebem orientações sobre atendimento inclusivo, e os carros são mais espaçosos.\n\nO teste chega aos poucos a dez capitais do país, incluindo São Paulo, Rio e Brasília. No Brasil, 14,4 milhões de pessoas têm alguma deficiência, e 77% delas já mudaram o jeito de se locomover por causa de preconceito. (Aprofunde)"
+    },
+    {
+      "categoria": "ECONOMIA",
+      "manchete": "Lula defende ajuste fiscal e diz ‘não se pode gastar dinheiro à toa’",
+      "imagens": [],
+      "texto": ""
+    },
+    {
+      "categoria": "BRASIL",
+      "manchete": "Dino manda Senado suspender emendas parlamentares de Flávio",
+      "imagens": [],
+      "texto": ""
+    },
+    {
+      "categoria": "ECONOMIA",
+      "manchete": "Com escolha de Trabuco para a Fazenda, dólar despenca 7% e opera a R$ 5,51",
+      "imagens": [],
+      "texto": ""
+    },
+    {
+      "categoria": "TECNOLOGIA",
+      "manchete": "Cloud One, carro-chefe da Força Aérea dos EUA é invadido",
+      "imagens": [],
+      "texto": ""
+    },
+    {
+      "categoria": "BRASIL",
+      "manchete": "Camilo Santana é convidado por Lula para ser ministro da Casa Civil",
+      "imagens": [],
+      "texto": ""
+    },
+    {
+      "categoria": "MUNDO",
+      "manchete": "Fontes dizem que os EUA pressionaram a Venezuela e o Iraque a considerarem a saída da OPEP",
+      "imagens": [],
+      "texto": ""
+    },
+    {
+      "categoria": "MUNDO",
+      "manchete": "Milhares de pessoas ainda estão sem energia elétrica após as tempestades que atingiram os EUA",
+      "imagens": [],
+      "texto": ""
+    },
+    {
+      "categoria": "NEED TO KNOW",
+      "manchete": "Need to know",
+      "imagens": [],
+      "texto": "• Argentina aprova lei contra bets, que proíbe patrocínio no esporte"
+    },
+    {
+      "categoria": "FOTO DO DIA",
+      "manchete": "Foto do dia",
+      "imagens": [
+        {
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/a5c945ea-f39b-4bf2-bbd9-0eeab447c1b5/image.png?t=1795805953",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "Hoje é oficialmente dia de Black Friday, e os americanos foram da ceia do Dia de Ação de Graças direto para as promoções — como manda a . Mesmo com o avanço das compras online, a data ainda é a que mais leva gente às lojas físicas no país. (Imagem: Daily Mail US | Reprodução)"
+    },
+    {
+      "categoria": "ECONOMIA",
+      "manchete": "Fechamento do mercado",
+      "imagens": [],
+      "texto": "DÓLAR: -4,00% | R$ 5,51 · BITCOIN: -1,28% | US$ 59.721 · EURO: -4,31% | R$ 6,03 · IBOVESPA: -0,18% | 176.481 pts · S&P 500: +1,60% | 7.297,49 pts · NASDAQ: +2,31% | 24.129,50 pts"
+    }
+  ]
+}
