@@ -1,0 +1,69 @@
+{
+  "data": "2026-12-04",
+  "fonte": "the-news-night",
+  "titulo": "The News At Night #365 — 04/12/2026",
+  "link": "https://thenewscc.beehiiv.com/p/night-365",
+  "categorias": [
+    "BRASIL",
+    "NIGHT",
+    "MUNDO",
+    "NEED TO KNOW",
+    "FOTO DO DIA",
+    "ECONOMIA"
+  ],
+  "manchetes": [
+    {
+      "categoria": "BRASIL",
+      "manchete": "Recalculando a rota pena",
+      "imagens": [],
+      "texto": "🇧🇷\n\nO STF começou a julgar hoje a Lei da Dosimetria, que muda o cálculo das penas do 8 de janeiro. O placar está 4 a 0 pela validação, e são necessários seis votos para formar maioria. Os ministros têm até 15/12 para votar.\n\nO que mudaria: Se uma mesma ação foi classificada como Golpe de Estado e também como abolição violenta do Estado Democrático de Direito, a menor pena seria desconsiderada da condenação.\n\nQuem agiu em meio à multidão, sem financiar nem liderar os atos, pode ter a pena reduzida em até dois terços.\n\nE o Bolsonaro no meio disso? Condenado a 27 anos e 3 meses, ele poderia ficar com a pena entre 19 e 22 anos, segundo estimativas. A redução, porém, não é automática, e um pedido de destaque pode adiar o desfecho para 2027. (Aprofunde)"
+    },
+    {
+      "categoria": "BRASIL",
+      "manchete": "Sócios, mas nem tanto",
+      "imagens": [],
+      "texto": "Os presidentes do Mercosul se reuniram hoje em Montevidéu, no Uruguai, na cúpula que passou a presidência do bloco para Javier Milei. O clima foi frio: Lula e o argentino nem se cumprimentaram na foto oficial.\n\nNo discurso, Lula fez a sua fala mais dura em encontros do Mercosul. Disse que o Brasil não aceitará que as regras sejam quebradas e, num trecho de improviso, bateu na mesa ao avisar que o país também negociará sozinho se os sócios fizerem o mesmo.\n\nO recado tinha endereço: Milei e Yamandú Orsi, presidente do Uruguai, têm sinalizado que querem romper o combinado. Pelas regras, os acordos comerciais são fechados em conjunto, e, segundo Lula, os sócios não podem ficar com o bônus e fugir do ônus. (Aprofunde)"
+    },
+    {
+      "categoria": "NIGHT",
+      "manchete": "Procuram-se homens",
+      "imagens": [],
+      "texto": "A partir de 2027, a Noruega vai permitir que universidades reservem vagas por gênero em cursos muito desequilibrados. Curiosamente, a medida busca atrair homens, já que as mulheres já são cerca de 60% dos candidatos ao ensino superior no país.\n\nQuem pediu: Oito instituições, para 19 cursos como psicologia, enfermagem e veterinária. A Universidade de Oslo quer ao menos 30% de homens em psicologia e 20% em criminologia, onde eles são cerca de 10% hoje.\n\nNa prática, um candidato pode passar à frente de uma candidata com nota maior. O governo vê risco em profissões que lidam com o público, mas críticos apontam que não há um pedido parecido para atrair mulheres à engenharia. (Aprofunde)"
+    },
+    {
+      "categoria": "MUNDO",
+      "manchete": "China lançou armamento via satélite contra míssil em teste espacial, segundo fontes",
+      "imagens": [],
+      "texto": ""
+    },
+    {
+      "categoria": "MUNDO",
+      "manchete": "Eisenkot, de Israel, corre contra o tempo para formar governo antes do prazo de domingo",
+      "imagens": [],
+      "texto": ""
+    },
+    {
+      "categoria": "NEED TO KNOW",
+      "manchete": "Need to know",
+      "imagens": [],
+      "texto": "• Fachin sinaliza que vai devolver caso Master para André Mendonça\n\n• Após 31 anos, Miriam Leitão é demitida pela Globo\n\n• Bitcoin atinge mínima em dois anos por receio sobre criptografia por AI\n\n• TRE do Ceará manteve hoje a condenação de Ciro Gomes por violência política de gênero\n\n• FGC afasta presidente após divulgação de conversas com Daniel Vorcaro\n\n• Governo define regras de jornada e folgas para o fim da escala 6x1\n\n• Nova York vai proibir bicicletas elétricas de alta velocidade"
+    },
+    {
+      "categoria": "FOTO DO DIA",
+      "manchete": "Foto do dia",
+      "imagens": [
+        {
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/639a8704-80be-402b-90b8-c40272157bf4/image.png?t=1796419166",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "Um incêndio em Sarov, na Rússia, matou cinco funcionários do centro de pesquisa nuclear onde nasceu a primeira bomba atômica soviética. Segundo a AIEA, o acidente aconteceu durante um experimento com explosivos não atômicos, e o fogo foi controlado. (Imagem: 9News)"
+    },
+    {
+      "categoria": "ECONOMIA",
+      "manchete": "Fechamento do mercado",
+      "imagens": [],
+      "texto": "DÓLAR: +0,40% | R$ 5,70 · BITCOIN: -8,57% | US$ 48.251 · EURO: +0,55% | R$ 6,18 · IBOVESPA: -0,25% | 170.274 pts · S&P 500: -1,47% | 7.297,07 pts · NASDAQ: -2,37% | 24.186,78 pts"
+    }
+  ]
+}

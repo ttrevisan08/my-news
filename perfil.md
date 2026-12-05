@@ -18,6 +18,8 @@ Este arquivo define o foco da seção **"Para você"** e o peso de cada assunto 
 
 - Economia e mercado financeiro (juros, câmbio, inflação, bolsa)
 - Política (Brasil, decisões que afetam empresas e economia)
+- Geopolítica e o cenário internacional, com um complemento pequeno do **Al Jazeera** (inglês, só neste tópico): 3 a 5 matérias por semana, resumidas em português, com crédito e link para o original. Isso não deve tirar espaço nem prioridade de Tecnologia e Negócios, nem entrar no Top 5 salvo se for claramente a maior notícia da semana.
+
 
 ## Pouco relevante
 

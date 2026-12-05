@@ -5,6 +5,7 @@ resumo: "Uma frase resumindo a semana."
 fontes:
   - The News
   - The News At Night
+  - Al Jazeera
 edicoes: 0
 geradoEm: "AAAA-MM-DDTHH:MM:SS-03:00"
 ---
@@ -24,7 +25,7 @@ DIRETRIZES DE ESCRITA (pode apagar este comentário ao gerar a coletânea)
   * Para você: pelo menos metade dos itens ligada a Tecnologia/Negócios.
   * Em alta no X: dê preferência aos assuntos de Tecnologia/Negócios que de fato estiverem em alta (nunca invente).
 - NUNCA omita gráficos e imagens explicativas: o site as mostra a partir de data/edicoes, mas só casa o item com a história se o link apontar a edição certa. Cite o gráfico no texto quando ele for o ponto da notícia.
-- Fontes: edições da manhã (/p/DD-MM-AAAA) e The News At Night (/p/night-NNN). Itens podem linkar as duas; para a noite use "[The News At Night de DD/MM](https://thenewscc.beehiiv.com/p/night-NNN)". Conte as duas em `edicoes`.
+- Fontes: edições da manhã (/p/DD-MM-AAAA), The News At Night (/p/night-NNN) e Al Jazeera (só em Geopolítica e mundo). Itens do The News podem linkar manhã e noite; para a noite use "[The News At Night de DD/MM](https://thenewscc.beehiiv.com/p/night-NNN)". Para o Al Jazeera, escolha 3 a 5 matérias da semana, resuma em pt-BR e linke com "([Al Jazeera](https://www.aljazeera.com/...))"; não as coloque no Top 5 a menos que alguma seja claramente a maior notícia da semana. Conte manhã, noite e os arquivos `*-aljazeera.json` em `edicoes`.
 - Preencha o frontmatter: semana = domingo que abre a semana (AAAA-MM-DD); edicoes = número de edições usadas.
 - Mantenha as seções, os títulos e a ordem exatamente como abaixo. Os "###" de "Por tema" seguem src/config/topicos.ts.
 - Depois de escrever, rode `npm run verificar -- content/coletaneas/<domingo>.md` e corrija o que ele apontar.
@@ -57,6 +58,7 @@ Omita os tópicos sem notícia na semana. Notícia de categoria sem tópico pró
 Panorama em 1 a 3 frases: o que dominou o assunto nesta semana e por que importa.
 
 - **Título curto do item.** Resumo de 1 a 2 frases. ([edição de DD/MM](https://link-da-edicao))
+- **Título curto do Al Jazeera.** Resumo em pt-BR de 1 a 2 frases. ([Al Jazeera](https://www.aljazeera.com/news/...))
 
 ### Tecnologia e IA
 

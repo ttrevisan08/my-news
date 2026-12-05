@@ -2,6 +2,7 @@ import { mkdir, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { buscarEdicao, type Edicao as EdicaoColetada } from "./fontes/thenews";
 import { buscarNights } from "./fontes/thenews-night";
+import { buscarAlJazeera } from "./fontes/aljazeera";
 
 const args = process.argv.slice(2);
 const arg = (nome: string) => {
@@ -25,11 +26,12 @@ function ultimoDomingo(): string {
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
 
 const cache = path.join(".cache", "thenews");
+const cacheAj = path.join(".cache", "aljazeera");
 const idx = path.join("data", "edicoes");
 
-/** Grava o conteúdo completo em .cache (fora do git) e o índice leve em data/edicoes. `nome` = AAAA-MM-DD ou AAAA-MM-DD-night. */
-async function salvar(ed: EdicaoColetada, nome: string) {
-  await writeFile(path.join(cache, `${nome}.json`), JSON.stringify(ed, null, 2));
+/** Grava o conteúdo completo em .cache (fora do git) e o índice leve em data/edicoes. `nome` = AAAA-MM-DD, AAAA-MM-DD-night ou AAAA-MM-DD-aljazeera. */
+async function salvar(ed: EdicaoColetada, nome: string, dirCache = cache) {
+  await writeFile(path.join(dirCache, `${nome}.json`), JSON.stringify(ed, null, 2));
   // ABERTURA sem manchete não agrega nada ao índice leve
   const secoesIdx = ed.secoes.filter((s) => !(s.categoria === "ABERTURA" && !s.manchete.trim()));
   const light = {
@@ -47,6 +49,7 @@ async function salvar(ed: EdicaoColetada, nome: string) {
         manchete: s.manchete,
         imagens: leve ? [] : s.imagens,
         texto: leve ? "" : s.texto,
+        ...(s.link ? { link: s.link } : {}),
       };
     }),
   };
@@ -68,6 +71,7 @@ async function main() {
 
   await mkdir(cache, { recursive: true });
   await mkdir(idx, { recursive: true });
+  await mkdir(cacheAj, { recursive: true });
 
   for (const [i, data] of datas.entries()) {
     if (i > 0) await sleep(800);
@@ -96,6 +100,28 @@ async function main() {
       }
     } catch (e) {
       console.error(`night: erro — ${(e as Error).message}`);
+    }
+  }
+
+  // Al Jazeera English (RSS gratuito): só para Geopolítica e mundo. O feed guarda ~25 itens, então rode ao fim da semana.
+  if (!args.includes("--sem-aljazeera")) {
+    const [ini, fim] = dia ? [dia, dia] : [datas[0], datas[datas.length - 1]];
+    try {
+      const { edicoes, feed } = await buscarAlJazeera(ini, fim);
+      await writeFile(path.join(cacheAj, `feed-${new Intl.DateTimeFormat("en-CA", { timeZone: "America/Sao_Paulo" }).format(new Date())}.json`), JSON.stringify(feed, null, 2));
+      const noFeed = feed.length ? `${feed[feed.length - 1].data} a ${feed[0].data}` : "vazio";
+      if (!edicoes.length) console.log(`aljazeera: nenhum item de geopolítica entre ${ini} e ${fim} (o feed cobre ${noFeed}, ${feed.length} itens)`);
+      let total = 0;
+      let comImagem = 0;
+      for (const e of edicoes) {
+        const r = await salvar(e, `${e.data}-aljazeera`, cacheAj);
+        total += e.secoes.length;
+        comImagem += r.comImg;
+        console.log(`${e.data} (aljazeera): ${e.secoes.length} itens, ${r.comImg} com imagem`);
+      }
+      if (edicoes.length) console.log(`aljazeera: ${total} itens mantidos, ${comImagem} com imagem (feed: ${feed.length} itens, ${noFeed})`);
+    } catch (e) {
+      console.error(`aljazeera: erro — ${(e as Error).message}`);
     }
   }
 }

@@ -5,8 +5,11 @@ const nextConfig: NextConfig = {
   cacheComponents: true,
   partialPrefetching: true,
   images: {
-    // As imagens das histórias vêm direto do CDN do Beehiiv (hotlink, sem otimizador).
-    remotePatterns: [{ protocol: "https", hostname: "media.beehiiv.com" }],
+    // As imagens vêm do CDN do Beehiiv (The News) e de www.aljazeera.com/wp-content/uploads (og:image do Al Jazeera), em hotlink.
+    remotePatterns: [
+      { protocol: "https", hostname: "media.beehiiv.com" },
+      { protocol: "https", hostname: "www.aljazeera.com" },
+    ],
   },
   async redirects() {
     return [

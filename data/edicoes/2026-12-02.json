@@ -1,0 +1,87 @@
+{
+  "data": "2026-12-02",
+  "fonte": "the-news",
+  "titulo": "The News — 02/12/2026",
+  "link": "https://thenewscc.beehiiv.com/p/02-12-2026",
+  "categorias": [
+    "BREAKING",
+    "BRASIL",
+    "MUNDO",
+    "NEGÓCIOS",
+    "TENDÊNCIA",
+    "QUICK TAKES"
+  ],
+  "manchetes": [
+    {
+      "categoria": "BREAKING",
+      "manchete": "",
+      "imagens": [],
+      "texto": "Aos 96 anos, morreu ontem à noite o lendário Warren Buffett, conhecido principalmente pela sua filosofia BUY AND HOLD e sua simplicidade, mesmo com estimados US$ 160 bilhões de patrimônio pessoal.\n\nEm vida, ele disse que doaria 99% da sua fortuna pessoal. Além disso, ao lado de Bill Gates, criou o The Giving Pledge, um programa para incentivar outros bilionários a doar a maior parte de suas fortunas. RIP."
+    },
+    {
+      "categoria": "BRASIL",
+      "manchete": "O Partido Liberal está rachando?",
+      "imagens": [
+        {
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/ab6ff034-c20e-4d66-aabe-5f58ca3787d3/image.png?t=1796153083",
+          "credito": "Imagem: Valter Campanato | Agência Brasil",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "Quando o presidente do partido senta para conversar com o governo, nem todo mundo na bancada gosta da ideia. A aproximação de Valdemar Costa Neto com Lula abriu uma \"crise de identidade\" no PL — dividido entre um grupo pragmático e outro alinhado a Bolsonaro.\n\nMas que aproximação seria essa? Valdemar tinha marcado uma reunião com Lula nesta terça, mas foi cancelada após a repercussão. Ele diz que era para tratar da anistia aos presos do 8 de Janeiro. Já Edinho Silva, presidente do PT, afirma que o encontro seria com ele, não com Lula, e que trataria sobre a aproximação do PL ao governo.\n\nEdinho também disse que o presidente do PL estaria negociando com ele o apoio de 30 deputados do partido para a base do governo — o que foi negado por Valdemar depois.\n\nMas a rachadura não é de agora. A situação já tinha esquentado na discussão sobre quem o PL apoiaria para a presidência da Câmara.\n\nA ala de Valdemar, mais ligada ao Centrão, queria apoiar a reeleição de Hugo Motta. Já o grupo liderado por Nikolas Ferreira, que já ameaçou sair do partido, prefere um nome de direita.\n\nCom o racha exposto, muitos eleitores de direita relembraram o passado de Valdemar: ele foi preso no Mensalão, dividiu cela com Zé Dirceu e já foi aliado de Lula.\n\n🧑‍⚖️ Enquanto isso, no STF…\n\nNa dança das cadeiras do STF, a música está perto de parar. Lula está cada vez mais próximo de escolher o próximo integrante da Corte, e o presidente do STJ, Luís Felipe Salomão, ganhou força nos últimos dias como nome de consenso.\n\nSalomão é um dos ministros mais próximos de Gilmar Mendes e Moraes. Aliados de Lula defendem que a indicação aconteça ainda nesta semana para o Senado ter tempo de fazer a sabatina neste ano.\n\nO que mais está acontecendo por aqui:\n\nGonet pede à PF complemento de relatórios sobre ministros e Master\n\nJorginho, do Flamengo, é flagrado no antidoping da Conmebol\n\nPSol confirma saída de Boulos; ministro deve anunciar filiação ao PT"
+    },
+    {
+      "categoria": "MUNDO",
+      "manchete": "ONU divulga o novo IDH dos países",
+      "imagens": [
+        {
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/9a0e1df3-bb40-43ae-85c6-a870cb47369f/image.png?t=1796175737",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "Faltou 0,002 para o Brasil passar de ano. Um órgão da ONU acabou de divulgar o Índice de Desenvolvimento Humano (IDH) de cada país, e o brasileiro foi de 0,769 em 2024 para 0,798 no ano passado, bem perto dos 0,800 que classificam um país como muito desenvolvido.\n\nO que é o IDH? É um índice que vai de 0 a 1 e mede o desenvolvimento dos países com base em saúde, educação e renda.\n\nMas tem um porém. Quando o índice é ajustado pela desigualdade, o número do Brasil cai para 0,642. Ou seja, ao considerar como renda, educação e expectativa de vida são distribuídas, o desempenho cai bastante.\n\nPor que isso importa? A desigualdade foi o ponto central do relatório, que aponta que o desenvolvimento humano está desacelerando. Nesse ritmo, o IDH global só chega ao patamar de \"muito alto\" por volta de 2060, e não em 2030.\n\nNo ranking, que reúne 193 países e territórios, o Brasil ficou na 83ª posição, empatado com a Colômbia e o Azerbaijão.\n\nChile, Argentina, Uruguai e Paraguai aparecem na frente, com classificação de alto desenvolvimento humano.\n\nNo topo estão países europeus, como Islândia e Noruega, e, no fim da lista, Sudão do Sul, Mali e Somália.\n\nA boa notícia é que estamos a 0,002 da elite do desenvolvimento humano. A má é que, para muita gente, o boletim ainda não mudou."
+    },
+    {
+      "categoria": "NEGÓCIOS",
+      "manchete": "A Amazon quer virar a nova Nvidia?",
+      "imagens": [
+        {
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/ff292ffd-3628-431f-bab4-fef132db5812/image.png?t=1796178171",
+          "credito": "Imagem: ITPro | Ross Kelly",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "A Amazon lançou nesta terça o Ergo, seu primeiro modelo de AI open-weight, ou seja, que qualquer empresa pode baixar e rodar nos próprios servidores. Mas o modelo é só a parte visível de um plano maior: tirar clientes da Nvidia.\n\nO Ergo tem 1,1 trilhão de parâmetros (as “conexões” que o modelo ajusta para aprender) e foi feito para tarefas longas, como agentes de AI que programam sozinhos.\n\nNo chip da própria Amazon, o Trainium3SR, o Ergo entrega mais de 400 tokens (pedaços de palavra) por segundo, e cerca de 2.200 no “modo turbo”, 5x mais rápido.\n\nO pulo do gato: ele foi desenhado para o chip da própria Amazon. Por seis meses, os times de modelo e de chip trabalharam colados, a ponto de passar um dia por semana no escritório um do outro.\n\nPor que isso importa?\n\nA Amazon quer vender o Trainium para outras empresas a partir do fim de 2027, brigando de frente com a Nvidia. A ideia é simples: quem instalar o modelo aberto da Amazon, o Ergo, vai querer usar os chips da própria empresa, já que eles foram feitos justamente para rodá-lo.\n\nAlém disso, a privacidade conta. Rodando o Ergo em casa, a empresa não precisa mandar seus dados (prompts, documentos) para donos de modelos fechados, como OpenAI e Anthropic. O receio é que essas informações ajudem a criar produtos concorrentes.\n\nApesar disso, a Nvidia segue dona do mercado — por muito. A Amazon ainda depende da mesma fábrica que ela, a taiwanesa TSMC, para produzir chips, e o chefe da área admite que a capacidade da TSMC ainda é o principal gargalo."
+    },
+    {
+      "categoria": "TENDÊNCIA",
+      "manchete": "Quantos treinos você registrou em 2026?",
+      "imagens": [
+        {
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/bfdeb746-652b-4bc3-9f44-4cb1407b7f99/image.png?t=1796177113",
+          "credito": "Imagem: Strava | Reprodução",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "O Strava — principal plataforma e rede social para treinos — acabou de divulgar seu relatório de 2026, que revelou as principais tendências nos treinos no Brasil e no mundo.\n\nPense que eles têm um volume de dados imenso, que permite literalmente fazer um raio-x dos hábitos de atividades físicas dos brasileiros. Então vamos a alguns highlights do report…\n\n🏃 Categorias: Por aqui, a corrida segue na liderança como a principal atividade física registrada, seguida por treinos de força e caminhada. Os treinos de força foram destaque de crescimento, com um aumento de 74% em relação ao ano passado.\n\nUm novo membro foi detectado: O número de vezes que um treino de força foi nomeado como “Hyrox” cresceu 5,8x. A partir de 2027, com esse boom, a modalidade vai ter uma categoria própria no app.\n\n⏰ Horário: No geral, o pico de registro das atividades ficou para depois do expediente. O brasileiro treina principalmente das 18h às 19h, o que é uma hora depois do pico de horário global, que é das 17h às 18h.\n\n🫂 Companhia: Mais de 1 em cada 4 horas de movimento no Strava aconteceu em companhia de outras pessoas. Principalmente pelo fator segurança, as mulheres têm 37% mais chance de treinar em grupo à noite.\n\nOutro dado curioso é que os pedais em grupo são 57% mais longos que os individuais. Ao mesmo tempo, eles têm 3x mais tempo de pausa do que os pedais solos. A fofoca e a resenha sempre dão energia… risos.\n\nEnquanto o treino acontece, a música continua. Mais de 70% dos brasileiros costumam ouvir algo enquanto se exercitam. Os artistas mais citados foram Pitbull, Shakira, BTS, Adele e SZA.\n\nO relatório ainda traz ranking de marcas de tênis, crescimento dos wearables e muito mais. Se você quiser se aprofundar, teremos uma entrevista exclusiva com a Rosana Fortes, líder do Strava no Brasil. Clique aqui para assistir ao vivo."
+    },
+    {
+      "categoria": "NEGÓCIOS",
+      "manchete": "A primeira sabatina de Jensen Huang",
+      "imagens": [
+        {
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/a1b1be80-d1a9-49ee-86ab-cabbab38786d/image.png?t=1796178780",
+          "credito": "Imagem: Evelyn Hockstein | Reuters",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "Após voltar ao trono da Nvidia, Jensen Huang foi chamado para dar explicações. O CEO depôs, a portas fechadas, no Congresso dos EUA sobre segurança nacional, seu caso com Alice Huang e o suposto contrabando de chips para a China.\n\nO que ele disse?\n\nLeis e Megaspeed: Afirmou que a Nvidia cumpriu as leis americanas sobre venda de chips avançados de AI e que, até onde sabia, a Megaspeed, empresa de nuvem de Singapura, não desviou processadores para a China.\n\nAlice Huang: Negou ter passado qualquer informação sensível da empresa a ela, investigada por ser supostamente uma espiã do governo chinês.\n\nEUA x China: Defendeu que os EUA precisam vencer a corrida da AI e alertou contra repetir o erro do 5G, já que restrições demais podem fortalecer rivais como a Huawei. Ainda assim, admitiu que nem toda venda deve ser liberada.\n\nPor que esses depoimentos importam? Porque o que Huang disse pode influenciar as leis americanas sobre venda de chips e, consequentemente, o futuro do mercado de AI.\n\nEsse foi apenas o primeiro episódio. A próxima parada é o Senado, onde está prevista uma audiência pública amanhã. Algumas perguntas devem se repetir, mas democratas também devem buscar esclarecimentos sobre a relação entre Jensen e Trump — que ajudou a articular sua volta para o cargo de CEO."
+    },
+    {
+      "categoria": "QUICK TAKES",
+      "manchete": "Quick takes",
+      "imagens": [],
+      "texto": ""
+    }
+  ]
+}

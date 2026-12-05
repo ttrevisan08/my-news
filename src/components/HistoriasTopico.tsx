@@ -1,5 +1,5 @@
 import { diaCurto } from "@/lib/formatar";
-import { diasSemDestaque, ehNight, idDia, type ResumoTopico } from "@/lib/semana";
+import { diasSemDestaque, idDia, rotuloFonte, type ResumoTopico } from "@/lib/semana";
 import { leadDoItem } from "@/lib/texto-historia";
 import { CartaoHistoria } from "./CartaoHistoria";
 
@@ -64,12 +64,12 @@ export function HistoriasTopico({ resumo, titulos }: { resumo: ResumoTopico; tit
             <div key={idDia(d)} className="mt-6">
               <Sub id={titulos ? `dia-${idDia(d)}` : undefined} className="text-sm font-semibold uppercase tracking-wider text-muted first-letter:uppercase">
                 {diaCurto(d.data)}
-                {ehNight(d) && <span className="normal-case"> · The News At Night</span>}
+                {rotuloFonte(d) && <span className="normal-case"> · {rotuloFonte(d)}</span>}
               </Sub>
               <ul className="mt-2 space-y-4">
                 {d.manchetes.map((m) => (
                   <li key={m.manchete}>
-                    <CartaoHistoria historia={{ ...m, data: d.data, link: d.link, fonte: d.fonte }} nivel={nivelDia} />
+                    <CartaoHistoria historia={{ ...m, data: d.data, link: m.link ?? d.link, fonte: d.fonte }} nivel={nivelDia} />
                   </li>
                 ))}
               </ul>

@@ -1,0 +1,103 @@
+{
+  "data": "2026-12-04",
+  "fonte": "the-news",
+  "titulo": "The News — 04/12/2026",
+  "link": "https://thenewscc.beehiiv.com/p/04-12-2026",
+  "categorias": [
+    "ANTES DE COMEÇAR",
+    "BRASIL",
+    "MUNDO",
+    "NEGÓCIOS",
+    "TECNOLOGIA",
+    "ECONOMIA",
+    "PESQUISA DO TIME",
+    "DICAS",
+    "QUICK TAKES"
+  ],
+  "manchetes": [
+    {
+      "categoria": "ANTES DE COMEÇAR",
+      "manchete": "A edição de hoje voltou no tempo",
+      "imagens": [],
+      "texto": "O editor acordou inspirado nas revistas de banca dos anos 2000. Por isso, resgatamos três manchetes que estampavam as capas da época:\n\nDepois de implementar a dieta do algodão na família, filha de Fernando desabafa: a felicidade é magra.\n\nSaiu da dieta? A verdade que ninguém conta: talvez esteja faltando disciplina.\n\nPersonal trainer de celebridades divulga as dietas loucas mais eficazes pra você ter o corpo de praia em 5 dias."
+    },
+    {
+      "categoria": "BRASIL",
+      "manchete": "Um giro pelas principais notícias do Brasil",
+      "imagens": [
+        {
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/cdf11b11-1569-462b-a528-902a56e1b59c/image.png?t=1796327628",
+          "credito": "Imagem: Meta",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "Agente de bolso. A Meta começou a divulgar no Instagram o Muse, seu novo agente pessoal de AI, que já funciona em português no WhatsApp, na web e nos aplicativos. Diferente de um chatbot comum, ele faz tarefas em segundo plano, como achar ofertas, fazer reservas e organizar o e-mail. Mais de 20 parceiros no Brasil ajudam o agente a comparar preços, consultar voos e comprar ingressos.\n\nDever de casa. O presidente do STF, Edson Fachin, deu dez dias para a PF completar os relatórios sobre ministros citados no celular de Daniel Vorcaro, dono do Banco Master. O pedido foi da PGR, que apontou lacunas como a falta de áudios e imagens. Os documentos mencionam Mendonça, Moraes, Toffoli e Nunes Marques, e a análise vai dizer se as conversas têm relevância penal.\n\nSaiu do papel. Logo após o Congresso promulgar a PEC da Segurança, Lula assinou a medida provisória que cria o Ministério da Segurança Pública. A pasta será comandada pelo vice-presidente Geraldo Alckmin, que prometeu \"combate diuturno\" ao crime organizado. O ministério vai integrar as forças policiais do país, e a nomeação de Alckmin sai hoje no Diário Oficial.\n\nMapa do crime. Facções criminosas já atuam em 54,7% das cidades da Amazônia Legal, segundo pesquisa do Fórum Brasileiro de Segurança Pública. São 423 municípios, mais que o dobro do registrado em 2023, onde vivem 86% dos moradores da região. Os grupos são liderados pelo Comando Vermelho e pelo PCC e juntam o tráfico de drogas ao garimpo ilegal, à exploração de madeira e à grilagem.\n\nSegunda rodada. O governo deve enviar ao Congresso a PEC com a segunda fase do ajuste fiscal, o pacote para equilibrar as contas públicas, segundo o líder na Câmara, Paulo Pimenta. A proposta foi discutida por Lula com Hugo Motta e Davi Alcolumbre e precisa ser aprovada para destravar o Orçamento de 2027. Para votar tudo em dezembro, o Congresso terá sessões também às segundas e sextas."
+    },
+    {
+      "categoria": "MUNDO",
+      "manchete": "Batata Planeta quente, quente, quente…",
+      "imagens": [
+        {
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/9043b6db-9c60-41a9-9058-faf3645ccb88/image.png?t=1796347927",
+          "credito": "Imagem: Sarah Grillo | Axios",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "O mês passado foi o mais quente já registrado desde o início das medições e marcou a primeira vez em que a temperatura média global ultrapassou a barreira de 2 °C acima dos níveis de referência.\n\nExplicando... Os níveis de referência são as temperaturas registradas no período anterior à expansão do uso de combustíveis fósseis, como carvão e petróleo.\n\nO maior número até então tinha sido de 1,78 °C, registrado em dez/23. O aumento é relevante porque temperaturas elevadas podem causar eventos climáticos extremos e afetar biomas e animais ao redor do mundo.\n\nMas por que esquentou tanto? A combinação de dois fatores: o acúmulo de gases do efeito estufa e um El Niño forte, fenômeno que aquece as águas do Pacífico e libera mais calor para a atmosfera.\n\nApesar do aumento da temperatura ser superior ao limite de 1,5 °C, firmado no Acordo de Paris, o acordo não foi quebrado. Para isso acontecer, o planeta precisa registrar valores superiores ao estipulado durante cerca de duas décadas.\n\nO mês passado entrou para a história do calor, e a conversa sobre clima também esquentou. Agora é esperar para ver como o termômetro se comporta daqui para frente."
+    },
+    {
+      "categoria": "NEGÓCIOS",
+      "manchete": "O CEO mais polêmico do ano voltou ao tribunal",
+      "imagens": [
+        {
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/03bf13ed-1bd8-4a32-a49f-dfcc3bd1a17a/image.png?t=1796348605",
+          "credito": "Imagem: Kent Nishimura | Reprodução",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "Parece que a jaqueta de couro passou mais tempo no Congresso do que na sede da Nvidia nesta semana… Depois do depoimento a portas fechadas na Câmara na terça, Jensen Huang prestou ontem um novo depoimento no Senado — dessa vez, público.\n\nEntre os muitos assuntos que tomaram o dia, alguns dos principais foram:\n\nDesvio de mercadoria: Jensen negou ter vendido chips restritos a clientes que ele acreditava que os repassariam à China. Apesar disso, não descartou que empresas envolvidas tenham contrabandeado.\n\nAlice Huang: O CEO afirmou que sua relação com a suposta espiã chinesa durou do fim de 2024 até o começo de 2026. Ele também disse que nunca forneceu informações confidenciais à amante.\n\nMegaspeed: Jensen afirmou que não acredita que a empresa na qual sua amante trabalhava tenha enviado chips para a China. Ao mesmo tempo, disse que a Nvidia ainda está investigando a situação.\n\nRelação com o governo: Ele disse que Trump e JD Vance o ligaram quando saiu da empresa. Apesar disso, Jensen disse que Trump não mencionou seus investimentos na empresa durante a conversa.\n\nJensen ainda voltou a defender que outros países devam ter acesso à tecnologia americana para construir suas infraestruturas de AI, apesar de concordar que os EUA tenham prioridade no acesso aos chips mais avançados.\n\nA próxima sabatina já tem data definida. O CEO foi convocado para uma audiência a portas fechadas prevista para o dia 9 — quarta que vem — na qual deve falar sobre os protocolos de segurança da Nvidia.\n\nPS: Essa foi a pergunta mais peculiar e inusitada do dia."
+    },
+    {
+      "categoria": "TECNOLOGIA",
+      "manchete": "As BIG TECHs querem trocar a fechadura 🔐",
+      "imagens": [
+        {
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/4c3a182e-0db6-4382-b877-9174f54cea66/image.png?t=1796352024",
+          "credito": "Imagem: @AnthropicAI | X",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI e Oracle — leia-se a nata das empresas tech americanas — assinaram um comunicado conjunto defendendo que a internet migre para a criptografia pós-quântica o mais rápido possível.\n\nO anúncio apoia a orientação do órgão de defesa cibernética dos EUA que incentiva organizações a fazerem essa transição do nível de criptografia. As empresas pedem pressa nesse movimento e prometem ajudar nessa mudança.\n\nFicou difícil de entender? Vamos por partes…\n\nA criptografia é um conjunto de técnicas que protege informações digitais. Ela é usada em bancos e no WhatsApp, e é muito difícil de ser quebrada. Difícil, mas não dá para dizer que é impossível.\n\nCogita-se que futuros computadores quânticos — máquinas muito potentes — conseguiriam quebrar a criptografia tradicional. A criptografia pós-quântica é imune até a essas máquinas.\n\nFazendo um paralelo, é como falar que a senha do seu celular não poderá ser apenas uma sequência de números, e agora precisa ter palavras, porque seu primo mais novo agora consegue entrar no seu celular mais facilmente.\n\nPor que isso importa? Porque a criptografia tradicional é usada em quase tudo, e as descobertas colocam diversas empresas em risco. Pelo visto, quem abriu a porta agora quer ajudar a trocar a fechadura.\n\n🪙 Só para ter uma ideia, o valor do Bitcoin (em dólar), que tem sua base construída na criptografia, caiu quase 12% durante o dia de ontem."
+    },
+    {
+      "categoria": "ECONOMIA",
+      "manchete": "O Big Money Club cresceu no Brasil",
+      "imagens": [
+        {
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/479d444b-8aeb-4d74-951a-910c0e1cf6fb/image.png?t=1796350374",
+          "credito": "Imagem: Sarah Grillo | Axios",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "O clube mais exclusivo do mundo ganhou novos sócios brasileiros. O Brasil passou de 47 para 61 bilionários em um ano, segundo um novo relatório da UBS. Ao todo, entraram 15 nomes e saiu 1.\n\nJuntos, eles somam US$ 195,9 bilhões — uma alta de 55,5% em relação a 2025. Com isso, o país é o 2º das Américas em número de bilionários, atrás só dos EUA, que têm 1.009.\n\nMas a festa não foi só nacional: o mundo bateu o recorde de 3.302 bilionários, e a fortuna do grupo subiu quase 25%, para US$ 19,7 trilhões.\n\nEm meio a esse crescimento, o Brasil exibiu uma particularidade: Só 38% dos bilionários brasileiros fizeram a própria fortuna. Para comparar, esse índice é de 71% nas Américas, de 73% nos EUA e superior a 66% no mundo.\n\nSegundo o estudo, o aumento de ricos vem de novas empresas, da valorização das companhias e da herança entre gerações.\n\nEm qual setor está essa riqueza? Na tecnologia. Ela ultrapassou o consumo e o varejo e passou a concentrar a maior parte da fortuna dos bilionários, puxada principalmente por AI, chips e plataformas digitais.\n\nEsse recorde divide opiniões: para uns, a riqueza concentrada é um problema. Para outros, as empresas dos bilionários geram empregos e inovação. Mas, enquanto a discussão acontece, os números continuam crescendo."
+    },
+    {
+      "categoria": "PESQUISA DO TIME",
+      "manchete": "Seria esse o maior erro da carreira de Warren Buffett?",
+      "imagens": [],
+      "texto": "Em 2008, enquanto poucos sabiam o que era a BYD, ele investiu US$ 230 mi para ter 10% da empresa. Com o tempo, a companhia chinesa transformou-se em gigante do setor, e o valor da fatia de Buffett alcançou cerca de US$ 9 bi em 2022 (uma valorização de quase 40x).\n\nO curioso é que, a partir desse momento, a Berkshire Hathaway, empresa de Buffett, começou a reduzir sua posição, até zerá-la. Mas por quê?\n\nRespondendo algumas perguntas, você descobre o motivo e descobre os bastidores dessa decisão em um conteúdo exclusivo."
+    },
+    {
+      "categoria": "DICAS",
+      "manchete": "Contagem regressiva",
+      "imagens": [],
+      "texto": "Dezembro chegou com cara de reta final: o calendário encolhe, as confraternizações se multiplicam e a lista do que fica para janeiro de 2027 só cresce. Antes de entrar de vez no modo fim de ano, separamos dicas para um fim de semana sem pendências:\n\nPara ir ao cinema. Em Tudo Pode Ser Visto, Nathan Fielder acompanha Elizabeth Holmes, fundadora da Theranos, nos 34 dias que antecedem a prisão dela. São quase 3h, então vá de balde de pipoca. 🎬\n\nAconselhável assistir antes. Em Bad Blood, John Carreyrou, o jornalista que revelou o caso, reconstrói a ascensão e a queda da Theranos. 📚\n\nO doutor em campo. Sócrates Brasileiro, série documental de Walter Salles, estreia hoje no Globoplay e conta a trajetória do craque no futebol e na medicina. A estreia cai no dia em que a morte dele completa 15 anos. ⚽\n\nNúmeros que não acabam nunca. Um ensaio visual conta 150 anos de história dos dígitos do pi depois de calculados. Para ouvir enquanto lê, o mesmo site tem uma rádio lo-fi que toca os dígitos do pi sem parar. 🥧\n\nPara esse frio de verão… Joshua Weissman ensina duas versões de chocolate quente. Uma é mistura de cacau em pó que fica guardada no pote e a outra derrete chocolate 60–70% em leite e creme de leite. ☕\n\nPara colocar a AI pra trabalhar por você: Suas respostas neste quiz ajudam a personalizar o conteúdo e garantir sua vaga no nosso webinar gratuito sobre IA com a Trybe. 🤖"
+    },
+    {
+      "categoria": "QUICK TAKES",
+      "manchete": "Quick takes",
+      "imagens": [],
+      "texto": ""
+    }
+  ]
+}

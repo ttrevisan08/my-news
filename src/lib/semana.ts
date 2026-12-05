@@ -7,7 +7,7 @@ import { casarItens, type Historia } from "./casar";
 
 export type ManchetesDia = {
   data: string;
-  /** "the-news" (manhã) ou "the-news-night". Duas edições no mesmo dia aparecem como blocos separados. */
+  /** "the-news" (manhã), "the-news-night" ou "al-jazeera". Edições no mesmo dia aparecem como blocos separados. */
   fonte: string;
   /** Link da edição do dia. */
   link: string;
@@ -54,7 +54,7 @@ export function montarTopicos(
   edicoesSemana: Edicao[],
 ): ResumoTopico[] {
   // mais recente primeiro; no mesmo dia, a edição noturna vem antes da da manhã
-  const dias = [...edicoesSemana].sort((a, b) => b.data.localeCompare(a.data) || Number(ehNight(b)) - Number(ehNight(a)));
+  const dias = [...edicoesSemana].sort((a, b) => b.data.localeCompare(a.data) || Number(ehNight(b)) - Number(ehNight(a)) || Number(ehAlJazeera(a)) - Number(ehAlJazeera(b)));
   const universo = historiasDaSemana(dias);
   return TODOS_TOPICOS.map((topico) => {
     const secao = estrutura?.topicos[topico.slug];
@@ -68,7 +68,7 @@ export function montarTopicos(
     }
     const total = porDia.reduce((n, d) => n + d.manchetes.length, 0);
     const itens = secao?.itens ?? [];
-    const pool = porDia.flatMap((d) => d.manchetes.map((m) => ({ ...m, data: d.data, link: d.link, fonte: d.fonte })));
+    const pool = porDia.flatMap((d) => d.manchetes.map((m) => ({ ...m, data: d.data, link: m.link ?? d.link, fonte: d.fonte })));
     const casados = casarItens(itens, pool, universo);
     const titulosIndice = [...porDia].reverse().flatMap((d) => d.manchetes.map((m) => m.manchete));
     const destaques = (itens.length ? itens.map((i) => i.titulo) : titulosIndice).slice(0, 3);
@@ -88,13 +88,17 @@ export const temConteudo = (t: ResumoTopico) => t.historias > 0 || t.panorama !=
 
 /** Todas as histórias das edições da semana (dia e link incluídos), para casar com o Top 5. */
 export function historiasDaSemana(edicoes: Edicao[]): Historia[] {
-  return edicoes.flatMap((e) => e.manchetes.map((m) => ({ ...m, data: e.data, link: e.link, fonte: e.fonte })));
+  return edicoes.flatMap((e) => e.manchetes.map((m) => ({ ...m, data: e.data, link: m.link ?? e.link, fonte: e.fonte })));
 }
 
 export const ehNight = (e: { fonte: string }) => e.fonte === "the-news-night";
+export const ehAlJazeera = (e: { fonte: string }) => e.fonte === "al-jazeera";
 
-/** Id/chave de uma edição de um dia (manhã e noite do mesmo dia são diferentes). */
-export const idDia = (d: { data: string; fonte: string }) => (ehNight(d) ? `${d.data}-night` : d.data);
+/** Id/chave de uma edição de um dia (manhã, noite e Al Jazeera do mesmo dia são diferentes). */
+export const idDia = (d: { data: string; fonte: string }) => (ehNight(d) ? `${d.data}-night` : ehAlJazeera(d) ? `${d.data}-aljazeera` : d.data);
+
+/** Rótulo da fonte quando não é a edição da manhã do The News. */
+export const rotuloFonte = (e: { fonte: string }) => (ehNight(e) ? "The News At Night" : ehAlJazeera(e) ? "Al Jazeera" : null);
 
 const chave = (data: string, manchete: string, fonte?: string) => `${data}|${fonte ?? ""}|${manchete}`;
 

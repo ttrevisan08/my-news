@@ -1,0 +1,82 @@
+{
+  "data": "2026-12-05",
+  "fonte": "the-news",
+  "titulo": "The News — 05/12/2026",
+  "link": "https://thenewscc.beehiiv.com/p/05-12-2026",
+  "categorias": [
+    "BRASIL",
+    "MUNDO",
+    "NEGÓCIOS",
+    "TECNOLOGIA",
+    "MÍDIA",
+    "QUICK TAKES"
+  ],
+  "manchetes": [
+    {
+      "categoria": "BRASIL",
+      "manchete": "Atenção, o STF está recalculando rota pena",
+      "imagens": [
+        {
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/57ba21b3-e91b-4cf9-a69c-6927122f7909/image.png?t=1796416225",
+          "credito": "Imagem: Fellipe Sampaio | STF",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "A calculadora do STF esquentou. O Supremo começou a julgar, no plenário virtual, a Lei da Dosimetria, que altera, principalmente, a forma de calcular as punições para crimes contra a democracia.\n\nO placar já é de 4 votos a 0 para validá-la, faltando apenas dois votos para aprová-la. Por enquanto, Alexandre de Moraes, Toffoli, Gilmar Mendes e Zanin foram favoráveis a validade da lei.\n\nAté o dia da votação foi um longo caminho: o Congresso aprovou o texto, Lula vetou e o Congresso derrubou o veto do presidente. Depois disso, a lei foi promulgada em maio e, logo depois, Moraes, relator das quatro ações que a questionam, a suspendeu para analisar a constitucionalidade.\n\nA lei afetará o cálculo das penas das pessoas presas pelo 8 de Janeiro e por tentativa de golpe. Entre as mudanças estão:\n\nFica proibido somar as penas de golpe de Estado e de abolição violenta do Estado Democrático quando os crimes ocorrem no mesmo contexto: vale a mais grave, com um acréscimo;\n\nA pena é reduzida de um a dois terços para crimes cometidos em meio à multidão, no caso de quem não financiou nem liderou os atos;\n\nA progressão de regime fica mais fácil, com liberação para o semiaberto após um sexto da pena.\n\nE o Bolsonaro nessa história? Ele foi condenado a 27 anos e 3 meses. Com a nova regra, as estimativas vão de pouco mais de 19 anos a cerca de 22 anos. Mas nada é automático: a redução depende de análise individual da Justiça, que também pode beneficiar outros 455 condenados.\n\nOs ministros têm até 15 de dezembro para votar, e faltam apenas dois votos para confirmar a medida. A tendência é que o STF valide a regra. Até lá, a calculadora segue ligada."
+    },
+    {
+      "categoria": "MUNDO",
+      "manchete": "Um giro pelas notícias mais relevantes deste sábado",
+      "imagens": [
+        {
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/ee50c161-689c-4e14-92c1-760360dfc504/image.png?t=1796409843",
+          "credito": "Imagem: Evan Vucci | Reuters",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "Credencial nuclear. Jensen Huang, CEO da Nvidia, teve uma autorização de segurança para acessar informações sigilosas do programa nuclear americano, segundo a CNN. A credencial, de 2019, não está mais ativa. Huang admitiu ao Congresso que, por orientação dos advogados, omitiu dos formulários o romance com Alice Huang, chinesa suspeita de espionagem. Ele nega ter repassado informações a ela.\n\nDo poder à prisão. Autoridades mexicanas prenderam quatro prefeitos e outros nove funcionários públicos investigados por extorsão, sequestro e possíveis laços com o crime organizado. Entre eles, Michelle Núñez, prefeita de Valle de Bravo, cidade que estaria dominada pelo cartel La Nueva Familia Michoacana. O Morena, partido da presidente Claudia Sheinbaum, pediu a expulsão dela.\n\nContra o relógio. Gadi Eisenkot corre para fechar uma coalizão que tire Netanyahu do poder antes do fim do prazo, amanhã. Para isso, negocia com partidos árabes e ultraortodoxos. Com estes, teria aceitado isentar estudantes religiosos do serviço militar, quebrando uma promessa de campanha. Netanyahu reage atacando os aliados árabes do rival.\n\nMão na mesa. Na cúpula que passou a presidência do Mercosul a Javier Milei, em Montevidéu, Lula fez sua fala mais dura no bloco. Batendo na mesa, avisou que o Brasil também negociará acordos sozinho se os sócios fizerem o mesmo. O recado mirava Milei e o uruguaio Yamandú Orsi, que sinalizam querer romper a regra de negociar em conjunto.\n\nFim do exílio. Edmundo González, opositor reconhecido por vários países como vencedor da eleição venezuelana de 2024, voltou ao país após dois anos asilado na Espanha. Ele deixou a Venezuela depois que o governo Maduro, derrubado em janeiro por uma incursão militar dos EUA, emitiu um mandado de prisão contra ele. O país ainda não marcou novas eleições."
+    },
+    {
+      "categoria": "NEGÓCIOS",
+      "manchete": "O fone que deixa o texto na ponta da língua",
+      "imagens": [
+        {
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/579c2dd0-4e42-495b-b2aa-c1281a85d679/image.png?t=1796416378",
+          "credito": "Imagem: NYT",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "Falar sozinho no metrô sempre rendeu olhares estranhos, mas a startup americana Tacit viu nisso uma oportunidade. Ela acabou de apresentar um fone que transforma os movimentos da língua em texto, sem captar a voz.\n\nA ideia é responder mensagens, ditar e-mails ou dar comandos a assistentes de AI em silêncio, até no metrô.\n\nComo funciona? O fone emite um sinal de rádio de um lado da cabeça e o capta do outro. Os movimentos da língua, dos lábios e da mandíbula alteram esse sinal, e um modelo de AI interpreta as variações como palavras, usando o contexto da frase para corrigir erros.\n\nPara treinar a AI, a Tacit contratou pessoas para \"falar\" textos em silêncio, como Drácula e Vinte Mil Léguas Submarinas.\n\nEsse mercado parece promissor. A Tacit também anunciou que captou US$ 93 milhões com investidores, enquanto, em janeiro, a Apple comprou a Q.ai, uma startup do setor.\n\nEssa empresa desenvolve tecnologia de \"micromovimentos da pele facial\". Com ela, é possível detectar palavras faladas ou apenas articuladas, sem som.\n\nE quando chega? As primeiras unidades de teste têm fio, funcionam com computador e só em inglês. No Brasil, ainda não há data. Até lá, quem quiser responder mensagem no metrô vai ter que continuar usando os dedos."
+    },
+    {
+      "categoria": "TECNOLOGIA",
+      "manchete": "O espaço estará virando um campo de batalha",
+      "imagens": [
+        {
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/722afb80-fb0c-4e48-a15b-010eb3ffd9bd/image.png?t=1796406017",
+          "credito": "Imagem: Sarah Grillo | Axios | Getty Images",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "Star Wars está saindo das telas do cinema para a vida real? O Pentágono anunciou que a China testou recentemente uma nova arma espacial em órbita terrestre. Apesar de não ter dados detalhes, a autoridade disse que a ação demonstra que o espaço é amplamente reconhecido como um local de domínio e combate.\n\nPor que isso importa? Além da ameaça que isso pode gerar para outros países, o anúncio acontece em um momento em que China, EUA e Rússia disputam o desenvolvimento militar no espaço.\n\nEm resposta aos supostos testes chineses, Trump disse que os Estados Unidos também fazem testes militares no espaço e são líderes por lá. Em setembro, os EUA já tinham afirmado, pela primeira vez, que posicionaram armas em órbita.\n\nE a Rússia também entra nessa história: Membros da OTAN teriam concluído que os russos planejam lançar um satélite armado com uma arma nuclear ao espaço ainda este ano.\n\nMas isso não começou agora… No seu último mandato, Trump já estava preocupado com isso. Em 2019, ele fundou a Força Espacial dos EUA, focada em guerra espacial e que integra a Força Aérea americana.\n\nA China respondeu que defende um futuro compartilhado no espaço. Resta saber se o espaço vai ser de todo mundo ou se vai virar o novo campo de batalha das potências — a la Star Wars."
+    },
+    {
+      "categoria": "MÍDIA",
+      "manchete": "O YouTube virou a nova casa do Oscar",
+      "imagens": [
+        {
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/af997d00-2ec6-4b11-8ed0-5671ef86345d/image.png?t=1796418092",
+          "credito": "Imagem: Patrick T. Fallon | AFP",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "Agora, o Oscar vem com o botão de pular anúncios. Isso porque o Google fechou um acordo de US$ 415 milhões para que o YouTube transmita a premiação ao vivo entre 2029 e 2033.\n\nPelo contrato de cinco anos, o gigante das buscas pagará uma média de US$ 83 milhões anuais — valor bem abaixo dos quase US$ 150 milhões que a rede americana ABC desembolsará pelos direitos apenas nos EUA em 2028.\n\nComo vai funcionar? O Google fica com a venda global de anúncios e a transmissão da cerimônia e do tapete vermelho. Já a Academia mantém o controle dos patrocínios, algo que considera mais vantajoso que o acordo com a ABC, e segue produzindo o evento.\n\nAlém disso:\n\nA ABC tinha direitos só sobre a cerimônia nos EUA, enquanto o YouTube poderá transmitir a premiação globalmente;\n\nO YouTube também poderá negociar a retransmissão do evento para redes a cabo e plataformas digitais fora dos EUA.\n\nPor que isso importa: A mudança encerra uma parceria de quase meio século com a TV aberta e mostra como o streaming assumiu de vez o protagonismo até nas maiores noites de Hollywood.\n\nNa prática, com o acordo, o Oscar vai para onde a audiência já está: o celular e a internet. Resta saber se a transmissão vai ganhar o público ou só mais uma aba aberta."
+    },
+    {
+      "categoria": "QUICK TAKES",
+      "manchete": "Quick takes",
+      "imagens": [],
+      "texto": ""
+    }
+  ]
+}

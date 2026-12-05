@@ -2,7 +2,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { listarColetaneas, listarSemanasDoTopico, obterSemana, obterTopicoDaSemana } from "@/lib/conteudo";
 import { diaCurto, periodoSemana } from "@/lib/formatar";
-import { diasSemDestaque, ehNight, idDia } from "@/lib/semana";
+import { diasSemDestaque, ehAlJazeera, ehNight, idDia } from "@/lib/semana";
 import type { ItemIndice } from "@/lib/coletanea-parser";
 import { topicoPorSlug } from "@/lib/topicos";
 import { estiloTopico } from "./estiloTopico";
@@ -57,7 +57,7 @@ export async function PaginaTopico({ slug, semana }: { slug: string; semana: str
     ...(resumo.itens.length ? [{ id: "destaques-topico", rotulo: "Destaques" }] : []),
     ...diasSemDestaque(resumo).map((d) => {
       const t = diaCurto(d.data);
-      return { id: `dia-${idDia(d)}`, rotulo: t.charAt(0).toUpperCase() + t.slice(1) + (ehNight(d) ? " · Night" : "") };
+      return { id: `dia-${idDia(d)}`, rotulo: t.charAt(0).toUpperCase() + t.slice(1) + (ehNight(d) ? " · Night" : ehAlJazeera(d) ? " · Al Jazeera" : "") };
     }),
   ];
   const vazio = resumo.historias === 0 && !resumo.panorama;

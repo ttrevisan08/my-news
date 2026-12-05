@@ -1,0 +1,88 @@
+{
+  "data": "2026-12-01",
+  "fonte": "the-news-night",
+  "titulo": "The News At Night #362 — 01/12/2026",
+  "link": "https://thenewscc.beehiiv.com/p/night-362",
+  "categorias": [
+    "NEGÓCIOS",
+    "BRASIL",
+    "ECONOMIA",
+    "MUNDO",
+    "TECNOLOGIA",
+    "NEED TO KNOW",
+    "FOTO DO DIA"
+  ],
+  "manchetes": [
+    {
+      "categoria": "NEGÓCIOS",
+      "manchete": "Portas fechadas",
+      "imagens": [],
+      "texto": "Pela primeira vez na história, a cidade de Kiev fechou todas as suas pontes, após um alerta de ataque russo em grande escala. A cidade é cortada pelo rio Dnipro, e cerca de 600 mil veículos atravessam essas pontes por dia.\n\nMais ao norte, a Estônia fechou a fronteira com a Rússia por pelo menos seis meses. O governo do país culpa Moscou por uma suspeita de sabotagem contra uma empresa de defesa. A fronteira teve cerca de 760 mil travessias neste ano.\n\nO Kremlin nega envolvimento em sabotagens na Europa e diz lamentar o bloqueio. Já Zelensky afirmou que a inteligência ucraniana aponta Kiev e outras cidades como possíveis alvos, prometendo retaliação. (Aprofunde)"
+    },
+    {
+      "categoria": "BRASIL",
+      "manchete": "Convite aceito",
+      "imagens": [],
+      "texto": "O ministro Guilherme Boulos vai deixar o PSOL e se filiar ao PT ainda neste ano. Ele já acertou a mudança com Lula e com o presidente do PT, Edinho Silva, e deve se reunir hoje com a bancada petista em SP.\n\nA troca estava prevista para 2027, mas foi antecipada diante dos sinais de que o PSOL deve deixar a base do governo. A saída deve puxar uma debandada da corrente de Boulos, incluindo deputados como Erika Hilton e Rick Azevedo.\n\nA cúpula do PSOL tenta conter o movimento e chegou a acenar com a candidatura de Erika à Prefeitura de SP em 2028. Pela cláusula de barreira, os deputados precisam do aval do partido para sair sem perder o mandato. (Aprofunde)"
+    },
+    {
+      "categoria": "NEGÓCIOS",
+      "manchete": "O inverno chegou",
+      "imagens": [],
+      "texto": "A Colossal, empresa americana que tenta trazer espécies extintas de volta, anunciou mais dois filhotes de lobo-gigante, predador da Era do Gelo eternizado por \"Game of Thrones\". Um deles, Ghost, ganhou o nome do lobo de Jon Snow.\n\nCom ele e o irmão, Baer, já são cinco lobos agora, todos machos, e a meta é uma alcateia de até 8. O plano é criar fêmeas férteis para que o grupo cresça sozinho. A empresa ainda quer reviver outras cinco espécies.\n\nNem todo mundo compra a ideia: Os filhotes foram feitos a partir do DNA editado de lobos-cinzentos, e cientistas de fora dizem que é isso que eles são. Já o CEO, Ben Lamm, garante que \"são lobos-terríveis\". (Aprofunde)"
+    },
+    {
+      "categoria": "BRASIL",
+      "manchete": "Paulo Guedes é investigado pela PF em suposta fraude bilionária com criptos",
+      "imagens": [],
+      "texto": ""
+    },
+    {
+      "categoria": "ECONOMIA",
+      "manchete": "Trabuco fala pela primeira vez após ser confirmado para comandar a Fazenda",
+      "imagens": [],
+      "texto": ""
+    },
+    {
+      "categoria": "MUNDO",
+      "manchete": "Eisenkot, de Israel, está perto de um acordo governamental que pode destituir Netanyahu",
+      "imagens": [],
+      "texto": ""
+    },
+    {
+      "categoria": "ECONOMIA",
+      "manchete": "Sabesp terá reajuste na tarifa de água em SP a partir de janeiro",
+      "imagens": [],
+      "texto": ""
+    },
+    {
+      "categoria": "TECNOLOGIA",
+      "manchete": "Devido a ameaças cibernéticas, Canadá alerta que alguns sites públicos podem ficar offline",
+      "imagens": [],
+      "texto": ""
+    },
+    {
+      "categoria": "NEED TO KNOW",
+      "manchete": "Need to know",
+      "imagens": [],
+      "texto": "• Lendário Sir Michael Caine, ícone do cinema britânico, morre aos 93 anos\n\n• PGR pede complementação em relatórios de ministros citados no caso Master\n\n• Esposa de Santiago Peña é presa por suspeita de lavagem de dinheiro"
+    },
+    {
+      "categoria": "FOTO DO DIA",
+      "manchete": "Foto do dia",
+      "imagens": [
+        {
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/d581789b-0106-4e12-be41-619cfae7330f/image.png?t=1796146426",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "Kim Jong-un desembarcou em Pequim do seu trem blindado para encontrar Xi Jinping, na primeira visita de Estado de um líder norte-coreano à China em mais de quatro décadas. A última tinha sido feita em 1982 pelo avô dele, Kim Il Sung, fundador do regime. (Imagem: KCNA | Reprodução)"
+    },
+    {
+      "categoria": "ECONOMIA",
+      "manchete": "Fechamento do mercado",
+      "imagens": [],
+      "texto": "DÓLAR: +0,33% | R$ 5,59 · BITCOIN: +1,23% | US$ 60.290 · EURO: +0,08% | R$ 6,07 · IBOVESPA: -2,08% | 174.631 pts · S&P 500: +0,81% | 7.404,20 pts · NASDAQ: +1,31% | 24.800,05 pts"
+    }
+  ]
+}

@@ -33,7 +33,7 @@ export const TOPICOS: readonly Topico[] = [
     descricao: "Conflitos, diplomacia e o que move o cenário internacional.",
     emoji: "🌍",
     cor: { claro: "#4338ca", escuro: "#a5b4fc" },
-    categorias: ["MUNDO"],
+    categorias: ["MUNDO", "AL JAZEERA"],
   },
   {
     slug: "tecnologia",
@@ -58,7 +58,7 @@ export const TOPICOS: readonly Topico[] = [
     descricao: "Governo, Congresso, STF e os bastidores do poder.",
     emoji: "🏛️",
     cor: { claro: "#b91c1c", escuro: "#fca5a5" },
-    categorias: [],
+    categorias: ["POLÍTICA"],
   },
   {
     slug: "economia",
@@ -115,7 +115,7 @@ export const TOPICOS: readonly Topico[] = [
     descricao: "Tendências, comportamento e assuntos que viralizaram.",
     emoji: "✨",
     cor: { claro: "#a21caf", escuro: "#f0abfc" },
-    categorias: ["TENDÊNCIA", "TENDÊNCIAS", "TRENDING", "ENTRETENIMENTO", "VARIEDADES", "CURTINHAS", "DICAS", "HAPPY HOUR", "FOTO DO DIA"],
+    categorias: ["TENDÊNCIA", "TENDÊNCIAS", "TRENDING", "ENTRETENIMENTO", "VARIEDADES", "CURTINHAS", "DICAS", "HAPPY HOUR", "FOTO DO DIA", "MÍDIA"],
   },
 ];
 
@@ -130,7 +130,7 @@ export const TOPICO_FALLBACK: Topico = {
 };
 
 /** Categorias do The News que não entram nas páginas de tópico (QUICK TAKES é simplesmente ignorada). */
-export const CATEGORIAS_IGNORADAS: readonly string[] = ["ABERTURA", "QUICK TAKES", "NEED TO KNOW"];
+export const CATEGORIAS_IGNORADAS: readonly string[] = ["ABERTURA", "QUICK TAKES", "NEED TO KNOW", "ANTES DE COMEÇAR", "PESQUISA DO TIME", "BREAKING"];
 
 /**
  * Categorias que de propósito não têm tópico: caem em "Outros assuntos" sem gerar aviso no `verificar`.

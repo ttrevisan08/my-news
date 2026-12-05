@@ -12,7 +12,14 @@ import { normalizar, slugificar, topicoPorSlug } from "./topicos";
 export type ImagemHistoria = { url: string; alt?: string; credito?: string; tipo?: "foto" | "grafico" };
 
 /** Uma história do índice: `imagens` e `texto` podem faltar em arquivos antigos. */
-export type Manchete = { categoria: string; manchete: string; imagens?: ImagemHistoria[]; texto?: string };
+export type Manchete = {
+  categoria: string;
+  manchete: string;
+  imagens?: ImagemHistoria[];
+  texto?: string;
+  /** Link da matéria original (Al Jazeera); sem ele vale o link da edição. */
+  link?: string;
+};
 
 export type Edicao = {
   data: string;

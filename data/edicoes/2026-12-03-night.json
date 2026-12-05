@@ -1,0 +1,81 @@
+{
+  "data": "2026-12-03",
+  "fonte": "the-news-night",
+  "titulo": "The News At Night #364 — 03/12/2026",
+  "link": "https://thenewscc.beehiiv.com/p/night-364",
+  "categorias": [
+    "BRASIL",
+    "TECNOLOGIA",
+    "MUNDO",
+    "NEED TO KNOW",
+    "FOTO DO DIA",
+    "ECONOMIA"
+  ],
+  "manchetes": [
+    {
+      "categoria": "BRASIL",
+      "manchete": "Lei da selva",
+      "imagens": [],
+      "texto": "🇧🇷\n\nFacções criminosas já estão em mais da metade das cidades da Amazônia Legal, área formada por nove estados. São 423 municípios, onde vivem 86% da população da região, segundo o Fórum Brasileiro de Segurança Pública.\n\nO número de cidades com facções mais que dobrou desde 2023. O Comando Vermelho está em 346 delas, e o PCC, em 120.\n\nAo mesmo tempo, o número de grupos criminosos caiu de 22 para 14, porque as facções locais foram absorvidas pelas maiores.\n\nOs estilos de jogo: O CV disputa o varejo de drogas e o controle de territórios, enquanto o PCC prioriza os corredores do tráfico internacional, explorando principalmente as fronteiras com os três maiores produtores de cocaína do mundo, Colômbia, Bolívia e Peru. (Aprofunde)"
+    },
+    {
+      "categoria": "TECNOLOGIA",
+      "manchete": "Quântico tempo nos resta?",
+      "imagens": [],
+      "texto": "Para as gigantes tech, não muito. Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI e Oracle assinaram um comunicado conjunto pedindo que a internet troque de cadeado o quanto antes, indicando que a criptografia atual não será mais eficaz.\n\nA postura é aplicar a criptografia pós-quântica, que protege dados contra ataques até de computadores quânticos. O motivo disso está diretamente ligado com o rápido desenvolvimento da AI — cada vez mais capaz de quebrar sistemas de segurança.\n\nO curioso é que quem fez o aviso são as mesmas empresas que constroem esses modelos. Na nota, elas sinalizam apoio à orientação do governo dos EUA para acelerar a transição e prometem ajudar nessa troca. (Aprofunde)"
+    },
+    {
+      "categoria": "TECNOLOGIA",
+      "manchete": "Hello, Brazil",
+      "imagens": [],
+      "texto": "O Muse, novo agente pessoal de AI da Meta, foi lançado hoje aqui no Brasil. Ele tem integração nativa com Instagram e WhatsApp e vai além de responder perguntas, trabalhando em segundo plano.\n\nCom +20 parceiros locais, que serão liberados aos poucos, ele encontra ofertas, faz reservas, organiza a caixa de entrada, compara preços, consulta voos, compra ingressos e até ajuda em negociações.\n\nAinda dá para deixar o agente com a sua cara… O usuário escolhe nome, aparência e personalidade e cria espaços para organizar a rotina. O histórico fica sincronizado entre WhatsApp, web e apps. (Aprofunde)"
+    },
+    {
+      "categoria": "BRASIL",
+      "manchete": "Congresso promulga PEC da Segurança, que já passa a valer",
+      "imagens": [],
+      "texto": ""
+    },
+    {
+      "categoria": "BRASIL",
+      "manchete": "Fachin dá 10 dias para PF complementar relatórios sobre ministros do STF no Caso Master",
+      "imagens": [],
+      "texto": ""
+    },
+    {
+      "categoria": "MUNDO",
+      "manchete": "Rússia ataca shopping center e bombardeia Kyiv",
+      "imagens": [],
+      "texto": ""
+    },
+    {
+      "categoria": "BRASIL",
+      "manchete": "Comissão de Direitos Humanos do Senado aprova proibição de cotas para residência médica",
+      "imagens": [],
+      "texto": ""
+    },
+    {
+      "categoria": "NEED TO KNOW",
+      "manchete": "Need to know",
+      "imagens": [],
+      "texto": "• Novembro foi o primeiro mês da história em que a temperatura média global ficou 2°C acima da média\n\n• Noruega destitui presidente do Prêmio Nobel da Paz, em medida rara"
+    },
+    {
+      "categoria": "FOTO DO DIA",
+      "manchete": "Foto do dia",
+      "imagens": [
+        {
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/0ca03bee-8179-41a4-a2bd-541ad70a5a32/image.png?t=1796321192",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "O Mercosul divulgou hoje uma foto dos chanceleres do bloco, em Montevidéu, editada com AI. Na imagem, o ministro Mauro Vieira ganhou um bigode que não tem, e o chanceler boliviano apareceu com a pele mais clara. A organização pediu desculpas e apagou a foto. (Imagem: Reprodução | Mercosul)"
+    },
+    {
+      "categoria": "ECONOMIA",
+      "manchete": "Fechamento do mercado",
+      "imagens": [],
+      "texto": "DÓLAR: +1,76% | R$ 5,68 · BITCOIN: -11,26% | US$ 52.199 · EURO: +1,55% | R$ 6,15 · IBOVESPA: -1,10% | 170.720 pts · S&P 500: +0,06% | 7.405,98 pts · NASDAQ: +0,34% | 24.773,02 pts"
+    }
+  ]
+}

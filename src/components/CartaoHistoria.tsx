@@ -6,7 +6,7 @@ import { ImagemZoom } from "./ImagemZoom";
 import { LerMais } from "./LerMais";
 
 /**
- * Uma história do The News: imagem(ns), manchete, explicação curta e "Ler mais".
+ * Uma história do The News (ou do Al Jazeera, com link para a matéria): imagem(ns), manchete, explicação curta e "Ler mais".
  * É um resumo pessoal/arquivo: o link para a edição original sempre aparece.
  *
  * Imagens: a principal fica ao lado do texto (foto compacta; gráfico sem corte e maior); as demais
@@ -27,7 +27,12 @@ export function CartaoHistoria({
   const capaFigura = capa ? tipoDaImagem(capa, 0) === "grafico" : false;
   const { resumo, resto } = dividirTexto(historia.texto ?? "");
   const Titulo = `h${nivel}` as const;
-  const night = historia.fonte === "the-news-night";
+  const rotuloLink =
+    historia.fonte === "al-jazeera"
+      ? "Leia no Al Jazeera"
+      : historia.fonte === "the-news-night"
+        ? `Leia no The News At Night de ${dataCurta(historia.data)}`
+        : `Leia na edição de ${dataCurta(historia.data)}`;
 
   return (
     <article
@@ -92,7 +97,7 @@ export function CartaoHistoria({
           rel="noopener noreferrer"
           className="topico-cor mt-1 inline-flex min-h-11 items-center text-[15px] font-medium underline underline-offset-4"
         >
-          {night ? "Leia no The News At Night de" : "Leia na edição de"} {dataCurta(historia.data)} ↗
+          {rotuloLink} ↗
         </a>
       </div>
     </article>

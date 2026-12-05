@@ -1,0 +1,95 @@
+{
+  "data": "2026-11-30",
+  "fonte": "the-news-night",
+  "titulo": "The News At Night #361 — 30/11/2026",
+  "link": "https://thenewscc.beehiiv.com/p/night-361",
+  "categorias": [
+    "BRASIL",
+    "NIGHT",
+    "NEGÓCIOS",
+    "TECNOLOGIA",
+    "MUNDO",
+    "ECONOMIA",
+    "NEED TO KNOW",
+    "FOTO DO DIA"
+  ],
+  "manchetes": [
+    {
+      "categoria": "BRASIL",
+      "manchete": "Sánchez in Spain",
+      "imagens": [],
+      "texto": "🇪🇸\n\nUm dia depois da derrota nas urnas, Pedro Sánchez deixou o comando do Partido Socialista (PSOE) e abriu mão da cadeira de deputado. Ele segue como primeiro-ministro interino, com poderes limitados, até que o novo Congresso se forme.\n\nA vitória foi do Partido Popular (PP), de centro-direita, com 132 das 350 cadeiras, contra 116 dos socialistas. No poder desde 2018, Sánchez anunciou a saída na TV, dizendo que é o primeiro passo para o partido se reerguer.\n\nPara chegar às 176 cadeiras — maioria —, o PP deve buscar uma aliança com o Vox, da direita mais radical, que saltou de 33 para 52 cadeiras. Seria a primeira vez da ultradireita no governo desde a ditadura de Franco. Por aqui, Lula, aliado de Sánchez, cumprimentou Feijóo e desejou a ele um bom governo. (Aprofunde)"
+    },
+    {
+      "categoria": "NIGHT",
+      "manchete": "Abracadabra, entrada liberada",
+      "imagens": [],
+      "texto": "Davi Alcolumbre, Rodrigo Pacheco e Ciro Nogueira estavam na lista de convidados da festinha de Halloween que Daniel Vorcaro deu em 2023 em uma boate de São Paulo. A informação está num documento obtido pela Polícia Federal.\n\nVorcaro 1) pediu os três na lista só com as iniciais e sem precisar de QR Code; 2) colocou depois na lista Joesley e Wesley Batista, donos da J&F, também só com as iniciais; 3) pediu que os celulares das mulheres e dos funcionários fossem recolhidos na porta.\n\nNa época, Pacheco presidia o Senado e Alcolumbre era candidato a sucedê-lo. A festa tinha 192 convidados, sendo 170 mulheres, e Vorcaro chegou a dizer que, se algo vazasse, a vida dele estaria acabada. (Aprofunde)"
+    },
+    {
+      "categoria": "NEGÓCIOS",
+      "manchete": "AI Friday",
+      "imagens": [],
+      "texto": "Os americanos não pouparam no clique. Na Black Friday da última sexta, as vendas online nos EUA bateram recorde, com US$ 13,1 bilhões, 11,1% a mais que no ano passado, segundo a Adobe. A própria empresa esperava menos: US$ 12,9 bilhões.\n\nO pulo do gato foi a AI. As visitas que chegaram às lojas vindas de chatbots e navegadores com AI dobraram em relação à Black Friday passada, ou seja, mais gente clicou num link dessas ferramentas e caiu direto no site da loja.\n\nA maratona continua hoje, na Cyber Monday. A previsão é de US$ 15,1 bilhões, o que faria dela o primeiro dia acima de US$ 15 bilhões já registrado. A bolsa também entrou no clima: na sexta, o S&P 500 subiu 1,6%, no melhor pregão pós-Ação de Graças desde 2007. (Aprofunde)"
+    },
+    {
+      "categoria": "BRASIL",
+      "manchete": "Lula sinaliza que deve chamar Gleisi Hoffmann de volta ao governo",
+      "imagens": [],
+      "texto": ""
+    },
+    {
+      "categoria": "BRASIL",
+      "manchete": "Câmara e Senado cancelam votações após morte do deputado federal Eunício Oliveira, aos 74 anos",
+      "imagens": [],
+      "texto": ""
+    },
+    {
+      "categoria": "BRASIL",
+      "manchete": "Lula nomeia Janja como coordenadora da cerimônia de posse",
+      "imagens": [],
+      "texto": ""
+    },
+    {
+      "categoria": "TECNOLOGIA",
+      "manchete": "A Anthropic anuncia que conseguiu quebrar a criptografia avançada de proteção de dados",
+      "imagens": [],
+      "texto": ""
+    },
+    {
+      "categoria": "MUNDO",
+      "manchete": "Xi Jinping convida Kim Jong-un para visita de Estado à China",
+      "imagens": [],
+      "texto": ""
+    },
+    {
+      "categoria": "ECONOMIA",
+      "manchete": "Ministro da Energia da Arábia Saudita afirma que a OPEP não está se desfazendo",
+      "imagens": [],
+      "texto": ""
+    },
+    {
+      "categoria": "NEED TO KNOW",
+      "manchete": "Need to know",
+      "imagens": [],
+      "texto": "• Setor público registra superávit de R$ 49,1 bilhões em outubro\n\n• Municípios em emergência no Amazonas sobem de 52 para 54; quase 170 mil famílias são afetadas\n\n• Poços de Caldas decreta situação de emergência após forte chuva"
+    },
+    {
+      "categoria": "FOTO DO DIA",
+      "manchete": "Foto do dia",
+      "imagens": [
+        {
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/3d4aea7f-0139-4fc4-9267-6199e4e11773/image.png?t=1796061356",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "Um terremoto de magnitude 6,8 atingiu o estado de Chiapas, no sul do México, nesta segunda, e o alarme sísmico fez moradores deixarem os prédios na Cidade do México. Até agora, não há registro de danos, mas a Pemex suspendeu, por precaução, parte das operações de uma das principais refinarias do país. (Imagem: Reuters | Luis Cortes)"
+    },
+    {
+      "categoria": "ECONOMIA",
+      "manchete": "Fechamento do mercado",
+      "imagens": [],
+      "texto": "DÓLAR: +0,97% | R$ 5,57 · BITCOIN: -2,99% | US$ 58.146 · EURO: +0,53% | R$ 6,06 · IBOVESPA: +1,01% | 178.356 pts · S&P 500: +0,65% | 7.344,73 pts · NASDAQ: +1,45% | 24.479,21 pts"
+    }
+  ]
+}

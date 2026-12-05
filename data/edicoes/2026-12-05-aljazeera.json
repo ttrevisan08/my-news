@@ -1,0 +1,95 @@
+{
+  "data": "2026-12-05",
+  "fonte": "al-jazeera",
+  "titulo": "Al Jazeera — 05/12/2026",
+  "link": "https://www.aljazeera.com/",
+  "categorias": [
+    "AL JAZEERA"
+  ],
+  "manchetes": [
+    {
+      "categoria": "AL JAZEERA",
+      "manchete": "Com um F-16 abatido perto de Ormuz, quantas aeronaves dos EUA já foram atingidas na guerra com o Irã?",
+      "imagens": [
+        {
+          "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b147dbae6-1796505018.jpg?resize=1920%2C1440",
+          "alt": "As F-16 downed near Hormuz, how many US aircraft impacted in Iran war?",
+          "credito": "Al Jazeera",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "Pelo menos 82 aeronaves dos EUA foram perdidas ou danificadas desde que a guerra EUA-Israel contra o Irã começou, em fevereiro, a maioria drones.",
+      "link": "https://www.aljazeera.com/news/2026/12/5/as-f-16-downed-near-hormuz-how-many-us-aircraft-impacted-in-iran-war"
+    },
+    {
+      "categoria": "AL JAZEERA",
+      "manchete": "Próximo governo da Sérvia vai parar de exportar armas para Israel, diz movimento estudantil",
+      "imagens": [
+        {
+          "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/923175320_122404567784000888_6654977959792866373_n-1796401832-1796492314.webp?resize=1200%2C675",
+          "alt": "Serbia’s next gov’t to stop arms exports to Israel, says student movement",
+          "credito": "Al Jazeera",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "Integrantes da Lista Estudantil disseram ao embaixador palestino que vão defender uma política que classifica a guerra de Israel em Gaza como genocídio.",
+      "link": "https://www.aljazeera.com/news/2026/12/5/serbias-next-govt-to-stop-arms-exports-to-israel-says-student-movement"
+    },
+    {
+      "categoria": "AL JAZEERA",
+      "manchete": "Líder do Hezbollah promete campanha política para defender a \"existência\" do grupo",
+      "imagens": [
+        {
+          "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b144073dfd7b-1796489331.jpg?resize=1920%2C1440",
+          "alt": "Hezbollah chief vows political campaign to defend group’s ‘existence’",
+          "credito": "Al Jazeera",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "Naim Qassem critica o governo depois que um caso de explosivos foi enviado ao Conselho Judiciário e diz que os protestos vão continuar.",
+      "link": "https://www.aljazeera.com/news/2026/12/5/hezbollah-chief-vows-political-campaign-to-defend-groups"
+    },
+    {
+      "categoria": "AL JAZEERA",
+      "manchete": "Homens armados matam pelo menos 30 em ataques a vilarejos no centro da Nigéria",
+      "imagens": [
+        {
+          "url": "https://www.aljazeera.com/wp-content/uploads/2022/04/WEB-NIGERIA-PLATEAU-STATE-1000X562.jpg?resize=1200%2C675",
+          "alt": "Armed men kill at least 30 in village attacks in central Nigeria",
+          "credito": "Al Jazeera",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "Milhares teriam fugido de casa com a nova onda de violência no estado de Plateau, o que aumenta a preocupação com a segurança antes das eleições.",
+      "link": "https://www.aljazeera.com/news/2026/12/5/armed-men-kill-at-least-30-in-village-attacks-in-central-nigeria"
+    },
+    {
+      "categoria": "AL JAZEERA",
+      "manchete": "Prazo de 6 de dezembro pressiona o governo de Israel: em que pé estão as negociações?",
+      "imagens": [
+        {
+          "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b1444fa-1796490490.jpg?resize=1200%2C675",
+          "alt": "December 6 deadline looms for Israel’s government: Where do things stand?",
+          "credito": "Al Jazeera",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "Eisenkot deve dizer ao presidente de Israel que tem um governo. Partidos ultraortodoxos e árabes decidem o desfecho.",
+      "link": "https://www.aljazeera.com/news/2026/12/5/december-6-deadline-looms-for-israels-government-where-do-things-stand"
+    },
+    {
+      "categoria": "AL JAZEERA",
+      "manchete": "Quem é Mike Waltz, o novo porta-voz da Casa Branca de Donald Trump?",
+      "imagens": [
+        {
+          "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b1448ab5630-1796491435.jpg?resize=1920%2C1440",
+          "alt": "Who is Mike Waltz, Donald Trump’s new White House press secretary?",
+          "credito": "Al Jazeera",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "O embaixador dos EUA na ONU assume um novo papel como a face pública do governo Trump.",
+      "link": "https://www.aljazeera.com/news/2026/12/5/who-is-mike-waltz-donald-trumps-new-white-house-press-secretary"
+    }
+  ]
+}

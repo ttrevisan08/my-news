@@ -25,6 +25,8 @@ function dataDoLink(href: string): string | null {
   return m ? `${m[3]}-${m[2]}-${m[1]}` : null;
 }
 
+const LINK_AJ = /^https?:\/\/(www\.)?aljazeera\.com\//i;
+
 const semQuery = (u: string) => u.split(/[?#]/)[0].replace(/\/$/, "");
 
 const MINIMO = 7;
@@ -50,13 +52,19 @@ export function casarItens(itens: Candidato[], candidatas: Historia[], universo:
     const a = palavras(`${it.titulo} ${it.texto ?? semTags(it.html ?? "")}`);
     for (const h of candidatas) {
       if (PANORAMA.test(h.manchete)) continue; // "Um tour pelas principais notícias…" reúne vários assuntos
-      // edição noturna (link /p/night-NNN, sem data na URL): só casa se o item linka exatamente essa edição
-      if (h.fonte === "the-news-night") {
+      // Al Jazeera: item que linka aljazeera.com só casa com a própria matéria (URL exata, sem query) e nunca com
+      // história do The News; história do Al Jazeera nunca casa com item sem esse link.
+      const ehAj = h.fonte === "al-jazeera";
+      const itemAj = links.some((l) => LINK_AJ.test(l));
+      if (ehAj || itemAj) {
+        if (!ehAj || !links.some((l) => semQuery(l) === semQuery(h.link))) continue;
+      } else if (h.fonte === "the-news-night") {
+        // edição noturna (link /p/night-NNN, sem data na URL): só casa se o item linka exatamente essa edição
         if (!it.links.some((l) => semQuery(l.href) === semQuery(h.link))) continue;
       } else if (datas.size ? !datas.has(h.data) : links.some((l) => /\/p\/night-/.test(l))) continue;
       let score = 0;
       for (const w of a) if (pals.get(h)!.has(w)) score += idf(w);
-      if (normalizar(it.titulo) === normalizar(h.manchete)) score += 100;
+      if (normalizar(it.titulo) === normalizar(h.manchete) || ehAj) score += 100; // URL exata do Al Jazeera já é prova suficiente
       if (score >= MINIMO) pares.push({ i, h, score });
     }
   });

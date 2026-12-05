@@ -10,10 +10,17 @@ export type ImagemHistoria = {
   /** "grafico" = gráfico/infográfico/dados (a interface nunca corta); "foto" = fotografia. */
   tipo?: TipoImagem;
 };
-export type Secao = { categoria: string; manchete: string; texto: string; imagens: ImagemHistoria[] };
+export type Secao = {
+  categoria: string;
+  manchete: string;
+  texto: string;
+  imagens: ImagemHistoria[];
+  /** Link da matéria original, quando cada história tem o seu (Al Jazeera). Sem ele vale o link da edição. */
+  link?: string;
+};
 export type Edicao = {
   data: string; // AAAA-MM-DD
-  fonte: "the-news" | "the-news-night";
+  fonte: "the-news" | "the-news-night" | "al-jazeera";
   titulo: string;
   link: string;
   secoes: Secao[];

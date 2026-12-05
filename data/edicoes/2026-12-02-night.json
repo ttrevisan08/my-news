@@ -1,0 +1,81 @@
+{
+  "data": "2026-12-02",
+  "fonte": "the-news-night",
+  "titulo": "The News At Night #363 — 02/12/2026",
+  "link": "https://thenewscc.beehiiv.com/p/night-363",
+  "categorias": [
+    "TECNOLOGIA",
+    "NEGÓCIOS",
+    "BRASIL",
+    "ECONOMIA",
+    "NEED TO KNOW",
+    "FOTO DO DIA"
+  ],
+  "manchetes": [
+    {
+      "categoria": "TECNOLOGIA",
+      "manchete": "Os chips escaparam",
+      "imagens": [],
+      "texto": "🇨🇳\n\nO CEO da Nvidia, Jensen Huang, admitiu que chips avançados da empresa foram desviados para a China, contradizendo falas anteriores. A declaração foi dada ontem, no depoimento de 12h, a portas fechadas no Congresso dos EUA, mas revelada só hoje.\n\n“Não sei, não lembro”. Segundo parlamentares, essas foram as respostas mais repetidas por Huang. O caso ganhou força após o caso extraconjugal dele com uma ex-executiva de uma empresa da Singapura suspeita de levar chips da Nvidia para a China.\n\nO escândalo fez Huang renunciar em novembro durante 11 dias, antes do conselho da companhia o trazer de volta. Agora, o Departamento de Justiça intimou a Nvidia como testemunha em uma investigação criminal. (Aprofunde)"
+    },
+    {
+      "categoria": "NEGÓCIOS",
+      "manchete": "Natal de vermelho no vermelho",
+      "imagens": [],
+      "texto": "A Globo deu início a uma série de cortes na sua operação nesta terça-feira, e mais desligamentos devem vir nos próximos dias. O movimento é reflexo da perda de rentabilidade no terceiro trimestre de 2026 — o lucro caiu 65% versus o 3T2025.\n\nNatal magro: Pelo segundo ano seguido, a emissora não fará confraternização. O cartão-presente de fim de ano ainda não foi distribuído, e a cesta de Natal já tinha sido cortada na pandemia.\n\nEm comunicado, o CEO Paulo Marinho disse que os custos cresceram mais que a receita e admitiu que a rede enfrenta uma crise. Ele falou em “revisão de processos” e reforçou que a empresa precisa se preparar para “diferentes cenários” em 2027. (Aprofunde)"
+    },
+    {
+      "categoria": "BRASIL",
+      "manchete": "Me diga o que tu ouves e direi quem tu és",
+      "imagens": [],
+      "texto": "O Spotify liberou hoje o Wrapped 2026. Bad Bunny é o mais ouvido do mundo pela quinta vez, batendo um recorde, com mais de 19,5 bilhões de streams. Drake e Taylor Swift completam o pódio.\n\nE por aqui? O funk e o sertanejo dividiram os ouvidos. MC Ryan SP foi o artista mais ouvido do Brasil, seguido por Henrique & Juliano e Panda. A música mais tocada foi \"Eu Te Seguro\", do Panda.\n\nUma das novidades classifica a sua relação com as músicas. Quem é fiel a um artista fica \"em um casamento\", e quem vive pulando faixa cai no \"é complicado\". O app também mostra um \"gêmeo musical\" — alguém em outra cidade com o gosto similar ao seu. (Aprofunde)"
+    },
+    {
+      "categoria": "ECONOMIA",
+      "manchete": "PIB do Brasil recua 0,4% no terceiro trimestre de 2026",
+      "imagens": [],
+      "texto": ""
+    },
+    {
+      "categoria": "BRASIL",
+      "manchete": "Leilão do triplex no Guarujá, justiça bloqueia R$ 1,5 milhão para ressarcir família de Lula",
+      "imagens": [],
+      "texto": ""
+    },
+    {
+      "categoria": "BRASIL",
+      "manchete": "Lula manda avisar que deixará indicação para o tribunal para 2027",
+      "imagens": [],
+      "texto": ""
+    },
+    {
+      "categoria": "TECNOLOGIA",
+      "manchete": "WhatsApp vai parar de funcionar em alguns celulares em dezembro",
+      "imagens": [],
+      "texto": ""
+    },
+    {
+      "categoria": "NEED TO KNOW",
+      "manchete": "Need to know",
+      "imagens": [],
+      "texto": "• Os Emirados Árabes Unidos se retiram do grupo de paz no Sudão\n\n• Embaixada alemã danificada em onda de ataques russos a Kyiv"
+    },
+    {
+      "categoria": "FOTO DO DIA",
+      "manchete": "Foto do dia",
+      "imagens": [
+        {
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/a0f6db7a-0918-4831-b695-6d80d5a28390/image.png?t=1796236338",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "A Bolsa de Nova York homenageou Warren Buffett nos telões do pregão antes da abertura desta quarta. (Imagem: Jay Wood | Reprodução)"
+    },
+    {
+      "categoria": "ECONOMIA",
+      "manchete": "Fechamento do mercado",
+      "imagens": [],
+      "texto": "DÓLAR: +0,01% | R$ 5,59 · BITCOIN: -0,33% | US$ 59.429,97 · EURO: -0,20% | R$ 6,05 · IBOVESPA: -1,15% | 172.625 pts · S&P 500: -0,04% | 7.401,26 pts · NASDAQ: -0,45% | 24.689,01 pts"
+    }
+  ]
+}
