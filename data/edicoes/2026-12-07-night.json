@@ -1,0 +1,78 @@
+{
+  "data": "2026-12-07",
+  "fonte": "the-news-night",
+  "titulo": "The News At Night #366 — 07/12/2026",
+  "link": "https://thenewscc.beehiiv.com/p/night-366",
+  "categorias": [
+    "NIGHT",
+    "TECNOLOGIA",
+    "TENDÊNCIA",
+    "MUNDO",
+    "NEGÓCIOS",
+    "BRASIL",
+    "NEED TO KNOW",
+    "ECONOMIA"
+  ],
+  "manchetes": [
+    {
+      "categoria": "NIGHT",
+      "manchete": "Vento, chuva e apagão",
+      "imagens": [
+        {
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/35cc0d99-1c7c-4018-be55-1ba4be79d89e/salto.avif?t=1796672117",
+          "credito": "Imagem: D-Vision Imagens Aéreas | Reprodução",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "As chuvas e a ventania desta segunda deixaram um rastro de estragos em São Paulo. Na Grande SP, rajadas de até 75 km/h chegaram a deixar +850 mil imóveis sem luz, segundo a Enel. Em Ribeirão Pires, todos os 44 mil clientes ficaram no escuro.\n\nNo interior: Em Salto, a vazão do rio Tietê chegou a 694 m³/s e alagou ruas. Moradores ficaram ilhados, e a enchente desligou uma estação de tratamento, cortando a água na região noroeste da cidade.\n\nO Inmet ainda manteve alerta laranja de tempestade até o fim do dia para mais de 400 cidades do estado, com risco de ventos de até 100 km/h e granizo. (Aprofunde)"
+    },
+    {
+      "categoria": "TECNOLOGIA",
+      "manchete": "Cada um na sua órbita",
+      "imagens": [],
+      "texto": "A Tesla e a SpaceX, ambas de Elon Musk, encerraram as negociações de fusão sem acordo sobre os termos. Com as duas avaliadas em mais de US$ 1 trilhão cada, essa seria uma das maiores fusões da história.\n\nCom o anúncio, as ações da Tesla caíram quase 11%, enquanto as da SpaceX até abriram em alta, mas fecharam o pregão em queda de quase 3%.\n\nE o Musk nisso? A proposta partiu da SpaceX, controlada por Musk, mas ele dizia ficar fora das conversas por ser \"parte conflitada\" — na Tesla, ele é o maior acionista, mas não tem o controle. Analistas avaliam que o assunto ainda pode voltar à pauta. (Aprofunde)"
+    },
+    {
+      "categoria": "TENDÊNCIA",
+      "manchete": "Show de outro mundo",
+      "imagens": [],
+      "texto": "Hotline Bling Fortnite. O Drake se apresentou dentro do video game Fortnite no sábado e reuniu um público de 19 milhões de pessoas — recorde para um show digital. No mesmo dia, três skins do rapper chegaram à loja do jogo.\n\nVocê pode achar esquisito, mas apresentações no metaverso viraram realmente um negócio à parte. Estima-se que, em 2020, Travis Scott faturou cerca de US$ 20 milhões com o dele no Fortnite.\n\nDe onde vem a grana? Basicamente, de taxas pela apresentação e de royalties com itens digitais, como as skins. Vale lembrar que o Drake foi o segundo artista mais ouvido do mundo no Spotify em 2026. (Aprofunde)"
+    },
+    {
+      "categoria": "MUNDO",
+      "manchete": "Valdemar viaja aos EUA para encontrar Eduardo Bolsonaro e apaziguar crise no PL",
+      "imagens": [],
+      "texto": ""
+    },
+    {
+      "categoria": "NEGÓCIOS",
+      "manchete": "Segunda rodada do ajuste fiscal terá impacto de R$ 100,4 bilhões",
+      "imagens": [],
+      "texto": ""
+    },
+    {
+      "categoria": "BRASIL",
+      "manchete": "Relatório da PF deixou de fora voto de Moraes favorável aos interesses de Vorcaro",
+      "imagens": [],
+      "texto": ""
+    },
+    {
+      "categoria": "NEGÓCIOS",
+      "manchete": "Anvisa afasta diretor de fiscalização após denúncias de favorecimento a empresas",
+      "imagens": [],
+      "texto": ""
+    },
+    {
+      "categoria": "NEED TO KNOW",
+      "manchete": "Need to know",
+      "imagens": [],
+      "texto": "• Com 330,5 milhões de transações, Pix bate recorde diário\n\n• Eisenkot negocia ampliar coalizão antes da votação que pode tirar Netanyahu do poder\n\n• Jeff Bezos e Eduardo Saverin recebem aval para comprar fatia do Liverpool\n\n• Nigéria declarada livre do Ebola após período de monitoramento"
+    },
+    {
+      "categoria": "ECONOMIA",
+      "manchete": "Fechamento do mercado",
+      "imagens": [],
+      "texto": "DÓLAR: -0,30% | R$ 5,69 · BITCOIN: +2,55% | US$ 47.575 · EURO: +0,10% | R$ 6,19 · IBOVESPA: -0,83% | 168.866 pts · S&P 500: -1,02% | 7.222,54 pts · NASDAQ: -1,49% | 23.826,04 pts"
+    }
+  ]
+}

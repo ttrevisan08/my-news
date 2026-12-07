@@ -1,0 +1,67 @@
+{
+  "data": "2026-12-07",
+  "fonte": "al-jazeera",
+  "titulo": "Al Jazeera — 07/12/2026",
+  "link": "https://www.aljazeera.com/",
+  "categorias": [
+    "AL JAZEERA"
+  ],
+  "manchetes": [
+    {
+      "categoria": "AL JAZEERA",
+      "manchete": "Romania rejects Russia’s demands for NATO troops to leave Eastern Europe",
+      "imagens": [
+        {
+          "url": "https://www.aljazeera.com/wp-content/uploads/2026/10/ap_6ad0f643299a9-1792079427.jpg?resize=1920%2C1440",
+          "alt": "Romania rejects Russia’s demands for NATO troops to leave Eastern Europe",
+          "credito": "Al Jazeera",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "Moscow hopes to make the broader European security framework part of US-brokered talks on the war in Ukraine.",
+      "link": "https://www.aljazeera.com/news/2026/12/7/romania-rejects-russias-demands-on-natos-eastern-flank-posture"
+    },
+    {
+      "categoria": "AL JAZEERA",
+      "manchete": "Trump threatens Ukraine aid, military shift over budget row with Democrats",
+      "imagens": [
+        {
+          "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b171071542b-1796673649.jpg?resize=1920%2C1440",
+          "alt": "Trump threatens Ukraine aid, military shift over budget row with Democrats",
+          "credito": "Al Jazeera",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "Democrats have suggested they will seek to withhold funding for the Iran war in upcoming budget negotiations.",
+      "link": "https://www.aljazeera.com/news/2026/12/7/trump-threatens-ukraine-aid-military-shift-over-budget-row-with-democrats"
+    },
+    {
+      "categoria": "AL JAZEERA",
+      "manchete": "Hezbollah supporters block roads, burn tyres as protests in Lebanon persist",
+      "imagens": [
+        {
+          "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b160dffacbf-1796607487.jpg?resize=1920%2C1440",
+          "alt": "Hezbollah supporters block roads, burn tyres as protests in Lebanon persist",
+          "credito": "Al Jazeera",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "A political and legal battle is playing out on the streets of Beirut as Lebanon seeks to end Hezbollah's influence.",
+      "link": "https://www.aljazeera.com/news/2026/12/7/hezbollah-supporters-block-roads-burn-tyres-as-protests-in-lebanon-persist"
+    },
+    {
+      "categoria": "AL JAZEERA",
+      "manchete": "Dozens reported killed in second day of clashes in Somalia",
+      "imagens": [
+        {
+          "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b16d8ec-1796659436.jpg?resize=1200%2C675",
+          "alt": "Dozens reported killed in second day of clashes in Somalia",
+          "credito": "Al Jazeera",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "Heavy fighting in southwestern Somalia has killed at least 20 people, although reports of casualty figures vary widely.",
+      "link": "https://www.aljazeera.com/news/2026/12/7/dozens-reported-killed-in-second-day-of-clashes-in-somalia"
+    }
+  ]
+}

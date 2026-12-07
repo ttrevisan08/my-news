@@ -1,0 +1,75 @@
+{
+  "data": "2026-12-07",
+  "fonte": "the-news",
+  "titulo": "The News — 07/12/2026",
+  "link": "https://thenewscc.beehiiv.com/p/07-12-2026",
+  "categorias": [
+    "BRASIL",
+    "MUNDO",
+    "NEGÓCIOS",
+    "TECNOLOGIA",
+    "ECONOMIA"
+  ],
+  "manchetes": [
+    {
+      "categoria": "BRASIL",
+      "manchete": "A conta das penas do 8/1 mudou",
+      "imagens": [
+        {
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/b64be7c9-4cba-4e37-a289-c6501e14e24d/55688610155_494aaf769d_o.jpg?t=1796618567",
+          "credito": "Imagem: Gustavo Moreno | STF",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "O STF formou maioria ontem para validar a Lei da Dosimetria. Ela pode reduzir as penas de Bolsonaro e de outros 454 condenados pela trama golpista e pelo 8 de janeiro.\n\nPor que isso importa? É o próprio STF, que deu as penas, aceitando que elas diminuam. A lei nasceu no Congresso como alternativa à anistia, o perdão total que a oposição queria. Recalcular as penas tinha mais chance de passar do que apagar os crimes.\n\nO gesto é, no mínimo, curioso. Ao validar a lei, o tribunal revisa as próprias penas, esvaziando a campanha por anistia e evitando que o Congresso passe por cima de uma decisão sua, o que acirraria a briga entre os Poderes.\n\nO que a lei muda\n\nDosimetria é o cálculo da pena, e a lei mexe nele num ponto central: golpe de Estado e abolição violenta do Estado Democrático de Direito, quando cometidos no mesmo contexto, deixam de ter as penas somadas. Vale só a do crime mais grave, aumentada de 1/6 a 1/2.\n\nÉ como pedir um bife com batata: a batata já vem no prato, e você não paga por ela como uma porção à parte. Pela lei, os dois crimes descrevem praticamente o mesmo ato, então a punição vem pelo mais pesado.\n\nA lei também reduz de 1/3 a 2/3 a pena de quem agiu no meio da multidão, sem liderar nem financiar os atos, e permite deixar o regime fechado após cumprir 1/6 da pena.\n\nQuem foi condenado pelo 8/1\n\nAté janeiro, o STF tinha condenado 1.399 pessoas, em quatro grupos:\n\nIncitadores: A maioria, que estava nos acampamentos em frente aos quartéis. Pegaram até 1 ano de pena ou fizeram acordo com a Justiça (979 pessoas).\n\nExecutores: Quem invadiu e depredou os prédios dos Três Poderes. Penas de 12 a 18 anos.\n\nFinanciadores: Quem pagou ônibus e estrutura. Um empresário de SC pegou 14 anos por um Pix de R$ 500 para um ônibus.\n\nNúcleos da trama: 29 condenados que, segundo o STF, planejaram manter Bolsonaro no poder. São políticos, militares e assessores. No núcleo principal estão Bolsonaro (27 anos e 3 meses), Braga Netto (26), Anderson Torres (24), Augusto Heleno (21) e Paulo Sérgio Nogueira (19).\n\nE o Bolsonaro no meio disso?\n\nA pena pode cair para 20 a 22 anos — a defesa fala em pouco mais de 19. Como líder, o tempo mínimo em regime fechado cairia de cerca de 7 para pouco mais de 3 anos. Nada é automático: cada pena será recalculada pela Justiça, caso a caso.\n\nFlávio Dino votou a favor, mas chamou a lei de mal feita e pediu ajustes ao Congresso. O placar está em 6 a 0, e os outros quatro ministros votam até 15/12.\n\nA oposição diz que as penas foram desproporcionais para quem só estava na multidão. O PT vê retrocesso na punição a quem atacou a democracia.\n\nO que ainda está na mesa: Encerrado o julgamento, as defesas devem pedir o recálculo das penas. No Congresso, o PL insiste numa anistia ampla, e o PT diz que não negocia."
+    },
+    {
+      "categoria": "MUNDO",
+      "manchete": "O mundo não tirou folga no fim de semana",
+      "imagens": [
+        {
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/e888c621-13c6-497d-8602-12477d0dd183/image.png?t=1796618387",
+          "credito": "Imagem: MERCOSUR | Reprodução",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "Milei x Lula, novo round. Milei disse nas redes que Lula abraçou quem pôs duas bombas na Argentina, provável referência aos atentados dos anos 1990 em Buenos Aires atribuídos ao Irã. O pano de fundo é o racha no Mercosul: Milei quer que cada país negocie acordos sozinho e acusa Lula de protecionismo. Lula defende negociar em bloco e chamou de lambe-botas os vizinhos que se alinham aos EUA.\n\nNetanyahu está de saída. O ex-chefe do Exército Gadi Eisenkot avisou ontem que formou um governo, horas antes do fim do prazo. É um governo de minoria, com 47 deputados a favor e 46 contra num Parlamento de 120. Como só precisa de mais votos a favor do que contra na votação de confiança, prevista para os próximos dias, as abstenções jogam a seu favor. Até lá, Netanyahu segue como premiê interino.\n\nQuem derrubou o F-16? Um caça dos EUA caiu perto do Estreito de Ormuz, rota de boa parte do petróleo do Golfo, e o piloto foi resgatado por um barco-drone. O Pentágono chegou a suspeitar de um míssil iraniano, mas agora investiga fogo amigo. O Irã diz que outro F-16 americano derrubou o avião por engano e que apreendeu o barco-drone. Se a culpa for de Teerã, a guerra pode escalar.\n\nA AI assustou o bitcoin. Testando modelos ainda não lançados, OpenAI e Anthropic acharam fraquezas na criptografia, o cadeado que protege dados na internet. No sábado, as duas prometeram trocar o cadeado por um padrão mais seguro ainda no 1º semestre de 2027, mas disseram não haver ameaça imediata. O bitcoin, que tinha caído quase 30% em quatro dias, subiu 8,3% no domingo, para US$ 47,2 mil, ainda 60% abaixo do recorde.\n\nA China pousou num asteroide. A sonda Tianwen-2 tocou o asteroide Kamoʻoalewa, recolheu poeira e decolou. O difícil: a pedra, do tamanho de um prédio, gira a cada 28 minutos, e a sonda teve de girar junto — como quem pula num carrossel andando. A China vira o 3º país a fazer isso, depois de EUA e Japão. A amostra volta à Terra a partir de abril."
+    },
+    {
+      "categoria": "NEGÓCIOS",
+      "manchete": "Palmeiras vence a primeira final única da história da Copa do Brasil",
+      "imagens": [
+        {
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/a4b16bec-a54e-4c97-aa78-7c5b1a8b581e/image.png?t=1796617888",
+          "credito": "Imagem: @leilapereiralp | X",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "Depois do título da Libertadores, o Palmeiras é o grande campeão da Copa do Brasil 2026, tendo vencido o Grêmio por 2 a 1 ontem. O título é o penta do Verdão na Copa, que iguala Flamengo e o próprio Grêmio, só ficando atrás do Cruzeiro, que tem seis.\n\nO jogo foi ontem no Mané Garrincha, em Brasília, a cerca de 1.000 km de São Paulo e 2.000 km de Porto Alegre — cidades dos dois finalistas.\n\nPor que importa: A final deixou de ser dos clubes e passou a ser da CBF. Antes, eram dois jogos, um em cada casa, e a bilheteria ficava com o mandante. Agora, a CBF escolhe a cidade, vende os ingressos e fica com a renda.\n\nO modelo replica o tradicional Super Bowl, em que a NFL escolhe a sede com antecedência e transforma a final num evento muito além do campo. O formato virou referência, com a Conmebol aplicando o mesmo na Libertadores desde 2019.\n\nA CBF diz que a mudança atende a um pedido dos clubes: um jogo a menos num calendário apertado. Críticos dizem que o formato elitiza a decisão e tira do torcedor o jogo em casa. Na estreia, a conta ficou assim:\n\n67 mil pagantes e R$ 13,3 milhões de renda, toda para a CBF.\n\nSó a partida de volta da final de 2025, no Maracanã, rendeu R$ 13,2 milhões ao Vasco, como mandante.\n\nO prêmio ao campeão subiu de R$ 77,2 milhões para R$ 78 milhões.\n\nOu seja, a decisão passou a render como um jogo, não dois, e os clubes perderam a bilheteria sem compensação relevante no prêmio. Por enquanto, a sede de 2027 ainda não foi anunciada."
+    },
+    {
+      "categoria": "TECNOLOGIA",
+      "manchete": "O X virou o app do “só mais um post”",
+      "imagens": [
+        {
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/d54eb40b-f406-4764-9b5c-9fe729e32ede/HYtoGHUbUAAcy3n.jpeg?t=1796594418",
+          "credito": "Imagem: @a16z | Reprodução",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "Entre as grandes redes sociais, o X é a única em que os americanos estão passando bem mais tempo em 2026. Em outros mercados, já há indícios de um movimento similar, ainda que em ritmo menor.\n\nSegundo a Sensor Tower, empresa que mede o uso de apps, em dados divulgados pela a16z, o tempo diário de cada usuário subiu quase 40% desde janeiro, e em novembro até os usuários diários cresceram 8%.\n\nNo gráfico, Instagram, YouTube e TikTok andam de lado, enquanto o X descola a partir de julho.\n\nÉ uma virada para uma rede dada como morta desde que Elon Musk comprou o Twitter, em 2022, entre fuga de anunciantes e a chegada de rivais como Threads e Bluesky. Até porque tempo de uso foi justamente a métrica que Musk escolheu perseguir.\n\nA relevância disso: Onde está a atenção, está o dinheiro. Para quem decide onde investir em marketing, a rede volta ao radar, principalmente para marcas que querem aparecer perto de notícia e conversa ao vivo.\n\nA alta coincide com um ano de notícia pesada, com tensão no Estreito de Ormuz, Copa do Mundo e eleições nos EUA: 57% de quem usa o X por lá se informa pela rede, segundo o Pew Research. Em outubro, com a curva já subindo, Musk ainda mudou o algoritmo para priorizar posts lidos até o fim.\n\nO outro lado: O público não cresceu no mesmo ritmo. No celular, os usuários diários do X caíram 7% em julho, justo quando o tempo de uso começou a subir, e o Threads já tem mais usuários diários no app, segundo a Similarweb."
+    },
+    {
+      "categoria": "ECONOMIA",
+      "manchete": "Wall Street não vai dormir mais",
+      "imagens": [
+        {
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/931aea1a-52e8-4c82-ba21-cd2dc475c3c8/image.png?t=1796616263",
+          "credito": "Imagem: The Wolf of Wall Street | Reprodução",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "Algumas das ações americanas agora são negociadas 23 horas por dia, de domingo a sexta. Entram no modelo a Nasdaq, casa das BIG TECHs como Nvidia, Apple e Amazon, e a NYSE Arca, braço eletrônico da Bolsa de Nova York, forte em ETFs.\n\nA ideia não é totalmente nova. Corretoras como a Robinhood já ofereciam negociação noturna pelo celular, e o volume cresceu a ponto de as grandes bolsas entrarem no jogo.\n\nPor que importa? Empresas listadas nos EUA valem dois terços das bolsas do mundo, e cerca de metade das operações noturnas vem da Ásia. Com o mercado aberto, uma notícia que sai de madrugada já mexe nos preços antes da abertura.\n\nO volume noturno ainda é pequeno — cerca de 1% do total —, mas cresceu 359% em um ano. O risco é a falta de gente negociando, que pode fazer uma ordem noturna mexer de 2 a 10x mais no preço.\n\n🇧🇷 O impacto chega aqui no Brasil\n\nIndiretamente, sim. Os ADRs, que são recibos de empresas brasileiras em Nova York, como Petrobras, Vale e Itaú, passam a ser negociados com a B3 fechada. Na prática, a Faria Lima vai começar a abrir com o preço da noite embutido. Já os BDRs, recibos de empresas estrangeiras negociados aqui, seguem no horário da B3.\n\nO próximo passo é o fim de semana? A Robinhood promete negociação aos sábados e domingos a partir de janeiro, e NYSE e Nasdaq preparam ações digitais negociadas 24/7."
+    }
+  ]
+}
