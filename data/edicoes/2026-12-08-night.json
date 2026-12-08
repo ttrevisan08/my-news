@@ -1,0 +1,81 @@
+{
+  "data": "2026-12-08",
+  "fonte": "the-news-night",
+  "titulo": "The News At Night #367 — 08/12/2026",
+  "link": "https://thenewscc.beehiiv.com/p/night-367",
+  "categorias": [
+    "BRASIL",
+    "NEGÓCIOS",
+    "ECONOMIA",
+    "TECNOLOGIA",
+    "NEED TO KNOW",
+    "FOTO DO DIA"
+  ],
+  "manchetes": [
+    {
+      "categoria": "BRASIL",
+      "manchete": "De volta ao passado?",
+      "imagens": [],
+      "texto": "🇩🇪\n\nA direita mais radical vai governar um estado alemão pela primeira vez desde a Segunda Guerra Mundial. Ulrich Siegmund, da AfD, foi eleito pelos deputados da Saxônia-Anhalt, no leste do país, para um cargo equivalente ao de governador.\n\nO partido venceu a eleição de setembro com quase 44% dos votos, mas não tinha maioria. Na votação secreta de hoje, Siegmund conseguiu cinco votos de fora da AfD.\n\nA relevância: Os grandes partidos alemães têm, historicamente, uma política de não se aliar à AfD, que o serviço de inteligência classifica como extremista — rótulo que o partido rejeita. A vitória marca uma mudança desse paradigma na região. (Aprofunde)"
+    },
+    {
+      "categoria": "NEGÓCIOS",
+      "manchete": "Extra, extra: acabou",
+      "imagens": [],
+      "texto": "O Grupo Globo confirmou nesta terça o fim do jornal Extra, no impresso e no digital. A última edição sai no domingo (13/12), com homenagens aos leitores e um pôster com capas do jornal. Os jornais de bairro do O Globo também deixam de circular.\n\nMais de 50 profissionais foram demitidos nesta semana. A empresa diz que vai concentrar esforços no O Globo, que ganha mais cobertura de futebol, celebridades, serviços e \"economia popular\", temas que eram o forte do Extra.\n\nFim de uma era. Lançado em 1998, o Extra virou uma das principais marcas populares do Rio, com linguagem simples. A Globo atribuiu a decisão às transformações do mercado de mídia, num movimento de corte de custos do grupo. (Aprofunde)"
+    },
+    {
+      "categoria": "ECONOMIA",
+      "manchete": "Até que as pedras nos separem",
+      "imagens": [],
+      "texto": "Stonehenge, o monumento de 5.000 anos na Inglaterra e Patrimônio Mundial da Unesco, vai começar a receber casamentos oficiais. A ideia da organização que cuida do lugar é realizar quatro cerimônias no próximo ano, dentro do círculo de pedras.\n\nOs casamentos acontecerão depois do horário de visitação, a um custo de quase US$ 20 mil, e podem ter no máximo 30 pessoas. As reservas abrem no Ano Novo, por ordem de chegada, e a renda vai ajudar a conservar mais de 400 locais históricos.\n\n\"Fale agora ou cale-se para sempre\"… Eles falaram. Druidas e outros grupos pagãos reclamaram que não foram consultados. Um líder druida disse que a ideia é só para \"ganhar dinheiro\" e não se preocupa com a preservação do local. (Aprofunde)"
+    },
+    {
+      "categoria": "TECNOLOGIA",
+      "manchete": "Executivo ligado à Megaspeed é acusado de desviar chips da Nvidia para a China",
+      "imagens": [],
+      "texto": ""
+    },
+    {
+      "categoria": "TECNOLOGIA",
+      "manchete": "Governo propõe imposto de 5% sobre a receita de big techs no Brasil",
+      "imagens": [],
+      "texto": ""
+    },
+    {
+      "categoria": "BRASIL",
+      "manchete": "UE adia para amanhã decisão sobre importação de frango e mel do Brasil",
+      "imagens": [],
+      "texto": ""
+    },
+    {
+      "categoria": "TECNOLOGIA",
+      "manchete": "Uber investe US$ 125 milhões na Mottu, o mais novo unicórnio brasileiro",
+      "imagens": [],
+      "texto": ""
+    },
+    {
+      "categoria": "NEED TO KNOW",
+      "manchete": "Need to know",
+      "imagens": [],
+      "texto": "• BYD deve assinar protocolo para fábrica de baterias de R$ 11,4 bilhões em Minas Gerais"
+    },
+    {
+      "categoria": "FOTO DO DIA",
+      "manchete": "Foto do dia",
+      "imagens": [
+        {
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/9020b358-044b-4bba-985c-0a2c744519db/image.png?t=1796756264",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "Um homem ameaçou explodir um carro em frente ao Itamaraty, em Brasília, depois de jogar combustível no próprio corpo e no veículo. Parte da Esplanada dos Ministérios foi interditada, e ele se entregou após cerca de uma hora de negociação. (Imagem: Wilton Junior | Estadão)"
+    },
+    {
+      "categoria": "ECONOMIA",
+      "manchete": "Fechamento do mercado",
+      "imagens": [],
+      "texto": "DÓLAR: +0,57% | R$ 5,72 · BITCOIN: +1,84% | US$ 47.609 · EURO: +0,48% | R$ 6,22 · IBOVESPA: -0,68% | 167.726 pts · S&P 500: +0,48% | 7.257,08 pts · NASDAQ: +0,84% | 24.026,10 pts"
+    }
+  ]
+}

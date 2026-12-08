@@ -1,0 +1,95 @@
+{
+  "data": "2026-12-08",
+  "fonte": "al-jazeera",
+  "titulo": "Al Jazeera — 08/12/2026",
+  "link": "https://www.aljazeera.com/",
+  "categorias": [
+    "AL JAZEERA"
+  ],
+  "manchetes": [
+    {
+      "categoria": "AL JAZEERA",
+      "manchete": "Hezbollah urges nationwide strike in Lebanon over explosives case",
+      "imagens": [
+        {
+          "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b185684-1796757124.jpg?resize=1920%2C1440",
+          "alt": "Hezbollah urges nationwide strike in Lebanon over explosives case",
+          "credito": "Al Jazeera",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "The group calls for protests on Wednesday after President Joseph Aoun says there is ‘no going back’ on court decision.",
+      "link": "https://www.aljazeera.com/news/2026/12/8/hezbollah-urges-nationwide-strike-in-lebanon-over-explosives-case"
+    },
+    {
+      "categoria": "AL JAZEERA",
+      "manchete": "China and Russia pledge closer security ties at Beijing talks",
+      "imagens": [
+        {
+          "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-11-19T112012Z_1935127796_RC2ZQOA8NT79_RTRMADP_3_APEC-SUMMIT-1796747809.jpg?resize=1920%2C1440",
+          "alt": "China and Russia pledge closer security ties at Beijing talks",
+          "credito": "Al Jazeera",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "China says both sides oppose Japan’s military build-up, while Russia seeks closer coordination at the United Nations.",
+      "link": "https://www.aljazeera.com/news/2026/12/8/china-and-russia-pledge-closer-security-ties-at-beijing-talks"
+    },
+    {
+      "categoria": "AL JAZEERA",
+      "manchete": "Why France is betting billions on nuclear power amid Europe’s energy crisis",
+      "imagens": [
+        {
+          "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b18532a1a93-1796756266.jpg?resize=1920%2C1440",
+          "alt": "Why France is betting billions on nuclear power amid Europe’s energy crisis",
+          "credito": "Al Jazeera",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "Macron wants to reduce France's dependence on fossil fuels, but the first new reactor is more than a decade away.",
+      "link": "https://www.aljazeera.com/news/2026/12/8/why-france-is-betting-billions-on-nuclear-power-amid-europes-energy-crisis"
+    },
+    {
+      "categoria": "AL JAZEERA",
+      "manchete": "French government faces no-confidence vote over budget provision",
+      "imagens": [
+        {
+          "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b1859d118fa-1796757969.jpg?resize=1920%2C1440",
+          "alt": "French government faces no-confidence vote over budget provision",
+          "credito": "Al Jazeera",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "The move was the first of a number expected by Prime Minister Lecornu to force through budgets before the year ends.",
+      "link": "https://www.aljazeera.com/news/2026/12/8/french-government-faces-no-confidence-vote-over-budget-provision"
+    },
+    {
+      "categoria": "AL JAZEERA",
+      "manchete": "Netanyahu pledges to lead protest against Eisenkot ‘government of disaster’",
+      "imagens": [
+        {
+          "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b184d372a3c-1796754743.jpg?resize=1920%2C1440",
+          "alt": "Netanyahu pledges to lead protest against Eisenkot ‘government of disaster’",
+          "credito": "Al Jazeera",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "Netanyahu urges supporters to protest against Eisenkot's government formation outside the Knesset.",
+      "link": "https://www.aljazeera.com/news/2026/12/8/netanyahu-vows-to-lead-protest-against-eisenkot-government-of-disaster"
+    },
+    {
+      "categoria": "AL JAZEERA",
+      "manchete": "US government accuses executive of diverting Nvidia AI chips to China",
+      "imagens": [
+        {
+          "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b18450080-1796752640.jpg?resize=1920%2C1440",
+          "alt": "US government accuses executive of diverting Nvidia AI chips to China",
+          "credito": "Al Jazeera",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "Department of Justice accuses several businessmen of seeking to circumvent US export controls to send chips to China.",
+      "link": "https://www.aljazeera.com/news/2026/12/8/us-government-accuses-executive-of-diverting-nvidia-ai-chips-to-china"
+    }
+  ]
+}
