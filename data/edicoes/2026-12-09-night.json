@@ -1,0 +1,93 @@
+{
+  "data": "2026-12-09",
+  "fonte": "the-news-night",
+  "titulo": "The News At Night #368 — 09/12/2026",
+  "link": "https://thenewscc.beehiiv.com/p/night-368",
+  "categorias": [
+    "NIGHT",
+    "BRASIL",
+    "ECONOMIA",
+    "NEGÓCIOS",
+    "NEED TO KNOW",
+    "FOTO DO DIA"
+  ],
+  "manchetes": [
+    {
+      "categoria": "NIGHT",
+      "manchete": "Sem gás e com gripe",
+      "imagens": [],
+      "texto": "🇮🇷\n\nO Irã ganhou um feriado de última hora nesta quarta-feira. O governo fechou órgãos públicos em todo o país e mandou escolas e universidades para o online, para economizar combustível e frear um surto de gripe.\n\nO curioso é que o país tem a segunda maior reserva comprovada de gás natural do mundo. Só que sanções e pouco investimento não deixaram a oferta acompanhar a demanda, e os ataques dos EUA e de Israel cortaram cerca de 15% da produção.\n\nPara segurar o consumo, o governo reduziu o gás das usinas, e as casas enfrentam apagões de duas horas em dias alternados. O presidente Masoud Pezeshkian avisou que o inverno deve ser ainda pior por causa dos ataques. (Aprofunde)"
+    },
+    {
+      "categoria": "BRASIL",
+      "manchete": "Crédito político",
+      "imagens": [],
+      "texto": "O Senado deve votar hoje um projeto que torna crime negar conta bancária a um político. Quem recusar conta ou crédito só por causa do cargo do cliente pode pegar de dois a quatro anos de prisão, além de multa.\n\nHoje, os bancos monitoram de perto as pessoas politicamente expostas, porque elas têm poder de decisão sobre dinheiro público. Pelo projeto, toda recusa terá de ser justificada por escrito, e a proteção vale também para familiares, investigados e réus.\n\nA votação foi adiada na terça por falta de consenso sobre o alcance do texto, que poderia proteger gente ligada ao crime organizado. Já o relator, Cid Gomes (PSB-CE), conta que foi barrado num banco por ser ex-governador. (Aprofunde)"
+    },
+    {
+      "categoria": "NIGHT",
+      "manchete": "Engole essa",
+      "imagens": [],
+      "texto": "Pesquisadores do MIT criaram uma bateria para engolir. Ela funciona por até três dias e, depois disso, começa a se desfazer no sistema digestivo. “What???” Calma, a gente te explica.\n\nA medicina utiliza cápsulas que fazem exames por dentro do corpo, como câmeras e sensores. O problema é que elas funcionam com baterias comuns, que têm substâncias potencialmente tóxicas. Mesmo tendo um revestimento, ele tem certo risco de falhar.\n\nA nova versão desenvolvida é feita de papel, magnésio e gel e ocupa só um quarto da cápsula. Ela já passou por testes com porcos, nos quais fez funcionar um rastreador, mas ainda precisa passar por testes de segurança. (Aprofunde)"
+    },
+    {
+      "categoria": "BRASIL",
+      "manchete": "Alíquota de 10,5% da CBS para 2027 é aprovada no Senado",
+      "imagens": [],
+      "texto": ""
+    },
+    {
+      "categoria": "BRASIL",
+      "manchete": "Novos relatórios da PF veem indícios de crime de Moraes, Toffoli e Kassio",
+      "imagens": [],
+      "texto": ""
+    },
+    {
+      "categoria": "ECONOMIA",
+      "manchete": "Banco Central dos EUA aumenta as taxas de juros e sinaliza mais aumentos em 2027",
+      "imagens": [],
+      "texto": ""
+    },
+    {
+      "categoria": "ECONOMIA",
+      "manchete": "Câmara e Senado devem votar pacote de ajuste fiscal hoje",
+      "imagens": [],
+      "texto": ""
+    },
+    {
+      "categoria": "BRASIL",
+      "manchete": "Senado aprova projeto que acaba com prazo para punir crimes de estupro e feminicídio",
+      "imagens": [],
+      "texto": ""
+    },
+    {
+      "categoria": "NEGÓCIOS",
+      "manchete": "Voos cancelados em todo o Japão após falha atingir a empresa de software",
+      "imagens": [],
+      "texto": ""
+    },
+    {
+      "categoria": "NEED TO KNOW",
+      "manchete": "Need to know",
+      "imagens": [],
+      "texto": "• Polícia Federal diz que não há indícios contra Mendonça no caso Master\n\n• Spotify demite 400 pessoas como parte de uma reestruturação\n\n• Palmeiras vence Toluca e segue vivo no sonho do título mundial"
+    },
+    {
+      "categoria": "FOTO DO DIA",
+      "manchete": "Foto do dia",
+      "imagens": [
+        {
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/0914566f-3c0f-40bc-a327-873850a8470c/image.png?t=1796828147",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "A Kingdom Tower, um dos arranha-céus mais altos de Riad, na Arábia Saudita, amanheceu assim, depois de ser atingida por um projétil. Os houthis, grupo rebelde do Iêmen apoiado pelo Irã, tinham ameaçado o prédio, e ainda não se sabe se ele foi atingido por um míssil ou por destroços de mísseis interceptados. (Imagem: Reuters | Divulgação)"
+    },
+    {
+      "categoria": "ECONOMIA",
+      "manchete": "Fechamento do mercado",
+      "imagens": [],
+      "texto": "DÓLAR: -0,66% | R$ 5,68 · BITCOIN: +6,49% | US$ 50.357 · EURO: -0,54% | R$ 6,18 · IBOVESPA: +0,16% | 167.988 pts · S&P 500: +0,01% | 7.258,07 pts · NASDAQ: +0,16% | 24.063,38 pts"
+    }
+  ]
+}

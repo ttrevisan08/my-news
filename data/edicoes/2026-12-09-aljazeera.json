@@ -1,0 +1,102 @@
+{
+  "data": "2026-12-09",
+  "fonte": "al-jazeera",
+  "titulo": "Al Jazeera — 09/12/2026",
+  "link": "https://www.aljazeera.com/",
+  "categorias": [
+    "AL JAZEERA"
+  ],
+  "manchetes": [
+    {
+      "categoria": "AL JAZEERA",
+      "manchete": "Saudi-led coalition, Yemeni government attack Houthis after Riyadh strike",
+      "imagens": [
+        {
+          "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b1983782bbf-1796834168.jpg?resize=1920%2C1440",
+          "alt": "Saudi-led coalition, Yemeni government attack Houthis after Riyadh strike",
+          "credito": "Al Jazeera",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "Air strikes reportedly hit Sanaa, Taiz, Saada as Yemeni government forces intensify attacks on Houthis.",
+      "link": "https://www.aljazeera.com/news/2026/12/9/saudi-led-coalition-yemeni-government-attack-houthis-after-riyadh-strike"
+    },
+    {
+      "categoria": "AL JAZEERA",
+      "manchete": "One killed in drone attack that Colombian president says targeted him",
+      "imagens": [
+        {
+          "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b19c393eb04-1796850579.jpg?resize=1920%2C1440",
+          "alt": "One killed in drone attack that Colombian president says targeted him",
+          "credito": "Al Jazeera",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "Abelardo de la Espriella claimed that a drone intended for his helicopter crashed, leaving a woman dead.",
+      "link": "https://www.aljazeera.com/news/2026/12/9/one-killed-in-drone-attack-that-colombian-president-says-targeted-him"
+    },
+    {
+      "categoria": "AL JAZEERA",
+      "manchete": "Child among three killed in Israeli attacks on Gaza",
+      "imagens": [
+        {
+          "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b19765c-1796830812.jpg?resize=1920%2C1440",
+          "alt": "Child among three killed in Israeli attacks on Gaza",
+          "credito": "Al Jazeera",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "Local authorities say all displacement camps are disaster zones as more than 120,000 tents are flooded or damaged.",
+      "link": "https://www.aljazeera.com/news/2026/12/9/israeli-drone-attack-kills-two-in-gaza-as-storm-floods-displacement-camps"
+    },
+    {
+      "categoria": "AL JAZEERA",
+      "manchete": "US House passes stopgap funding bill as government shutdown looms",
+      "imagens": [
+        {
+          "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b19ac0f84c2-1796844559.jpg?resize=1920%2C1440",
+          "alt": "US House passes stopgap funding bill as government shutdown looms",
+          "credito": "Al Jazeera",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "Unclear if measure, which does not include limits on Iran war funding, will proceed in Senate before Friday deadline.",
+      "link": "https://www.aljazeera.com/news/2026/12/9/us-house-passes-stopgap-funding-bill-as-government-shutdown-looms"
+    },
+    {
+      "categoria": "AL JAZEERA",
+      "manchete": "Nipah virus outbreak in India kills five, nearly 700 quarantined",
+      "imagens": [
+        {
+          "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b19ab9d-1796844445.jpg?resize=1920%2C1440",
+          "alt": "Nipah virus outbreak kills five people in southern India",
+          "credito": "Al Jazeera",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "Authorities believe the outbreak may have been caused by people consuming a contaminated alcoholic drink at a gathering.",
+      "link": "https://www.aljazeera.com/news/2026/12/9/nipah-virus-outbreak-kills-five-people-in-southern-india"
+    },
+    {
+      "categoria": "AL JAZEERA",
+      "manchete": "Rubio backs Trump’s troop, Ukraine aid threats: ‘Makes all the sense’",
+      "imagens": [],
+      "texto": "The top US diplomat doubles down on remarks by President Donald Trump as the country veers towards a shutdown.",
+      "link": "https://www.aljazeera.com/news/2026/12/9/rubio-backs-trumps-troop-ukraine-aid-threats-makes-all-the"
+    },
+    {
+      "categoria": "AL JAZEERA",
+      "manchete": "Nobel laureate ‘almost’ certain Israeli leaders will face trial over Gaza",
+      "imagens": [
+        {
+          "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b198a23-1796835875.jpg?resize=1920%2C1440",
+          "alt": "Nobel laureate ‘almost’ certain Israeli leaders will face trial over Gaza",
+          "credito": "Al Jazeera",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "Navi Pillay, who chaired the UN inquiry on Gaza, says ‘high-level perpetrators will be brought to book’ for the genocide.",
+      "link": "https://www.aljazeera.com/news/2026/12/9/nobel-laureate-almost-certain-israeli-leaders-will-face-trial-over-gaza"
+    }
+  ]
+}
