@@ -1,0 +1,81 @@
+{
+  "data": "2026-12-10",
+  "fonte": "al-jazeera",
+  "titulo": "Al Jazeera — 10/12/2026",
+  "link": "https://www.aljazeera.com/",
+  "categorias": [
+    "AL JAZEERA"
+  ],
+  "manchetes": [
+    {
+      "categoria": "AL JAZEERA",
+      "manchete": "US ends temporary legal status for Lebanon despite ongoing Israeli invasion",
+      "imagens": [
+        {
+          "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b1b047604cb-1796932726.jpg?resize=1920%2C1440",
+          "alt": "US ends temporary legal status for Lebanon despite ongoing Israeli invasion",
+          "credito": "Al Jazeera",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "Trump administration ends Temporary Protected Status that allowed Lebanese citizens to remain in US amid war.",
+      "link": "https://www.aljazeera.com/news/2026/12/10/us-ends-temporary-legal-status-for-lebanon-despite-ongoing-israeli-invasion"
+    },
+    {
+      "categoria": "AL JAZEERA",
+      "manchete": "Gadi Eisenkot becomes Israel’s new prime minister, replacing Netanyahu",
+      "imagens": [
+        {
+          "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b1ad6d879f0e-1796921048.jpg?resize=1920%2C1440",
+          "alt": "Gadi Eisenkot becomes Israel’s new prime minister, replacing Netanyahu",
+          "credito": "Al Jazeera",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "Israeli Knesset votes 58-50 to install the ex-military chief's new government, in rebuke of Netanyahu's tenure.",
+      "link": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm"
+    },
+    {
+      "categoria": "AL JAZEERA",
+      "manchete": "Gulf economies signal ‘business as usual’ despite regional storm clouds",
+      "imagens": [
+        {
+          "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-10-at-19.47.08-1-1796921857.jpg?resize=1200%2C630",
+          "alt": "Gulf economies signal ‘business as usual’ despite regional storm clouds",
+          "credito": "Al Jazeera",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "Amid US-Israel-Iran war and regional tensions, GCC countries are not retreating, but recalibrating in 2027 budgets.",
+      "link": "https://www.aljazeera.com/news/2026/12/10/gulf-economies-signal-business-as-usual-despite-regional-storm-clouds"
+    },
+    {
+      "categoria": "AL JAZEERA",
+      "manchete": "Navi Pillay defends Gaza genocide report as she accepts Nobel Peace Prize",
+      "imagens": [
+        {
+          "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b198a23-1796835875.jpg?resize=1920%2C1440",
+          "alt": "Navi Pillay defends Gaza genocide report as she accepts Nobel Peace Prize",
+          "credito": "Al Jazeera",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "Pillay extolled UN genocide report criticised by US, Israel during Nobel Peace Prize ceremony in Oslo.",
+      "link": "https://www.aljazeera.com/news/2026/12/10/navi-pillay-defends-gaza-genocide-report-as-she-accepts-nobel-peace-prize"
+    },
+    {
+      "categoria": "AL JAZEERA",
+      "manchete": "Residents of Saddam Hussein’s birthplace return home after long Iraq exile",
+      "imagens": [
+        {
+          "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b1aeab7248c-1796926135.jpg?resize=1920%2C1440",
+          "alt": "Residents of Saddam Hussein’s birthplace return home after long Iraq exile",
+          "credito": "Al Jazeera",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "The government has promised to solve the country’s internally displaced problem by next year.",
+      "link": "https://www.aljazeera.com/news/2026/12/10/residents-of-saddam-husseins-birthplace-return-home-after-long-iraq-exile"
+    }
+  ]
+}

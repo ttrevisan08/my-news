@@ -1,0 +1,87 @@
+{
+  "data": "2026-12-10",
+  "fonte": "the-news-night",
+  "titulo": "The News At Night #369 — 10/12/2026",
+  "link": "https://thenewscc.beehiiv.com/p/night-369",
+  "categorias": [
+    "ECONOMIA",
+    "TECNOLOGIA",
+    "MUNDO",
+    "BRASIL",
+    "NEED TO KNOW",
+    "FOTO DO DIA"
+  ],
+  "manchetes": [
+    {
+      "categoria": "ECONOMIA",
+      "manchete": "Check no Senado e fast pass na Câmara",
+      "imagens": [],
+      "texto": "O Senado aprovou a PEC do ajuste fiscal do governo, que estima uma economia de R$ 78 bi com ela. O texto prevê cortes automáticos sempre que a dívida crescer em relação ao PIB. Agora, ele segue para Câmara, onde vai pegar um atalho…\n\nTeoricamente, o texto teria que passar pela CCJ e por uma comissão especial. No entanto, o presidente da Casa, Hugo Motta, fez uma manobra para acelerar a pauta: anexou ela a uma proposta de reforma da Previdência de Michel Temer em 2016.\n\nExplicando: A proposta, parada no Congresso desde 2018, já cumpriu essas etapas. Pela manobra, o ajuste é anexado a ela, num texto novo só com as regras fiscais. (Aprofunde)"
+    },
+    {
+      "categoria": "TECNOLOGIA",
+      "manchete": "Medalha Salário de participação",
+      "imagens": [],
+      "texto": "Jensen Huang vai ganhar US$ 1 por ano até o fim do ano fiscal de 2028, sem bônus nem novas ações. O corte veio depois que ele voltou ao comando da Nvidia, 11 dias após renunciar em meio ao caso com Alice Huang.\n\nA medalha de ouro vai para… Colette Kress, a diretora financeira que segurou as pontas. Pelos 11 dias como CEO interina, ela vai receber US$ 20 milhões. Com um pacote de retenção de US$ 15 milhões, o total chega a US$ 35,25 milhões.\n\nAinda tem mais: Hoje, Huang foi pela 3ª vez em 10 dias ao Congresso americano, numa sessão fechada sobre a suposta espiã e o desvio de chips para a China. Na semana passada, ele disse \"não me lembro\" quase 140x em seu depoimento. (Aprofunde)"
+    },
+    {
+      "categoria": "MUNDO",
+      "manchete": "Furou o pneu e…",
+      "imagens": [],
+      "texto": "O estepe desapareceu. Cada vez mais montadoras têm vendido carros sem estepe. Nos EUA, dados da Edmunds mostram que 2025 foi o primeiro em que a maioria dos carros novos veio sem pneu reserva.\n\nIt's all about $$$$$: Sem estepe, macaco e chave de roda, o carro sai mais barato da fábrica e uns 23 kg mais leve, o que também ajuda na autonomia dos elétricos. Nos híbridos, a bateria maior disputa espaço, e o estepe acaba perdendo a vaga.\n\nPor aqui, o Contran também libera, desde que o carro venha com uma alternativa, como um kit de reparo de pneus — que só dá conta de furos pequenos. (Aprofunde)"
+    },
+    {
+      "categoria": "MUNDO",
+      "manchete": "Gadi Eisenkot, rival de Netanyahu, é eleito primeiro-ministro de Israel",
+      "imagens": [],
+      "texto": ""
+    },
+    {
+      "categoria": "TECNOLOGIA",
+      "manchete": "Senado aprova texto-base de projeto que taxa BIG TECHs e aumenta imposto sobre bancos",
+      "imagens": [],
+      "texto": ""
+    },
+    {
+      "categoria": "BRASIL",
+      "manchete": "Suspeito de lavagem em venda de sentenças, servidor do STF é afastado",
+      "imagens": [],
+      "texto": ""
+    },
+    {
+      "categoria": "TECNOLOGIA",
+      "manchete": "Nestlé confirma ataque hacker e acesso a dados de funcionários e consumidores",
+      "imagens": [],
+      "texto": ""
+    },
+    {
+      "categoria": "TECNOLOGIA",
+      "manchete": "Einstein é alvo ataque hacker e dados pessoais de pacientes foram acessados",
+      "imagens": [],
+      "texto": ""
+    },
+    {
+      "categoria": "NEED TO KNOW",
+      "manchete": "Need to know",
+      "imagens": [],
+      "texto": "• Justiça de Nova York mantém processo por assassinato contra Luigi Mangione\n\n• Reino Unido proibiu a entrada de cidadãos de um país inteiro no exterior"
+    },
+    {
+      "categoria": "FOTO DO DIA",
+      "manchete": "Foto do dia",
+      "imagens": [
+        {
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/c0a39a55-884a-4ea1-87e9-50b78dac9a92/image.png?t=1796923377",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "Dario Amodei, cofundador e CEO da Anthropic, a dona do Claude, foi escolhido como Pessoa do Ano de 2026 pela Time. A revista diz que ele dá voz tanto às promessas quanto aos riscos da AI. (Imagem: Martin Schoeller | TIME)"
+    },
+    {
+      "categoria": "ECONOMIA",
+      "manchete": "Fechamento do mercado",
+      "imagens": [],
+      "texto": "DÓLAR: +1,69% | R$ 5,78 · BITCOIN: -6,32% | US$ 47.238,78 · EURO: +0,65% | R$ 6,22 · IBOVESPA: -1,52% | 165.564 pts · S&P 500: -2,91% | 7.046,57 pts · NASDAQ: -3,03% | 23.334,34 pts"
+    }
+  ]
+}
