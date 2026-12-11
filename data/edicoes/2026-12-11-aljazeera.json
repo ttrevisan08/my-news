@@ -1,0 +1,81 @@
+{
+  "data": "2026-12-11",
+  "fonte": "al-jazeera",
+  "titulo": "Al Jazeera — 11/12/2026",
+  "link": "https://www.aljazeera.com/",
+  "categorias": [
+    "AL JAZEERA"
+  ],
+  "manchetes": [
+    {
+      "categoria": "AL JAZEERA",
+      "manchete": "Kushner says ‘considerable’ work left to end Ukraine war",
+      "imagens": [
+        {
+          "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b1c3b542d-1797012308.jpg?resize=1920%2C1440",
+          "alt": "Kushner says ‘considerable’ work left to end Ukraine war",
+          "credito": "Al Jazeera",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "The remarks from the US special envoy come as the Trump administration looks to restart peace negotiations.",
+      "link": "https://www.aljazeera.com/news/2026/12/11/kushner-says-considerable-work-left-to-end-ukraine-war"
+    },
+    {
+      "categoria": "AL JAZEERA",
+      "manchete": "Putin and Zelenskyy support proposal for Russia-Ukraine holiday ceasefire",
+      "imagens": [
+        {
+          "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b12ae5334767-1796386387.jpg?resize=1200%2C675",
+          "alt": "Putin and Zelenskyy support proposal for Russia-Ukraine holiday ceasefire",
+          "credito": "Al Jazeera",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "US President Trump says temporary ceasefires to be held over the New Year and Orthodox Christmas holidays.",
+      "link": "https://www.aljazeera.com/news/2026/12/11/putin-and-zelenskyy-support-proposal-for-russia-ukraine-holiday-ceasefire"
+    },
+    {
+      "categoria": "AL JAZEERA",
+      "manchete": "US Dems make last-minute push to stop Iran war funding in shutdown standoff",
+      "imagens": [
+        {
+          "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b1c52fd-1797018365.jpg?resize=1920%2C1440",
+          "alt": "US Dems make last-minute push to stop Iran war funding in shutdown standoff",
+          "credito": "Al Jazeera",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "With government shutdown looming, Congress appears poised to pass stopgap funding bill without Iran war constraints.",
+      "link": "https://www.aljazeera.com/news/2026/12/11/us-dems-make-last-minute-push-to-stop-iran-war-funding-in-shutdown-standoff"
+    },
+    {
+      "categoria": "AL JAZEERA",
+      "manchete": "Why India’s Modi visit to Canada is dividing the diaspora",
+      "imagens": [
+        {
+          "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b1c20c5f2d8-1797005510.jpg?resize=1920%2C1440",
+          "alt": "Why India’s Modi visit to Canada is dividing the diaspora",
+          "credito": "Al Jazeera",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "As India's prime minister arrives in Canada, some communities have embraced his visit while others have objected.",
+      "link": "https://www.aljazeera.com/news/2026/12/11/why-indias-modi-visit-to-canada-is-dividing-the-diaspora"
+    },
+    {
+      "categoria": "AL JAZEERA",
+      "manchete": "Two dead, including gunman, in shooting at Milwaukee Islamic centre",
+      "imagens": [
+        {
+          "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-11T203949Z_2058570724_RC2P5PAE3FOV_RTRMADP_3_USA-SHOOTING-MILWAUKEE-1797022435.jpg?resize=1920%2C1440",
+          "alt": "Two dead, including gunman, in shooting at Milwaukee Islamic centre",
+          "credito": "Al Jazeera",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "US police call shooting 'targeted attack' on Muslim community, say 19-year-old gunman wore swastika.",
+      "link": "https://www.aljazeera.com/news/2026/12/11/police-responding-to-reported-shooting-at-milwaukee-islamic-centre"
+    }
+  ]
+}

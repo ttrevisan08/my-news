@@ -1,0 +1,81 @@
+{
+  "data": "2026-12-11",
+  "fonte": "the-news-night",
+  "titulo": "The News At Night #370 — 11/12/2026",
+  "link": "https://thenewscc.beehiiv.com/p/night-370",
+  "categorias": [
+    "ESPORTES",
+    "NIGHT",
+    "ECONOMIA",
+    "BRASIL",
+    "NEED TO KNOW",
+    "FOTO DO DIA"
+  ],
+  "manchetes": [
+    {
+      "categoria": "ESPORTES",
+      "manchete": "Jogando em casa",
+      "imagens": [],
+      "texto": "A Fifa sorteou no Rio os grupos da Copa do Mundo Feminina de 2027. Por ser país-sede, o Brasil entra como cabeça de chave do Grupo A, e vai enfrentar Coreia do Norte, Nova Zelândia e uma seleção da repescagem — Venezuela ou África do Sul.\n\nA nossa estreia será em 24 de junho, no Maracanã. Ao todo, serão 64 jogos em oito cidades, todas com estádios da Copa de 2014: Rio, São Paulo, Belo Horizonte, Brasília, Porto Alegre, Salvador, Recife e Fortaleza. A final será no Maracanã, em 25 de julho.\n\nA primeira leva de ingressos esgotou com quase 600 mil vendidos. A próxima abre na segunda, pelo site da Fifa, e vai até o dia 21, com entradas avulsas a partir de R$ 30 em jogos selecionados. (Aprofunde)"
+    },
+    {
+      "categoria": "NIGHT",
+      "manchete": "Passaporte, por favor",
+      "imagens": [],
+      "texto": "Um pesquisador de cibersegurança diz ter invadido os sistemas de imigração de seis países: Nigéria, Etiópia, Fiji, Sri Lanka, Zâmbia e Gana. Lá dentro, viu passaportes, pedidos de visto e dados de viagem de milhões de pessoas.\n\nA lista de expostos parece convite de gala: Harry e Meghan, Bill Gates, Sam Altman e Boris Johnson. Na Nigéria, o caso mais grave, ele diz ter tido acesso a 830 mil pedidos de passaporte, com poder para aprovar ou recusar cada um.\n\nO governo nigeriano confirmou o ataque e diz que as brechas foram fechadas ainda em 2025. O pesquisador garante que não há ameaça ativa, mas deixou o aviso: com AI, uma invasão dessas hoje pode ser feita em um dia. (Aprofunde)"
+    },
+    {
+      "categoria": "ECONOMIA",
+      "manchete": "O salário mínimo vai aumentar",
+      "imagens": [],
+      "texto": "O piso nacional do salário vai subir para R$ 1.743 a partir de 1º de janeiro, com alta de R$ 122, cerca de 7,5%. O valor foi confirmado pelo governo logo depois que saiu a inflação de novembro, divulgada pelo IBGE.\n\nA conta soma a inflação de 12 meses, de 4,89%, a um ganho real de até 2,5%. Dos mais de 42,8 milhões de benefícios do INSS, 30,6 milhões sobem para o novo piso já no pagamento de janeiro.\n\nO mínimo também é referência para aposentadorias, BPC, seguro-desemprego e abono salarial. Por isso, cada reajuste chega a esses pagamentos automaticamente — gerando um efeito cascata também nas contas e no balanço fiscal. (Aprofunde)"
+    },
+    {
+      "categoria": "ECONOMIA",
+      "manchete": "Câmara aprova PEC do ajuste fiscal com corte de R$ 70 bilhões em depesas",
+      "imagens": [],
+      "texto": ""
+    },
+    {
+      "categoria": "ECONOMIA",
+      "manchete": "Aneel aprova tarifa horária de energia para milhões de consumidores",
+      "imagens": [],
+      "texto": ""
+    },
+    {
+      "categoria": "ESPORTES",
+      "manchete": "Netflix compra os direitos da Copa do Mundo Masculina para EUA e Canadá por cerca de US$ 4 bi",
+      "imagens": [],
+      "texto": ""
+    },
+    {
+      "categoria": "BRASIL",
+      "manchete": "Lula se reúne com Centrão e avisa que só anunciará ministérios após G20, será em 14 e 15/12",
+      "imagens": [],
+      "texto": ""
+    },
+    {
+      "categoria": "NEED TO KNOW",
+      "manchete": "Need to know",
+      "imagens": [],
+      "texto": "• Flávio Dino envia pedido de investigação contra André Mendonça\n\n• Financiamento privado de campanha é aprovado sem limites\n\n• Punch, o macaco que conquistou o mundo com seu bicho de pelúcia, faleceu hoje"
+    },
+    {
+      "categoria": "FOTO DO DIA",
+      "manchete": "Foto do dia",
+      "imagens": [
+        {
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/9883b174-3373-40f3-ac84-56dfe4a4ba0b/image.png?t=1797000024",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "Um carro-bomba explodiu no centro de Kiev e quatro pessoas faleceram. Entre elas, estava o general Serhii Sirchenko, um dos militares mais condecorados da Ucrânia. O serviço de segurança ucraniano chamou o caso de ato terrorista e acusa a Rússia, que bombardeou o país com mísseis e drones durante a noite. (Imagem: Danylo Antoniuk | Getty Images)"
+    },
+    {
+      "categoria": "ECONOMIA",
+      "manchete": "Fechamento do mercado",
+      "imagens": [],
+      "texto": "DÓLAR: -0,56% | R$ 5,75 · BITCOIN: -0,85% | US$ 46.501 · EURO: -0,39% | R$ 6,20 · IBOVESPA: -0,27% | 165.126 pts · S&P 500: +0,28 | 7.066,03 pts · NASDAQ: +1,09% | 23.587,96 pts"
+    }
+  ]
+}
