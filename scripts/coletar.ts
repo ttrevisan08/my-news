@@ -1,8 +1,11 @@
-import { mkdir, writeFile } from "node:fs/promises";
+import { mkdir, readFile, readdir, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { buscarEdicao, type Edicao as EdicaoColetada } from "./fontes/thenews";
 import { buscarNights } from "./fontes/thenews-night";
 import { buscarAlJazeera } from "./fontes/aljazeera";
+import { buscarTechCrunch } from "./fontes/techcrunch";
+import { buscarQuanta } from "./fontes/quanta";
+import { mesclarSecoes } from "./fontes/rss";
 
 const args = process.argv.slice(2);
 const arg = (nome: string) => {
@@ -27,6 +30,8 @@ const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
 
 const cache = path.join(".cache", "thenews");
 const cacheAj = path.join(".cache", "aljazeera");
+const cacheTc = path.join(".cache", "techcrunch");
+const cacheQ = path.join(".cache", "quanta");
 const idx = path.join("data", "edicoes");
 
 /** Grava o conteúdo completo em .cache (fora do git) e o índice leve em data/edicoes. `nome` = AAAA-MM-DD, AAAA-MM-DD-night ou AAAA-MM-DD-aljazeera. */
@@ -61,6 +66,33 @@ async function salvar(ed: EdicaoColetada, nome: string, dirCache = cache) {
   };
 }
 
+/**
+ * Para fontes de RSS (feeds rolantes): une a edição coletada com o índice já salvo do dia, por link,
+ * de modo que rodadas repetidas nunca encolham nem percam itens/imagens. Depois grava como `salvar`.
+ */
+async function salvarMesclando(ed: EdicaoColetada, nome: string, dirCache: string) {
+  try {
+    const antigo = JSON.parse(await readFile(path.join(idx, `${nome}.json`), "utf8")) as { manchetes?: EdicaoColetada["secoes"] };
+    if (antigo.manchetes?.length) {
+      ed = { ...ed, secoes: mesclarSecoes(antigo.manchetes.map((m) => ({ ...m, imagens: m.imagens ?? [], texto: m.texto ?? "" })), ed.secoes) };
+    }
+  } catch {
+    // sem arquivo anterior: nada a mesclar
+  }
+  return { ed, ...(await salvar(ed, nome, dirCache)) };
+}
+
+/** Links (com imagem) já coletados de uma fonte RSS, para não buscar a imagem de novo. */
+async function linksComImagem(sufixo: string): Promise<Set<string>> {
+  const links = new Set<string>();
+  for (const n of await readdir(idx).catch(() => [] as string[])) {
+    if (!n.endsWith(`-${sufixo}.json`)) continue;
+    const j = JSON.parse(await readFile(path.join(idx, n), "utf8")) as { manchetes?: { link?: string; imagens?: unknown[] }[] };
+    for (const m of j.manchetes ?? []) if (m.link && m.imagens?.length) links.add(m.link.split(/[?#]/)[0]);
+  }
+  return links;
+}
+
 async function main() {
   const dia = arg("data");
   const semana = arg("semana") ?? ultimoDomingo();
@@ -72,6 +104,8 @@ async function main() {
   await mkdir(cache, { recursive: true });
   await mkdir(idx, { recursive: true });
   await mkdir(cacheAj, { recursive: true });
+  await mkdir(cacheTc, { recursive: true });
+  await mkdir(cacheQ, { recursive: true });
 
   for (const [i, data] of datas.entries()) {
     if (i > 0) await sleep(800);
@@ -114,14 +148,52 @@ async function main() {
       let total = 0;
       let comImagem = 0;
       for (const e of edicoes) {
-        const r = await salvar(e, `${e.data}-aljazeera`, cacheAj);
-        total += e.secoes.length;
+        const r = await salvarMesclando(e, `${e.data}-aljazeera`, cacheAj);
+        total += r.ed.secoes.length;
         comImagem += r.comImg;
-        console.log(`${e.data} (aljazeera): ${e.secoes.length} itens, ${r.comImg} com imagem`);
+        console.log(`${e.data} (aljazeera): ${r.ed.secoes.length} itens, ${r.comImg} com imagem`);
       }
       if (edicoes.length) console.log(`aljazeera: ${total} itens mantidos, ${comImagem} com imagem (feed: ${feed.length} itens, ${noFeed})`);
     } catch (e) {
       console.error(`aljazeera: erro — ${(e as Error).message}`);
+    }
+  }
+
+  // TechCrunch (RSS, inglês): Tecnologia e IA / Negócios. --sem-techcrunch pula. Imagens: og:image das páginas (tolerante a falha).
+  if (!args.includes("--sem-techcrunch")) {
+    const [ini, fim] = dia ? [dia, dia] : [datas[0], datas[datas.length - 1]];
+    try {
+      const { edicoes, feed, imagensBuscadas } = await buscarTechCrunch(ini, fim, await linksComImagem("techcrunch"));
+      let total = 0;
+      let comImagem = 0;
+      for (const e of edicoes) {
+        const r = await salvarMesclando(e, `${e.data}-techcrunch`, cacheTc);
+        total += r.ed.secoes.length;
+        comImagem += r.comImg;
+        console.log(`${e.data} (techcrunch): ${r.ed.secoes.length} itens, ${r.comImg} com imagem`);
+      }
+      console.log(`techcrunch: ${total} itens no período (${comImagem} com imagem; feed: ${feed.length} itens; ${imagensBuscadas} páginas consultadas para imagem)`);
+    } catch (e) {
+      console.error(`techcrunch: erro — ${(e as Error).message}`);
+    }
+  }
+
+  // Quanta Magazine (RSS, inglês): Ciência. --sem-quanta pula. O feed é curto, então a mesclagem por link é essencial.
+  if (!args.includes("--sem-quanta")) {
+    const [ini, fim] = dia ? [dia, dia] : [datas[0], datas[datas.length - 1]];
+    try {
+      const { edicoes, feed } = await buscarQuanta(ini, fim);
+      let total = 0;
+      let comImagem = 0;
+      for (const e of edicoes) {
+        const r = await salvarMesclando(e, `${e.data}-quanta`, cacheQ);
+        total += r.ed.secoes.length;
+        comImagem += r.comImg;
+        console.log(`${e.data} (quanta): ${r.ed.secoes.length} itens, ${r.comImg} com imagem`);
+      }
+      console.log(`quanta: ${total} itens no período (${comImagem} com imagem; feed: ${feed.length} itens)`);
+    } catch (e) {
+      console.error(`quanta: erro — ${(e as Error).message}`);
     }
   }
 }

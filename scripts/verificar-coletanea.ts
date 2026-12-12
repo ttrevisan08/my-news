@@ -89,6 +89,19 @@ for (const a of est.titulosAproximados) {
 }
 for (const i of est.itensSemLink) erros.push(`${i.topico}: item sem link ("${i.titulo}").`);
 
+// Regra de idioma: itens de fontes em inglês ficam em inglês (sem tradução). Heurística: palavras muito comuns do português.
+const HOST_EN = /^https?:\/\/(www\.)?(aljazeera\.com|techcrunch\.com|quantamagazine\.org)\//i;
+const PALAVRAS_PT = /\b(que|não|uma|para|com|sobre|você|dos|das|pelo|pela|foi|são|está|mais|ao|em um|do|da)\b/gi;
+for (const [slug, sec] of Object.entries(est.topicos)) {
+  for (const it of sec?.itens ?? []) {
+    if (!it.links.some((l) => HOST_EN.test(l.href))) continue;
+    const texto = `${it.titulo} ${it.html.replace(/<[^>]+>/g, " ")}`;
+    if ((texto.match(PALAVRAS_PT) ?? []).length >= 3) {
+      avisos.push(`${slug}: item de fonte em inglês parece estar em português ("${it.titulo}"); mantenha o original em inglês, sem tradução.`);
+    }
+  }
+}
+
 const comConteudo = TODOS_TOPICOS.filter((t) => est.topicos[t.slug]);
 if (comConteudo.length === 0 && h2.has("por tema")) erros.push('"Por tema" não tem nenhum tópico.');
 for (const t of comConteudo) {

@@ -1,0 +1,25 @@
+{
+  "data": "2026-12-09",
+  "fonte": "quanta",
+  "titulo": "Quanta Magazine — 09/12/2026",
+  "link": "https://www.quantamagazine.org/",
+  "categorias": [
+    "QUANTA"
+  ],
+  "manchetes": [
+    {
+      "categoria": "QUANTA",
+      "manchete": "AI Comes for Quantum Field Theory, Partially Solving Yang-Mills Millennium Problem",
+      "imagens": [
+        {
+          "url": "https://www.quantamagazine.org/wp-content/uploads/2026/12/YangMillsAI-crKristinaArmtiage-Default.webp",
+          "alt": "AI Comes for Quantum Field Theory, Partially Solving Yang-Mills Millennium Problem",
+          "credito": "Quanta Magazine",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "A pair of dramatic breakthroughs have revived a dormant area of mathematical physics. Now the researchers scrambling to keep up are reinventing the way they work as they go.",
+      "link": "https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/"
+    }
+  ]
+}

@@ -9,8 +9,18 @@ Este arquivo define o foco da seção **"Para você"** e o peso de cada assunto 
 - **Tecnologia:** inteligência artificial (modelos, produtos, regulação, impacto no trabalho), big techs, chips e infraestrutura (data centers, computação), segurança digital e produtos novos.
 - **Negócios:** empresas, startups (rodadas, aquisições, ecossistema brasileiro), SaaS B2B (métricas, tendências de mercado), IPOs e movimentos do setor.
 
+## Idioma
+
+Falo inglês e português e **não quero que o MyNews traduza notícias em inglês**. Fontes em português (The News, The News At Night) ficam em português; fontes em inglês (Al Jazeera, TechCrunch, Quanta Magazine e futuras) ficam em **inglês** (manchetes, resumos e explicações). Só o restante da coletânea (títulos de seções, aberturas, conectivos) é em português.
+
+## Fontes em inglês que complementam os focos
+
+- **TechCrunch**: ~4 a 6 itens por semana de tech e startups (alimenta Tecnologia e IA e Negócios; os melhores podem ir ao Top 5 e a "Para você").
+- **Quanta Magazine**: ~3 a 5 itens por semana de **Ciência** (matemática, física, biologia, computação).
+
 ## Outros interesses
 
+- Ciência (matemática, física, biologia, computação), pela curiosidade; entra na seção "Ciência", sem tirar espaço de Tecnologia e Negócios
 - Mercado contábil (reforma tributária, contabilidade, obrigações fiscais, automação)
 - Porto Alegre e Rio Grande do Sul (economia local, negócios, cidade)
 
@@ -18,7 +28,7 @@ Este arquivo define o foco da seção **"Para você"** e o peso de cada assunto 
 
 - Economia e mercado financeiro (juros, câmbio, inflação, bolsa)
 - Política (Brasil, decisões que afetam empresas e economia)
-- Geopolítica e o cenário internacional, com um complemento pequeno do **Al Jazeera** (inglês, só neste tópico): 3 a 5 matérias por semana, resumidas em português, com crédito e link para o original. Isso não deve tirar espaço nem prioridade de Tecnologia e Negócios, nem entrar no Top 5 salvo se for claramente a maior notícia da semana.
+- Geopolítica e o cenário internacional, com um complemento pequeno do **Al Jazeera** (inglês, só neste tópico): 3 a 5 matérias por semana, **mantidas em inglês, sem tradução**, com crédito e link para o original. Isso não deve tirar espaço nem prioridade de Tecnologia e Negócios, nem entrar no Top 5 salvo se for claramente a maior notícia da semana.
 
 
 ## Pouco relevante

@@ -6,6 +6,8 @@ fontes:
   - The News
   - The News At Night
   - Al Jazeera
+  - TechCrunch
+  - Quanta Magazine
 edicoes: 0
 geradoEm: "AAAA-MM-DDTHH:MM:SS-03:00"
 ---
@@ -14,7 +16,8 @@ geradoEm: "AAAA-MM-DDTHH:MM:SS-03:00"
 DIRETRIZES DE ESCRITA (pode apagar este comentário ao gerar a coletânea)
 
 - Tom: editorial, claro e direto, como um amigo bem informado. Sem sensacionalismo.
-- Idioma: português do Brasil (pt-BR). Trate o leitor por "você".
+- Idioma: português do Brasil (pt-BR) para títulos de seções, Panorama, aberturas e conectivos; trate o leitor por "você".
+  REGRA DE IDIOMA: o leitor NÃO quer tradução de notícias em inglês. Itens vindos de fontes em inglês (Al Jazeera, TechCrunch, Quanta Magazine e futuras) ficam em INGLÊS (título em negrito e resumo), sem traduzir. Fontes em português (The News, The News At Night) ficam em português.
 - Nunca copie trechos longos das edições. Escreva apenas resumos curtos, com as suas palavras.
 - Todo item deve apontar para a edição de origem com um link em markdown.
 - Use só o que está em .cache/thenews/*.json; não invente fatos, números ou fontes.
@@ -25,7 +28,7 @@ DIRETRIZES DE ESCRITA (pode apagar este comentário ao gerar a coletânea)
   * Para você: pelo menos metade dos itens ligada a Tecnologia/Negócios.
   * Em alta no X: dê preferência aos assuntos de Tecnologia/Negócios que de fato estiverem em alta (nunca invente).
 - NUNCA omita gráficos e imagens explicativas: o site as mostra a partir de data/edicoes, mas só casa o item com a história se o link apontar a edição certa. Cite o gráfico no texto quando ele for o ponto da notícia.
-- Fontes: edições da manhã (/p/DD-MM-AAAA), The News At Night (/p/night-NNN) e Al Jazeera (só em Geopolítica e mundo). Itens do The News podem linkar manhã e noite; para a noite use "[The News At Night de DD/MM](https://thenewscc.beehiiv.com/p/night-NNN)". Para o Al Jazeera, escolha 3 a 5 matérias da semana, resuma em pt-BR e linke com "([Al Jazeera](https://www.aljazeera.com/...))"; não as coloque no Top 5 a menos que alguma seja claramente a maior notícia da semana. Conte manhã, noite e os arquivos `*-aljazeera.json` em `edicoes`.
+- Fontes: edições da manhã (/p/DD-MM-AAAA), The News At Night (/p/night-NNN) e Al Jazeera (só em Geopolítica e mundo). Itens do The News podem linkar manhã e noite; para a noite use "[The News At Night de DD/MM](https://thenewscc.beehiiv.com/p/night-NNN)". Fontes em inglês, SEM traduzir, cada uma com seu link: Al Jazeera (3 a 5 matérias em Geopolítica e mundo, "([Al Jazeera](https://www.aljazeera.com/...))"; fora do Top 5 salvo se for claramente a maior notícia da semana), TechCrunch (~4 a 6 itens de tech/startups em Tecnologia e IA / Negócios, "([TechCrunch](https://techcrunch.com/...))"; podem ir ao Top 5 e a "Para você") e Quanta Magazine (~3 a 5 itens em Ciência, "([Quanta Magazine](https://www.quantamagazine.org/...))"). Conte manhã, noite e os arquivos `*-aljazeera.json`, `*-techcrunch.json` e `*-quanta.json` em `edicoes`; liste em `fontes` só as que aparecem na coletânea.
 - Preencha o frontmatter: semana = domingo que abre a semana (AAAA-MM-DD); edicoes = número de edições usadas.
 - Mantenha as seções, os títulos e a ordem exatamente como abaixo. Os "###" de "Por tema" seguem src/config/topicos.ts.
 - Depois de escrever, rode `npm run verificar -- content/coletaneas/<domingo>.md` e corrija o que ele apontar.
@@ -45,7 +48,7 @@ DIRETRIZES DE ESCRITA (pode apagar este comentário ao gerar a coletânea)
 <!--
 Um "###" por tópico, com o título EXATAMENTE igual ao `titulo` de src/config/topicos.ts
 (Geopolítica e mundo, Tecnologia e IA, Brasil, Política, Economia e mercado, Negócios, Saúde e ciência,
-Clima e meio ambiente, Educação, Esportes, Cultura e curiosidades, Outros assuntos). Siga a ordem desses tópicos.
+Ciência, Clima e meio ambiente, Educação, Esportes, Cultura e curiosidades, Outros assuntos). Siga a ordem desses tópicos.
 Estrutura de cada tópico:
   1. Um parágrafo de PANORAMA (1 a 3 frases, com as suas palavras): o contexto, por que o assunto importou na semana.
   2. Uma lista com as principais histórias. Cada item: **título curto em negrito.** + resumo de 1 a 2 frases + link(s) da edição.
@@ -58,13 +61,14 @@ Omita os tópicos sem notícia na semana. Notícia de categoria sem tópico pró
 Panorama em 1 a 3 frases: o que dominou o assunto nesta semana e por que importa.
 
 - **Título curto do item.** Resumo de 1 a 2 frases. ([edição de DD/MM](https://link-da-edicao))
-- **Título curto do Al Jazeera.** Resumo em pt-BR de 1 a 2 frases. ([Al Jazeera](https://www.aljazeera.com/news/...))
+- **Short Al Jazeera title.** One or two sentences in English, not translated. ([Al Jazeera](https://www.aljazeera.com/news/...))
 
 ### Tecnologia e IA
 
 Panorama em 1 a 3 frases.
 
 - **Título curto do item.** Resumo de 1 a 2 frases. ([edição de DD/MM](https://link-da-edicao))
+- **Short TechCrunch title.** One or two sentences in English, not translated (~4 a 6 itens de tech/startups por semana, somando Tecnologia e Negócios). ([TechCrunch](https://techcrunch.com/...))
 
 ### Brasil
 
@@ -89,12 +93,19 @@ Panorama em 1 a 3 frases.
 Panorama em 1 a 3 frases.
 
 - **Título curto do item.** Resumo de 1 a 2 frases. ([edição de DD/MM](https://link-da-edicao))
+- **Short TechCrunch startup title.** One or two sentences in English (rodadas, aquisições). ([TechCrunch](https://techcrunch.com/...))
 
 ### Saúde e ciência
 
 Panorama em 1 a 3 frases.
 
 - **Título curto do item.** Resumo de 1 a 2 frases. ([edição de DD/MM](https://link-da-edicao))
+
+### Ciência
+
+Panorama em 1 a 3 frases, em português.
+
+- **Short Quanta title.** One or two sentences in English, not translated (~3 a 5 itens por semana). ([Quanta Magazine](https://www.quantamagazine.org/...))
 
 ### Clima e meio ambiente
 

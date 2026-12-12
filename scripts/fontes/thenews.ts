@@ -15,12 +15,12 @@ export type Secao = {
   manchete: string;
   texto: string;
   imagens: ImagemHistoria[];
-  /** Link da matéria original, quando cada história tem o seu (Al Jazeera). Sem ele vale o link da edição. */
+  /** Link da matéria original, quando cada história tem o seu (Al Jazeera, TechCrunch, Quanta). Sem ele vale o link da edição. */
   link?: string;
 };
 export type Edicao = {
   data: string; // AAAA-MM-DD
-  fonte: "the-news" | "the-news-night" | "al-jazeera";
+  fonte: "the-news" | "the-news-night" | "al-jazeera" | "techcrunch" | "quanta";
   titulo: string;
   link: string;
   secoes: Secao[];

@@ -25,7 +25,9 @@ function dataDoLink(href: string): string | null {
   return m ? `${m[3]}-${m[2]}-${m[1]}` : null;
 }
 
-const LINK_AJ = /^https?:\/\/(www\.)?aljazeera\.com\//i;
+/** Fontes em inglês com um link por matéria: o item só casa com a matéria de URL exata. */
+const LINK_EXTERNO = /^https?:\/\/(www\.)?(aljazeera\.com|techcrunch\.com|quantamagazine\.org)\//i;
+const FONTES_EXTERNAS = new Set(["al-jazeera", "techcrunch", "quanta"]);
 
 const semQuery = (u: string) => u.split(/[?#]/)[0].replace(/\/$/, "");
 
@@ -52,10 +54,10 @@ export function casarItens(itens: Candidato[], candidatas: Historia[], universo:
     const a = palavras(`${it.titulo} ${it.texto ?? semTags(it.html ?? "")}`);
     for (const h of candidatas) {
       if (PANORAMA.test(h.manchete)) continue; // "Um tour pelas principais notícias…" reúne vários assuntos
-      // Al Jazeera: item que linka aljazeera.com só casa com a própria matéria (URL exata, sem query) e nunca com
-      // história do The News; história do Al Jazeera nunca casa com item sem esse link.
-      const ehAj = h.fonte === "al-jazeera";
-      const itemAj = links.some((l) => LINK_AJ.test(l));
+      // Al Jazeera, TechCrunch e Quanta: item que linka o site só casa com a própria matéria (URL exata, sem query)
+      // e nunca com história do The News; história dessas fontes nunca casa com item sem esse link.
+      const ehAj = FONTES_EXTERNAS.has(h.fonte ?? "");
+      const itemAj = links.some((l) => LINK_EXTERNO.test(l));
       if (ehAj || itemAj) {
         if (!ehAj || !links.some((l) => semQuery(l) === semQuery(h.link))) continue;
       } else if (h.fonte === "the-news-night") {

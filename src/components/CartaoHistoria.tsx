@@ -1,12 +1,13 @@
 import type { Historia } from "@/lib/casar";
 import { dataCurta } from "@/lib/formatar";
 import { tipoDaImagem } from "@/lib/imagem";
+import { FONTES_EN, ehFonteEn } from "@/lib/semana";
 import { dividirTexto } from "@/lib/texto-historia";
 import { ImagemZoom } from "./ImagemZoom";
 import { LerMais } from "./LerMais";
 
 /**
- * Uma história do The News (ou do Al Jazeera, com link para a matéria): imagem(ns), manchete, explicação curta e "Ler mais".
+ * Uma história do The News (ou de fonte em inglês: Al Jazeera, TechCrunch, Quanta, com link para a matéria e texto sem tradução): imagem(ns), manchete, explicação curta e "Ler mais".
  * É um resumo pessoal/arquivo: o link para a edição original sempre aparece.
  *
  * Imagens: a principal fica ao lado do texto (foto compacta; gráfico sem corte e maior); as demais
@@ -27,9 +28,11 @@ export function CartaoHistoria({
   const capaFigura = capa ? tipoDaImagem(capa, 0) === "grafico" : false;
   const { resumo, resto } = dividirTexto(historia.texto ?? "");
   const Titulo = `h${nivel}` as const;
+  // Fontes em inglês (Al Jazeera, TechCrunch, Quanta): manchete e texto ficam no original, sem tradução.
+  const en = ehFonteEn(historia);
   const rotuloLink =
-    historia.fonte === "al-jazeera"
-      ? "Leia no Al Jazeera"
+    en && historia.fonte
+      ? `Read on ${FONTES_EN[historia.fonte]}`
       : historia.fonte === "the-news-night"
         ? `Leia no The News At Night de ${dataCurta(historia.data)}`
         : `Leia na edição de ${dataCurta(historia.data)}`;
@@ -53,13 +56,27 @@ export function CartaoHistoria({
         </div>
       )}
       <div className="min-w-0">
-        <Titulo className="font-serif text-xl font-bold leading-snug">{historia.manchete}</Titulo>
+        {en && historia.fonte && (
+          <p className="mb-1 flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-muted">
+            <span className="rounded border border-line px-1.5 py-0.5" title="Texto no idioma original (inglês)">
+              EN
+            </span>
+            {FONTES_EN[historia.fonte]}
+          </p>
+        )}
+        <Titulo lang={en ? "en" : undefined} className="font-serif text-xl font-bold leading-snug">
+          {historia.manchete}
+        </Titulo>
         {lead && (
           <p className="mt-2 text-[15px] leading-snug text-muted">
             <span className="font-semibold text-fg">Em resumo:</span> {lead}
           </p>
         )}
-        {resumo && <p className="mt-2 text-[16px] leading-relaxed">{resumo}</p>}
+        {resumo && (
+          <p lang={en ? "en" : undefined} className="mt-2 text-[16px] leading-relaxed">
+            {resumo}
+          </p>
+        )}
         {outras.length > 0 && (
           <ul
             aria-label={`Gráficos e imagens: ${historia.manchete}`}
@@ -85,7 +102,7 @@ export function CartaoHistoria({
         {resto.length > 0 && (
           <LerMais>
             {resto.map((p, i) => (
-              <p key={i} className="text-[16px] leading-relaxed">
+              <p key={i} lang={en ? "en" : undefined} className="text-[16px] leading-relaxed">
                 {p}
               </p>
             ))}

@@ -1,0 +1,97 @@
+{
+  "data": "2026-12-12",
+  "fonte": "techcrunch",
+  "titulo": "TechCrunch — 12/12/2026",
+  "link": "https://techcrunch.com/",
+  "categorias": [
+    "TECHCRUNCH STARTUPS",
+    "TECHCRUNCH"
+  ],
+  "manchetes": [
+    {
+      "categoria": "TECHCRUNCH STARTUPS",
+      "manchete": "Google may have paused its work with data labeling startup Mercor",
+      "imagens": [
+        {
+          "url": "https://techcrunch.com/wp-content/uploads/2025/10/54888410931_c37fed4674_k.jpg?resize=1200,800",
+          "credito": "TechCrunch",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
+      "link": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/"
+    },
+    {
+      "categoria": "TECHCRUNCH",
+      "manchete": "Done obsessing over Spotify Wrapped? Meet the copycats",
+      "imagens": [
+        {
+          "url": "https://techcrunch.com/wp-content/uploads/2019/09/GettyImages-1048258424.jpg?resize=1200,801",
+          "credito": "TechCrunch",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "Once you're done obsessing over Spotify Wrapped 2026, and that mysterious audio twin of yours, here are other copycats to check out.",
+      "link": "https://techcrunch.com/2026/12/12/done-obsessing-over-spotify-wrapped-meet-the-copycats/"
+    },
+    {
+      "categoria": "TECHCRUNCH STARTUPS",
+      "manchete": "Can Rivian’s adventurous spirit survive the robotaxi era?",
+      "imagens": [
+        {
+          "url": "https://techcrunch.com/wp-content/uploads/2026/12/rivian-d2-headlight.jpg?resize=1200,799",
+          "credito": "TechCrunch",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "Rivian's outdoorsy brand is the antithesis of it's new autonomous Uber, the D2. Here’s how it could evolve.",
+      "link": "https://techcrunch.com/2026/12/12/can-rivians-adventurous-spirit-survive-the-robotaxi-era/"
+    },
+    {
+      "categoria": "TECHCRUNCH",
+      "manchete": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+      "imagens": [
+        {
+          "url": "https://techcrunch.com/wp-content/uploads/2024/08/GettyImages-950173010.jpg?resize=1200,861",
+          "credito": "TechCrunch",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
+      "link": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/"
+    },
+    {
+      "categoria": "TECHCRUNCH STARTUPS",
+      "manchete": "OpenAI reportedly sees major revenue slowdown",
+      "imagens": [],
+      "texto": "OpenAI reportedly missed most of its revenue targets in November.",
+      "link": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/"
+    },
+    {
+      "categoria": "TECHCRUNCH",
+      "manchete": "The best apps for tracking your reading and discovering new books",
+      "imagens": [
+        {
+          "url": "https://techcrunch.com/wp-content/uploads/2023/11/GettyImages-2244201844.jpg?resize=1200,800",
+          "credito": "TechCrunch",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "There are numerous apps on the market that promise to do just that, so we’ve compiled a list of some of the best ones to help you pick the right one for you.",
+      "link": "https://techcrunch.com/2026/12/12/5-best-apps-track-reading-discover-new-books/"
+    },
+    {
+      "categoria": "TECHCRUNCH",
+      "manchete": "Skylight Buddy is a kid-friendly gadget that turns chores and routines into a game",
+      "imagens": [
+        {
+          "url": "https://techcrunch.com/wp-content/uploads/2026/12/SkylightBuddy.png?w=1200",
+          "credito": "TechCrunch",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "Skylight Buddy is a new device that acts like a routine coach for kids, reminding them to brush their teeth and make the bed.",
+      "link": "https://techcrunch.com/2026/12/12/skylight-buddy-is-a-kid-friendly-gadget-that-turns-chores-and-routines-into-a-game/"
+    }
+  ]
+}

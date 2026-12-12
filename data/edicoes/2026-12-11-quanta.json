@@ -1,0 +1,25 @@
+{
+  "data": "2026-12-11",
+  "fonte": "quanta",
+  "titulo": "Quanta Magazine — 11/12/2026",
+  "link": "https://www.quantamagazine.org/",
+  "categorias": [
+    "QUANTA"
+  ],
+  "manchetes": [
+    {
+      "categoria": "QUANTA",
+      "manchete": "The AI Avalanche Continues to Sweep Over Math",
+      "imagens": [
+        {
+          "url": "https://www.quantamagazine.org/wp-content/uploads/2026/12/Math-dominoes-cr.Mark-Belan-Default.webp",
+          "alt": "The AI Avalanche Continues to Sweep Over Math",
+          "credito": "Quanta Magazine",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "Since the start of December, AI models have resolved major open questions in analysis, topology, algebraic geometry, and number theory.",
+      "link": "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/"
+    }
+  ]
+}

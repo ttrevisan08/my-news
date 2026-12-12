@@ -3,6 +3,7 @@
  *
  * - Para criar um tópico novo: adicione um item em TOPICOS (a ordem aqui é a ordem dos cards).
  * - Para mapear uma categoria nova do The News (h6) a um tópico: acrescente o nome dela em `categorias`.
+ * - Fontes em inglês (Al Jazeera, TechCrunch, Quanta) entram por categorias próprias ("AL JAZEERA", "TECHCRUNCH", "TECHCRUNCH STARTUPS", "QUANTA").
  * - O título de cada "### ..." em "## Por tema" das coletâneas deve ser IGUAL ao `titulo` daqui.
  *
  * Categorias são comparadas sem acento e sem diferença de maiúsculas/minúsculas.
@@ -41,7 +42,7 @@ export const TOPICOS: readonly Topico[] = [
     descricao: "Inteligência artificial, produtos, big techs, chips e infraestrutura.",
     emoji: "🤖",
     cor: { claro: "#7e22ce", escuro: "#d8b4fe" },
-    categorias: ["TECNOLOGIA", "TECH"],
+    categorias: ["TECNOLOGIA", "TECH", "TECHCRUNCH"],
     destaque: true,
   },
   {
@@ -74,7 +75,7 @@ export const TOPICOS: readonly Topico[] = [
     descricao: "Empresas, startups, SaaS B2B e os grandes movimentos do mercado.",
     emoji: "💼",
     cor: { claro: "#475569", escuro: "#cbd5e1" },
-    categorias: ["NEGÓCIOS"],
+    categorias: ["NEGÓCIOS", "TECHCRUNCH STARTUPS"],
     destaque: true,
   },
   {
@@ -84,6 +85,14 @@ export const TOPICOS: readonly Topico[] = [
     emoji: "🩺",
     cor: { claro: "#be185d", escuro: "#f9a8d4" },
     categorias: ["SAÚDE"],
+  },
+  {
+    slug: "ciencia",
+    titulo: "Ciência",
+    descricao: "Matemática, física, biologia e computação: descobertas e ideias, no original em inglês (Quanta Magazine).",
+    emoji: "🔬",
+    cor: { claro: "#0f766e", escuro: "#5eead4" },
+    categorias: ["QUANTA", "CIÊNCIA"],
   },
   {
     slug: "clima",

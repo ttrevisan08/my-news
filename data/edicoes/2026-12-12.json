@@ -1,0 +1,89 @@
+{
+  "data": "2026-12-12",
+  "fonte": "the-news",
+  "titulo": "The News — 12/12/2026",
+  "link": "https://thenewscc.beehiiv.com/p/12-12-2026",
+  "categorias": [
+    "CHARADA DO DIA",
+    "BRASIL",
+    "MUNDO",
+    "TENDÊNCIAS",
+    "NEGÓCIOS",
+    "ECONOMIA",
+    "QUICK TAKES"
+  ],
+  "manchetes": [
+    {
+      "categoria": "CHARADA DO DIA",
+      "manchete": "Para dar um susto no cérebro, uma charada logo cedo:",
+      "imagens": [],
+      "texto": "A mãe da May teve quatro filhos. Abril, Maio e Junho foram os três primeiros. Qual o nome da 4ª criança? Clicando aqui, você dá seu chute, responde 2 perguntas e descobre a resposta."
+    },
+    {
+      "categoria": "BRASIL",
+      "manchete": "A batata do Master está assando",
+      "imagens": [
+        {
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/6ccaf354-0506-4ca4-86ff-e8bb4923c9af/image.png?t=1797038546",
+          "credito": "Imagem: Ton Molina | STF",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "Ao que parece, o Papai Noel não vai trazer só presentes ao Brasil. Ele também pode trazer o desfecho do caso entre o Banco Master e o STF. Segundo o jornalista Lauro Jardim, Edson Fachin vai pautar para quarta-feira a sessão que decide se o Supremo abre uma investigação contra Alexandre de Moraes.\n\nRelembrando: Essa é aquela polêmica sessão que iria definir o futuro de Moraes, mas que o tema nem chegou a ser discutido. Gilmar Mendes pediu que ele fosse julgado com outro processo, que analisa supostas condutas irregulares de Mendonça, acusado de agir contra Moraes e outros ministros.\n\nDurante a votação para decidir se os dois temas seriam juntados, Dino pediu vista, e a sessão ficou suspensa por 90 dias. O prazo termina na terça-feira. Por enquanto, o placar está em 4 a 3 contra juntar.\n\nO que acontece agora? Primeiro, os ministros decidem se juntam ou não os dois temas. Só depois começam a votar a abertura da investigação contra Moraes e a análise das acusações contra Mendonça.\n\nFalando em Mendonça… Fachin devolveu a ele a relatoria do caso Master. Ele havia assumido o caso porque Mendonça era suspeito de envolvimento no escândalo.\n\nDepois que a própria PF disse não haver indícios de que o ministro estivesse envolvido, Fachin entendeu que já podia devolver o caso.\n\nA sessão de quarta-feira deve repetir o clima tenso e acalorado da “primeira rodada”. Um grupo ligado a Moraes quer apresentar novos indícios de que Mendonça não pode ser o relator do caso.\n\nInclusive, depois de Fachin devolver o caso para André Mendonça, Flávio Dino enviou ao presidente do STF um pedido da PGR para investigar o Instituto Iter, do qual Mendonça foi sócio até setembro. Na sequência, o próprio Mendonça defendeu a realização da investigação.\n\nA semana que vem é a última antes do recesso do Supremo. A votação pode decidir se o Brasil vira o ano com a mesma crise ou com um capítulo a menos."
+    },
+    {
+      "categoria": "MUNDO",
+      "manchete": "Um tour pelas principais notícias deste sábado",
+      "imagens": [
+        {
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/acc8d081-8892-4b1c-8ca6-f6741b437493/image.png?t=1797039323",
+          "credito": "Imagem: Alexandre Cassiano",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "A bola vai rolar: A Fifa sorteou no Rio os grupos da Copa do Mundo Feminina de 2027, e o Brasil, como país-sede, é cabeça de chave do Grupo A. Nossas adversárias serão Coreia do Norte, Nova Zelândia e uma seleção da repescagem, Venezuela ou África do Sul. A estreia será em 24 de junho, no Maracanã, e a final está marcada para 25 de julho, no mesmo estádio.\n\nVirou rotina. Um pesquisador de cibersegurança dos EUA diz ter invadido os sistemas de imigração de seis países, como Nigéria e Gana, e visto dados de milhões de pessoas, incluindo Harry e Meghan. Na Nigéria, ele afirma ter acessado 830 mil pedidos de passaporte. O governo nigeriano confirmou o ataque e disse que as brechas já foram fechadas.\n\nChupeta com ações… Tom Brown, cofundador da Anthropic, e sua esposa vão doar ações pessoais a quase 20 milhões de crianças americanas nascidas entre 2022 e 2026. A iniciativa segue doações de Elon Musk e Michael Dell, e Brown diz que a IA deve beneficiar todos os americanos.\n\nHello! 你好! A China anunciou que Xi Jinping participará da cúpula do G20 na Flórida na próxima semana. O anúncio foi feito depois que Donald Trump afirmou que Washington e Pequim estenderiam a trégua comercial que dura até janeiro. Os dois países devem se reunir à margem da cúpula para o quarto encontro presencial deste ano.\n\nNa mira. O presidente da Colômbia disse que uma operação contra uma facção deixou ao menos 20 mortos. A missão também capturou duas pessoas, outras duas se entregaram e 25 fuzis foram apreendidos. O bombardeio ocorreu um dia após o presidente afirmar ter sido alvo de uma tentativa de ataque com drone contra seu helicóptero."
+    },
+    {
+      "categoria": "TENDÊNCIAS",
+      "manchete": "No xadrez, agora é xeque-mAIte",
+      "imagens": [
+        {
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/02cf636f-6402-4753-86ec-ab48534810da/image.png?t=1797041146",
+          "credito": "Imagem: FIDE | Michal Walusza",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "Durante um século, a receita para virar campeão mundial de xadrez foi a mesma: muita leitura, muita partida antiga e alguns graus de miopia. Javokhir Sindarov mudou um pouco essa história e se tornou o novo campeão mundial — com apenas 21 anos.\n\nPor que estamos falando sobre xadrez? Porque, com Sindarov, chega ao topo uma geração que aprendeu xadrez de outro jeito. Ele aprimorou sua técnica com programas e uma inteligência artificial em constante evolução.\n\nPara se ter uma ideia, ele estima ter lido apenas dois ou três livros de xadrez na vida — e diz que sempre achou a leitura entediante. O caso representa uma tendência geracional, já que os grandes mestres do passado se formavam folheando livros com jogadas antigas.\n\nA ironia apareceu na terceira partida do Mundial. Os 13 primeiros lances repetiram uma partida famosa de 1988 que os grandes mestres antes de Sindarov costumavam estudar. Apesar disso, Sindarov admitiu que não conhecia a partida.\n\nNão é um caso isolado. No Go, um jogo de tabuleiro chinês milenar, o número 1 do mundo, o sul-coreano Shin Jin-seo, diz que a IA foi decisiva para ele chegar ao topo.\n\nAgora, eles vão ter pelo menos um livro para ler: o que vão escrever sobre eles. E se acharem chato, nada de novo. Eles podem pedir para a AI resumir. p"
+    },
+    {
+      "categoria": "NEGÓCIOS",
+      "manchete": "A nova série da Netflix é a… Copa do Mundo?",
+      "imagens": [
+        {
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/3c972ca2-e86b-4036-af03-45b9c4c378bb/image.png?t=1797042599",
+          "credito": "Imagem: Carl Recine | Getty Images",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "Entre uma série e outra, a Netflix achou um novo hobby: o futebol. Segundo o New York Post, a plataforma teria ganhado os direitos da Copa do Mundo nos EUA em 2030 e 2034, com uma proposta entre US$ 3,75 bilhões e US$ 4 bilhões, cerca de US$ 700 milhões a mais que o segundo colocado.\n\nPara comparar: a proposta da Netflix supera em muito os US$ 1,1 bilhão pagos por Fox e Telemundo pela Copa deste ano.\n\nA compra é só o capítulo mais recente da aposta da Netflix no esporte. A plataforma já tem as Copas femininas de 2027 e 2031 nos EUA e no Canadá, além da Copa de 2030 na Espanha, e quer virar uma das principais casas do futebol mundial.\n\nO movimento acontece mesmo com a Fox apresentando um ótimo resultado. A audiência média do Mundial de 2026 cresceu 116% em relação a 2022, e a final entre Espanha e Argentina teve quase 39 milhões de espectadores, recorde do futebol na TV americana.\n\nPor que isso importa? Pela primeira vez, o torcedor americano pode ter que pagar uma assinatura para ver a Copa. A Fox criticou o acordo e disse que o paywall reduz o acesso e coloca em risco o crescimento do futebol no país.\n\nNo fim, os maiores eventos do esporte estão saindo da TV aberta e indo para o streaming e para os canais digitais, ou aparecendo ao mesmo tempo nesses modelos. Só falta o streaming perguntar, no meio da prorrogação: \"Ainda está assistindo?\""
+    },
+    {
+      "categoria": "ECONOMIA",
+      "manchete": "De doação em doação, a campanha enche o caixa",
+      "imagens": [
+        {
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/2d5bbb6a-0533-47a9-b202-dc8080cf8336/image.png?t=1797043208",
+          "credito": "Imagem: Vinicius Loures | Câmara dos Deputados",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "A Câmara acabou de aprovar a PEC do ajuste fiscal e, de brinde, a volta das doações de empresas a campanhas eleitorais. O trecho não estava na proposta do governo, mas entrou por sugestão do presidente do Senado, Davi Alcolumbre.\n\nHoje, as campanhas só podem usar dinheiro público, doações de pessoas físicas e recursos dos próprios candidatos.\n\nContexto: Quando a proposta estava no Senado, as doações só valeriam quando um gatilho fiscal fosse acionado e teriam um teto de 30% do fundo eleitoral. Agora, depois da aprovação na Câmara, os deputados derrubaram as duas restrições.\n\nCom a aprovação, ainda não há um limite máximo para as doações de empresas. Isso fica para uma lei, a ser aprovada depois pelo Congresso. Apesar disso, o centrão diz que cada candidato poderá receber no máximo o teto de gastos da campanha, definido pelo TSE.\n\nPor que isso importa? As doações de empresas foram proibidas pelo STF em 2015 após escândalos de corrupção da Lava Jato. O Fundão Eleitoral surgiu para substituir esse dinheiro. Acontece que, agora, os candidatos vão ter os dois.\n\nUma das principais críticas é que o dinheiro de empresas pode abrir espaço para a corrupção, com doadores cobrando favores depois da eleição.\n\nE agora? Por ser PEC, o texto não passa por sanção nem veto de Lula e já foi promulgado ontem. Pelo visto, o fundão ganhou um sócio para dividir a conta da campanha."
+    },
+    {
+      "categoria": "QUICK TAKES",
+      "manchete": "Quick takes",
+      "imagens": [],
+      "texto": ""
+    }
+  ]
+}

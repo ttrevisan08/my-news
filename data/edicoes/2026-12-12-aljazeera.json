@@ -1,0 +1,109 @@
+{
+  "data": "2026-12-12",
+  "fonte": "al-jazeera",
+  "titulo": "Al Jazeera — 12/12/2026",
+  "link": "https://www.aljazeera.com/",
+  "categorias": [
+    "AL JAZEERA"
+  ],
+  "manchetes": [
+    {
+      "categoria": "AL JAZEERA",
+      "manchete": "Four killed in drone attack on coastguard HQ in Yemen’s Aden: Authorities",
+      "imagens": [
+        {
+          "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b1d71850e5b1-1797091717.jpg?resize=1920%2C1440",
+          "alt": "Four killed in drone attack on coastguard HQ in Yemen’s Aden: Authorities",
+          "credito": "Al Jazeera",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "Yemen's army says the Houthis attacked Aden's al-Tawahi district with three 'suicide drones'.",
+      "link": "https://www.aljazeera.com/news/2026/12/12/four-killed-in-drone-attack-on-coastguard-hq-in-yemens-aden-authorities"
+    },
+    {
+      "categoria": "AL JAZEERA",
+      "manchete": "Italian police fire water cannon as clashes erupt at Rome protest",
+      "imagens": [
+        {
+          "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-12T161540Z_2070699948_RC2E6PA86BRF_RTRMADP_3_ITALY-PROTEST-1797107092.jpg?resize=1920%2C1440",
+          "alt": "Italian police fire water cannon as clashes erupt at Rome protest",
+          "credito": "Al Jazeera",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "Thousands demand higher wages, affordable housing and the resignation of Prime Minister Giorgia Meloni’s government.",
+      "link": "https://www.aljazeera.com/news/2026/12/12/italian-police-fire-water-cannon-as-clashes-erupt-at-rome-protest"
+    },
+    {
+      "categoria": "AL JAZEERA",
+      "manchete": "Who is Ron Prosor, Eisenkot’s pick for Israeli Ambassador to the US?",
+      "imagens": [
+        {
+          "url": "https://www.aljazeera.com/wp-content/uploads/2025/05/getty_6835729019-1748333200.jpg?resize=1920%2C1440",
+          "alt": "Who is Ron Prosor, Eisenkot’s pick for Israeli Ambassador to the US?",
+          "credito": "Al Jazeera",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "Prosor, 68, has held diplomatic posts in the UK, US, at the UN and most recently as Israeli ambassador to Germany.",
+      "link": "https://www.aljazeera.com/news/2026/12/12/who-is-ron-prosor-eisenkots-pick-for-israeli-ambassador-to-the-us"
+    },
+    {
+      "categoria": "AL JAZEERA",
+      "manchete": "Israeli PM Eisenkot names diplomat Ron Prosor as next ambassador to US",
+      "imagens": [
+        {
+          "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b1d85c480-1797096900.jpg?resize=1920%2C1440",
+          "alt": "Israeli PM Eisenkot names diplomat Ron Prosor as next ambassador to US",
+          "credito": "Al Jazeera",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "Israel's new leader Gadi Eisenkot announced the appointment as Israel looks to strengthen ties with its top ally.",
+      "link": "https://www.aljazeera.com/news/2026/12/12/israeli-pm-eisenkot-names-diplomat-ron-prosor-as-next-ambassador-to-us"
+    },
+    {
+      "categoria": "AL JAZEERA",
+      "manchete": "Judge keeps 15-year-old girl in custody over fatal NYC subway attack",
+      "imagens": [
+        {
+          "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26345771996132-1797096146.jpg?resize=1920%2C1440",
+          "alt": "Judge keeps 15-year-old girl in custody over fatal NYC subway attack",
+          "credito": "Al Jazeera",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "The judge said she could reconsider the teenager's release on Monday if her family arranges supervision.",
+      "link": "https://www.aljazeera.com/news/2026/12/12/judge-keeps-15-year-old-girl-in-custody-over-fatal-nyc-subway-attack"
+    },
+    {
+      "categoria": "AL JAZEERA",
+      "manchete": "Serbia factory blast: What we know about the disaster and its implications",
+      "imagens": [
+        {
+          "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b1d6967-1797089639.jpg?resize=1920%2C1440",
+          "alt": "Serbia factory blast: What we know about the disaster and its implications",
+          "credito": "Al Jazeera",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "At least 11 people have been killed and more than 1,700 injured in explosions at a state-owned Serbian defence facility.",
+      "link": "https://www.aljazeera.com/news/2026/12/12/serbia-factory-blast-what-we-know-about-the-disaster-and-its-implications"
+    },
+    {
+      "categoria": "AL JAZEERA",
+      "manchete": "UK Atomic Energy Authority hit by ‘cybersecurity incident’",
+      "imagens": [
+        {
+          "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-10-12T053240Z_1494683600_RC2RZNAPD7LP_RTRMADP_3_BRITAIN-ENERGY-NUCLEARPOWER-1797092657.jpg?resize=1920%2C1440",
+          "alt": "UK Atomic Energy Authority hit by ‘cybersecurity incident’",
+          "credito": "Al Jazeera",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "Nuclear fusion research agency says incident is 'contained' and facilities remain secure days after breach discovered.",
+      "link": "https://www.aljazeera.com/news/2026/12/12/uk-atomic-energy-authority-hit-by-cybersecurity-incident"
+    }
+  ]
+}

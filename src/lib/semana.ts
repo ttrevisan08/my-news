@@ -7,7 +7,7 @@ import { casarItens, type Historia } from "./casar";
 
 export type ManchetesDia = {
   data: string;
-  /** "the-news" (manhã), "the-news-night" ou "al-jazeera". Edições no mesmo dia aparecem como blocos separados. */
+  /** "the-news" (manhã), "the-news-night", "al-jazeera", "techcrunch" ou "quanta". Edições no mesmo dia aparecem como blocos separados. */
   fonte: string;
   /** Link da edição do dia. */
   link: string;
@@ -54,7 +54,7 @@ export function montarTopicos(
   edicoesSemana: Edicao[],
 ): ResumoTopico[] {
   // mais recente primeiro; no mesmo dia, a edição noturna vem antes da da manhã
-  const dias = [...edicoesSemana].sort((a, b) => b.data.localeCompare(a.data) || Number(ehNight(b)) - Number(ehNight(a)) || Number(ehAlJazeera(a)) - Number(ehAlJazeera(b)));
+  const dias = [...edicoesSemana].sort((a, b) => b.data.localeCompare(a.data) || Number(ehNight(b)) - Number(ehNight(a)) || Number(ehFonteEn(a)) - Number(ehFonteEn(b)) || a.fonte.localeCompare(b.fonte));
   const universo = historiasDaSemana(dias);
   return TODOS_TOPICOS.map((topico) => {
     const secao = estrutura?.topicos[topico.slug];
@@ -92,13 +92,16 @@ export function historiasDaSemana(edicoes: Edicao[]): Historia[] {
 }
 
 export const ehNight = (e: { fonte: string }) => e.fonte === "the-news-night";
-export const ehAlJazeera = (e: { fonte: string }) => e.fonte === "al-jazeera";
+
+/** Fontes em inglês (RSS): o texto fica no idioma original, nunca é traduzido. */
+export const FONTES_EN: Record<string, string> = { "al-jazeera": "Al Jazeera", techcrunch: "TechCrunch", quanta: "Quanta Magazine" };
+export const ehFonteEn = (e: { fonte?: string }) => !!e.fonte && e.fonte in FONTES_EN;
 
 /** Id/chave de uma edição de um dia (manhã, noite e Al Jazeera do mesmo dia são diferentes). */
-export const idDia = (d: { data: string; fonte: string }) => (ehNight(d) ? `${d.data}-night` : ehAlJazeera(d) ? `${d.data}-aljazeera` : d.data);
+export const idDia = (d: { data: string; fonte: string }) => (ehNight(d) ? `${d.data}-night` : ehFonteEn(d) ? `${d.data}-${d.fonte.replace("-", "")}` : d.data);
 
 /** Rótulo da fonte quando não é a edição da manhã do The News. */
-export const rotuloFonte = (e: { fonte: string }) => (ehNight(e) ? "The News At Night" : ehAlJazeera(e) ? "Al Jazeera" : null);
+export const rotuloFonte = (e: { fonte: string }) => (ehNight(e) ? "The News At Night" : (FONTES_EN[e.fonte] ?? null));
 
 const chave = (data: string, manchete: string, fonte?: string) => `${data}|${fonte ?? ""}|${manchete}`;
 

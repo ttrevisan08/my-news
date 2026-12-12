@@ -32,4 +32,6 @@ SITE_PASSWORD=minha-senha npm run dev
 - `content/TEMPLATE-coletanea.md`: modelo das coletâneas.
 - `perfil.md`: seus interesses, que guiam a seção "Para você".
 
+Fontes: The News e The News At Night (português) e, em **inglês e sem tradução**, Al Jazeera (Geopolítica), TechCrunch (Tecnologia e Negócios) e Quanta Magazine (Ciência), todas por RSS público e gratuito. Flags do coletor: `--sem-night`, `--sem-aljazeera`, `--sem-techcrunch`, `--sem-quanta`. As fontes em inglês entram também na **coleta diária** (`npm run coletar -- --data AAAA-MM-DD`): cada coletor mescla por link com o arquivo do dia, então rodar várias vezes nunca perde itens de feeds rolantes.
+
 A geração semanal está descrita em [ROTINA.md](./ROTINA.md).
