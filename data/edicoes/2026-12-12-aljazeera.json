@@ -104,6 +104,20 @@
       ],
       "texto": "Nuclear fusion research agency says incident is 'contained' and facilities remain secure days after breach discovered.",
       "link": "https://www.aljazeera.com/news/2026/12/12/uk-atomic-energy-authority-hit-by-cybersecurity-incident"
+    },
+    {
+      "categoria": "AL JAZEERA",
+      "manchete": "Milwaukee Muslim leaders speak out after shooting: ‘Faiths are in danger’",
+      "imagens": [
+        {
+          "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26346730448590-1797108804.jpg?resize=1920%2C1440",
+          "alt": "Milwaukee Muslim leaders speak out after shooting: ‘Faiths are in danger’",
+          "credito": "Al Jazeera",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "Local Muslim leaders say anti-Muslim rhetoric helped fuel the attack and call for elected officials to act.",
+      "link": "https://www.aljazeera.com/news/2026/12/12/milwaukee-muslim-leaders-speak-out-after-shooting-faiths-are-in-danger"
     }
   ]
 }
