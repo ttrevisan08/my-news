@@ -1,0 +1,53 @@
+{
+  "data": "2026-12-13",
+  "fonte": "al-jazeera",
+  "titulo": "Al Jazeera — 13/12/2026",
+  "link": "https://www.aljazeera.com/",
+  "categorias": [
+    "AL JAZEERA"
+  ],
+  "manchetes": [
+    {
+      "categoria": "AL JAZEERA",
+      "manchete": "Israeli forces kill Palestinian girl as deadly attacks continue in Gaza",
+      "imagens": [
+        {
+          "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261212__E2C879H__v1__HighRes__PalestinianIsraelConflictGaza-1797172569.jpg?resize=1920%2C1440",
+          "alt": "Israeli forces kill Palestinian girl as deadly attacks continue in Gaza",
+          "credito": "Al Jazeera",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "Three Palestinians killed in a strike on a tent as Israeli attacks continue despite a year-old 'ceasefire'.",
+      "link": "https://www.aljazeera.com/news/2026/12/13/israeli-forces-kill-palestinian-girl-as-deadly-attacks-continue-in-gaza"
+    },
+    {
+      "categoria": "AL JAZEERA",
+      "manchete": "Six Colombian soldiers killed in attack near Venezuelan border",
+      "imagens": [
+        {
+          "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261210__E22N3KE__v1__HighRes__ColombiaPoliticsConflictAttack-1797171014_881b79-1797173197.jpg?resize=1200%2C630&quality=80",
+          "alt": "Six Colombian soldiers killed in attack near Venezuelan border",
+          "credito": "Al Jazeera",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "President Abelardo de la Espriella has pledged to pursue those responsible as violence by armed groups escalates.",
+      "link": "https://www.aljazeera.com/news/2026/12/13/six-colombian-soldiers-killed-in-attack-near-venezuelan-border"
+    },
+    {
+      "categoria": "AL JAZEERA",
+      "manchete": "Indonesia military helicopter crash kills six soldiers, injures another",
+      "imagens": [
+        {
+          "url": "https://www.aljazeera.com/wp-content/uploads/2026/01/1000x562-INDONESIA-WEST-JAVA-BANDUNG1-1769336404.jpg?resize=1200%2C675",
+          "alt": "Indonesia military helicopter crash kills six soldiers, injures another",
+          "credito": "Al Jazeera",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "Preliminary information indicates the helicopter deployed to support a training exercise.",
+      "link": "https://www.aljazeera.com/news/2026/12/13/indonesia-military-helicopter-crash-kills-six-soldiers-injures-another"
+    }
+  ]
+}
