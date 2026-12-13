@@ -139,7 +139,7 @@ export const TOPICO_FALLBACK: Topico = {
 };
 
 /** Categorias do The News que não entram nas páginas de tópico (QUICK TAKES é simplesmente ignorada). */
-export const CATEGORIAS_IGNORADAS: readonly string[] = ["ABERTURA", "QUICK TAKES", "NEED TO KNOW", "ANTES DE COMEÇAR", "PESQUISA DO TIME", "BREAKING"];
+export const CATEGORIAS_IGNORADAS: readonly string[] = ["ABERTURA", "QUICK TAKES", "NEED TO KNOW", "ANTES DE COMEÇAR", "PESQUISA DO TIME", "BREAKING", "CHARADA DO DIA", "NÚMERO DO DIA COM LILLY"];
 
 /**
  * Categorias que de propósito não têm tópico: caem em "Outros assuntos" sem gerar aviso no `verificar`.
