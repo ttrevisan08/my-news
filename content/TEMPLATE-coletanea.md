@@ -28,7 +28,7 @@ DIRETRIZES DE ESCRITA (pode apagar este comentário ao gerar a coletânea)
   * Para você: pelo menos metade dos itens ligada a Tecnologia/Negócios.
   * Em alta no X: dê preferência aos assuntos de Tecnologia/Negócios que de fato estiverem em alta (nunca invente).
 - NUNCA omita gráficos e imagens explicativas: o site as mostra a partir de data/edicoes, mas só casa o item com a história se o link apontar a edição certa. Cite o gráfico no texto quando ele for o ponto da notícia.
-- Fontes: edições da manhã (/p/DD-MM-AAAA), The News At Night (/p/night-NNN) e Al Jazeera (só em Geopolítica e mundo). Itens do The News podem linkar manhã e noite; para a noite use "[The News At Night de DD/MM](https://thenewscc.beehiiv.com/p/night-NNN)". Fontes em inglês, SEM traduzir, cada uma com seu link: Al Jazeera (3 a 5 matérias em Geopolítica e mundo, "([Al Jazeera](https://www.aljazeera.com/...))"; fora do Top 5 salvo se for claramente a maior notícia da semana), TechCrunch (~4 a 6 itens de tech/startups em Tecnologia e IA / Negócios, "([TechCrunch](https://techcrunch.com/...))"; podem ir ao Top 5 e a "Para você") e Quanta Magazine (~3 a 5 itens em Ciência, "([Quanta Magazine](https://www.quantamagazine.org/...))"). Conte manhã, noite e os arquivos `*-aljazeera.json`, `*-techcrunch.json` e `*-quanta.json` em `edicoes`; liste em `fontes` só as que aparecem na coletânea.
+- Fontes: edições da manhã (/p/DD-MM-AAAA), The News At Night (/p/night-NNN) e Al Jazeera (só em Geopolítica e mundo). Itens do The News podem linkar manhã e noite; para a noite use "[The News At Night de DD/MM](https://thenewscc.beehiiv.com/p/night-NNN)". Fontes em inglês, SEM traduzir, cada uma com seu link: Al Jazeera (2 a 4 matérias em Geopolítica e mundo, dentro do teto de 6 itens do tópico, "([Al Jazeera](https://www.aljazeera.com/...))"; fora do Top 5 salvo se for claramente a maior notícia da semana), TechCrunch (~4 a 6 itens de tech/startups em Tecnologia e IA / Negócios, "([TechCrunch](https://techcrunch.com/...))"; podem ir ao Top 5 e a "Para você") e Quanta Magazine (~3 a 5 itens em Ciência, "([Quanta Magazine](https://www.quantamagazine.org/...))"). Conte manhã, noite e os arquivos `*-aljazeera.json`, `*-techcrunch.json` e `*-quanta.json` em `edicoes`; liste em `fontes` só as que aparecem na coletânea.
 - Preencha o frontmatter: semana = domingo que abre a semana (AAAA-MM-DD); edicoes = número de edições usadas.
 - Mantenha as seções, os títulos e a ordem exatamente como abaixo. Os "###" de "Por tema" seguem src/config/topicos.ts.
 - Depois de escrever, rode `npm run verificar -- content/coletaneas/<domingo>.md` e corrija o que ele apontar.
@@ -53,10 +53,16 @@ Estrutura de cada tópico:
   1. Um parágrafo de PANORAMA (1 a 3 frases, com as suas palavras): o contexto, por que o assunto importou na semana.
   2. Uma lista com as principais histórias. Cada item: **título curto em negrito.** + resumo de 1 a 2 frases + link(s) da edição.
      (Tecnologia e IA e Negócios: panorama de 2 a 3 frases, mais itens e 2 a 3 frases por item.)
+GEOPOLÍTICA E MUNDO TEM TETO: máximo 6 itens no total (The News + Al Jazeera), no máximo 1 item por tema/conflito/país
+(junte as atualizações de um mesmo conflito em um item que cubra a semana; The News e Al Jazeera sobre o mesmo assunto = um item só)
+e só o que tem relevância (impacto global, econômico, tecnológico ou no Brasil). Escolha primeiro os temas, depois a melhor fonte
+(Al Jazeera: 2 a 4 itens, em inglês). O `verificar` dá ERRO se passar de 6 itens ou repetir tema.
 Omita os tópicos sem notícia na semana. Notícia de categoria sem tópico próprio vai em "### Outros assuntos".
 -->
 
 ### Geopolítica e mundo
+
+<!-- Teto: máx. 6 itens, 1 por tema/conflito/país, só com relevância global/econômica/tecnológica/Brasil. Panorama curto (1 a 2 frases). -->
 
 Panorama em 1 a 3 frases: o que dominou o assunto nesta semana e por que importa.
 

@@ -2,7 +2,7 @@ import { mkdir, readFile, readdir, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { buscarEdicao, type Edicao as EdicaoColetada } from "./fontes/thenews";
 import { buscarNights } from "./fontes/thenews-night";
-import { buscarAlJazeera } from "./fontes/aljazeera";
+import { buscarAlJazeera, MIN_PONTOS, TETO_SEMANAL } from "./fontes/aljazeera";
 import { buscarTechCrunch } from "./fontes/techcrunch";
 import { buscarQuanta } from "./fontes/quanta";
 import { mesclarSecoes } from "./fontes/rss";
@@ -138,13 +138,18 @@ async function main() {
   }
 
   // Al Jazeera English (RSS gratuito): só para Geopolítica e mundo. O feed guarda ~25 itens, então rode ao fim da semana.
+  // Curado na coleta: até 5 itens novos por rodada, 1 por tema, sem ruído e com teto de 12 por semana (ver scripts/fontes/aljazeera.ts).
   if (!args.includes("--sem-aljazeera")) {
     const [ini, fim] = dia ? [dia, dia] : [datas[0], datas[datas.length - 1]];
     try {
-      const { edicoes, feed } = await buscarAlJazeera(ini, fim);
+      const { edicoes, feed, descartes, guardadosNaSemana } = await buscarAlJazeera(ini, fim);
       await writeFile(path.join(cacheAj, `feed-${new Intl.DateTimeFormat("en-CA", { timeZone: "America/Sao_Paulo" }).format(new Date())}.json`), JSON.stringify(feed, null, 2));
       const noFeed = feed.length ? `${feed[feed.length - 1].data} a ${feed[0].data}` : "vazio";
-      if (!edicoes.length) console.log(`aljazeera: nenhum item de geopolítica entre ${ini} e ${fim} (o feed cobre ${noFeed}, ${feed.length} itens)`);
+      if (!edicoes.length) console.log(`aljazeera: nenhum item novo de geopolítica entre ${ini} e ${fim} (o feed cobre ${noFeed}, ${feed.length} itens)`);
+      console.log(
+        `aljazeera: já guardados na semana: ${guardadosNaSemana} (teto semanal ${TETO_SEMANAL}). Descartados — ruído/fora de escopo: ${descartes.ruido + descartes.foraDeEscopo}, ` +
+          `poucos pontos (<${MIN_PONTOS}): ${descartes.poucosPontos}, tema repetido na rodada: ${descartes.temaRepetido}, tema já guardado: ${descartes.temaGuardado}, acima do teto: ${descartes.teto}`,
+      );
       let total = 0;
       let comImagem = 0;
       for (const e of edicoes) {

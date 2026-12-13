@@ -4,6 +4,8 @@ import { CATEGORIAS_SEM_TOPICO_ESPERADO } from "../config/topicos";
 import { classificarCategoria, normalizar, TODOS_TOPICOS } from "./topicos";
 import type { Edicao, Manchete } from "./conteudo";
 import { casarItens, type Historia } from "./casar";
+import { agruparPorTema, mesmoTema, temaDe } from "./temas";
+import { ehRuidoGeo, pontuar } from "./relevancia-geo";
 
 export type ManchetesDia = {
   data: string;
@@ -17,8 +19,10 @@ export type ManchetesDia = {
 
 export type ResumoTopico = {
   slug: string;
-  /** Manchetes do índice mapeadas ao tópico; sem índice, o número de itens da coletânea. */
+  /** Cartões realmente exibidos: itens da coletânea + manchetes do índice (já sem as cortadas pelo limite do tópico); sem índice, os itens da coletânea. */
   historias: number;
+  /** Manchetes do índice que o limite do tópico (`limite` em src/config/topicos.ts) deixou de fora por repetirem tema ou passarem do teto. 0 sem limite. */
+  agrupadas: number;
   panorama: string | null;
   itens: ItemTopico[];
   /** Para cada item da coletânea, a história do índice correspondente (ou null). Mesma ordem de `itens`. */
@@ -33,6 +37,70 @@ export type ResumoTopico = {
 export function edicoesDaSemana(edicoes: Edicao[], domingo: string): Edicao[] {
   const fim = somarDias(domingo, 6);
   return edicoes.filter((e) => e.data >= domingo && e.data <= fim);
+}
+
+const semTags = (h: string) => h.replace(/<[^>]+>/g, " ").replace(/&[a-z#0-9]+;/g, " ");
+
+/** Bônus para o The News (preferido ao Al Jazeera quando as duas fontes tratam do mesmo tema). */
+const BONUS_THE_NEWS = 4;
+const MIN_PONTOS_EXTRA = 3;
+/** Edição "tour/giro" reúne vários assuntos: nunca é uma história própria. */
+const PANORAMA_GERAL = /^um (tour|giro)\b/i;
+
+type Manchetes = ManchetesDia["manchetes"][number];
+
+/** Texto usado para detectar o tema de uma manchete bruta: a manchete e, se ela não bastar, o começo do corpo. */
+function textoTemaManchete(m: Manchete): string {
+  return temaDe(m.manchete).length ? m.manchete : `${m.manchete} ${(m.texto ?? "").slice(0, 240)}`;
+}
+
+/**
+ * Aplica o `limite` do tópico às manchetes do índice. Os itens curados (e as histórias que eles casam) ficam sempre.
+ * As demais só entram se o tema ainda não está representado (no máximo `porTema` por tema, contando curados e mantidas)
+ * e enquanto curados + extras < `total`. Entre manchetes do mesmo tema vence a mais relevante
+ * (The News, depois maior pontuação geopolítica, depois a mais recente).
+ */
+function aplicarLimite(
+  limite: { total: number; porTema: number },
+  itens: ItemTopico[],
+  casados: (Historia | null)[],
+  porDia: ManchetesDia[],
+): { dias: ManchetesDia[]; extras: number; cortadas: number } {
+  const usadas = new Set(casados.flatMap((h) => (h ? [chave(h.data, h.manchete, h.fonte)] : [])));
+  type Cand = { d: ManchetesDia; m: Manchetes; pontos: number };
+  const candidatos: Cand[] = [];
+  let restantes = 0;
+  for (const d of porDia) {
+    for (const m of d.manchetes) {
+      if (usadas.has(chave(d.data, m.manchete, d.fonte))) continue;
+      restantes++;
+      if (PANORAMA_GERAL.test(m.manchete)) continue;
+      if (d.fonte === "al-jazeera" && ehRuidoGeo(m.manchete, m.texto ?? "")) continue;
+      const corpo = (m.texto ?? "").slice(0, 600);
+      const pontos = pontuar(m.manchete, corpo);
+      if (pontos < MIN_PONTOS_EXTRA) continue;
+      candidatos.push({ d, m, pontos: pontos + (ehFonteEn(d) ? 0 : BONUS_THE_NEWS) });
+    }
+  }
+  // temas já ocupados pelos itens curados (e pelas histórias casadas, que são os mesmos assuntos)
+  const ocupados: string[] = itens.map((it, k) => `${it.titulo} ${semTags(it.html)} ${casados[k]?.manchete ?? ""}`);
+  const mantidas = new Set<Cand>();
+  const vagas = Math.max(0, limite.total - itens.length);
+  const clusters = agruparPorTema(candidatos, (c) => textoTemaManchete(c.m), (c) => c.pontos);
+  for (const cluster of clusters) {
+    if (mantidas.size >= vagas) break;
+    // dentro do cluster, o mais relevante; em empate, o mais recente
+    const melhor = [...cluster].sort((a, b) => b.pontos - a.pontos || b.d.data.localeCompare(a.d.data))[0];
+    const texto = textoTemaManchete(melhor.m);
+    if (ocupados.filter((o) => mesmoTema(o, texto)).length >= limite.porTema) continue;
+    mantidas.add(melhor);
+    ocupados.push(texto);
+  }
+  const mantidasPorChave = new Set([...mantidas].map((c) => chave(c.d.data, c.m.manchete, c.d.fonte)));
+  const dias = porDia
+    .map((d) => ({ ...d, manchetes: d.manchetes.filter((m) => { const k = chave(d.data, m.manchete, d.fonte); return usadas.has(k) || mantidasPorChave.has(k); }) }))
+    .filter((d) => d.manchetes.length > 0);
+  return { dias, extras: mantidas.size, cortadas: restantes - mantidas.size };
 }
 
 const esperadas = new Set(CATEGORIAS_SEM_TOPICO_ESPERADO.map(normalizar));
@@ -66,19 +134,29 @@ export function montarTopicos(
       });
       if (manchetes.length) porDia.push({ data: e.data, fonte: e.fonte, link: e.link, titulo: e.titulo, manchetes });
     }
-    const total = porDia.reduce((n, d) => n + d.manchetes.length, 0);
     const itens = secao?.itens ?? [];
     const pool = porDia.flatMap((d) => d.manchetes.map((m) => ({ ...m, data: d.data, link: m.link ?? d.link, fonte: d.fonte })));
     const casados = casarItens(itens, pool, universo);
-    const titulosIndice = [...porDia].reverse().flatMap((d) => d.manchetes.map((m) => m.manchete));
+    let diasTopico = porDia;
+    let total = porDia.reduce((n, d) => n + d.manchetes.length, 0);
+    let agrupadas = 0;
+    if (topico.limite && total) {
+      // curados sempre aparecem (casados ou como texto); o resto passa pelo filtro de tema e de teto
+      const r = aplicarLimite(topico.limite, itens, casados, porDia);
+      diasTopico = r.dias;
+      agrupadas = r.cortadas;
+      total = itens.length + r.extras;
+    }
+    const titulosIndice = [...diasTopico].reverse().flatMap((d) => d.manchetes.map((m) => m.manchete));
     const destaques = (itens.length ? itens.map((i) => i.titulo) : titulosIndice).slice(0, 3);
     return {
       slug: topico.slug,
       historias: total || itens.length,
+      agrupadas,
       panorama: secao?.panorama ?? null,
       itens,
       casados,
-      dias: porDia,
+      dias: diasTopico,
       destaques,
     };
   });

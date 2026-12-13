@@ -1,17 +1,29 @@
 import * as cheerio from "cheerio";
+import { readdirSync, readFileSync } from "node:fs";
+import path from "node:path";
 import { tipoDaImagem } from "../../src/lib/imagem";
+import { ehRuidoGeo, pontuar } from "../../src/lib/relevancia-geo";
+import { agruparPorTema, mesmoTema } from "../../src/lib/temas";
 import { norm, UA, type Edicao, type ImagemHistoria, type Secao } from "./thenews";
 
 /**
  * Al Jazeera English: fonte COMPLEMENTAR, só para "Geopolítica e mundo".
  * RSS público e gratuito; o feed guarda só os ~25 itens mais recentes, então o que já saiu da janela não volta.
  * Guardamos manchete, link, descrição curta do feed e uma imagem (og:image da página, sem ler o corpo da matéria).
+ *
+ * Curadoria na coleta (para Geopolítica e mundo não inchar):
+ *  - no máximo MAX_ITENS itens novos por execução, com pelo menos MIN_PONTOS pontos de relevância geopolítica;
+ *  - descarta ruído (crime/tiroteio local, surtos, incidentes cibernéticos corporativos, tech/negócios, "who is", ao vivo);
+ *  - 1 item por tema (src/lib/temas.ts), na execução e contra o que já está guardado na mesma semana (domingo–sábado);
+ *  - teto semanal de TETO_SEMANAL itens do Al Jazeera guardados (os já existentes contam; nada é apagado).
  */
 
 export const URL_FEED = "https://www.aljazeera.com/xml/rss/all.xml";
 export const HOME = "https://www.aljazeera.com/";
 export const CATEGORIA = "AL JAZEERA";
-const MAX_ITENS = 10;
+export const MAX_ITENS = 5;
+export const MIN_PONTOS = 5;
+export const TETO_SEMANAL = 12;
 const ATRASO_IMAGEM_MS = 700;
 
 export type ItemFeed = { titulo: string; link: string; data: string; publicadoEm: string; descricao: string };
@@ -20,24 +32,7 @@ export type Candidato = ItemFeed & { pontos: number };
 /** Seções do site que nunca são geopolítica: vídeos, opinião, esporte, reportagens especiais, galerias, ao vivo, TV. */
 const CAMINHOS_IGNORADOS = new Set(["video", "opinions", "opinion", "sports", "sport", "features", "gallery", "live", "liveblog", "watch", "programmes"]);
 
-/** Esporte, celebridades/lifestyle, bichos e crime comum sem ângulo geopolítico. */
-const FORA_DE_ESCOPO =
-  /\b(football|soccer|cricket|tennis|nba|nfl|premier league|champions league|world cup|olympics?|golf|formula (one|1)|grand prix|marathon|celebrit\w*|actor|actress|singer|rapper|film festival|box office|fashion|zoo|cubs?|pets?|recipe|horoscope|murder|serial killer|firing squad|jail sentence|stabbing|mangione|lottery|weather forecast)\b/i;
-
-const PONTOS_CONFLITO =
-  /\b(war|wars|attack\w*|strikes?|struck|airstrikes?|missiles?|drones?|troops|army|military|ceasefire|truce|killed|kills|bombing|offensive|invasion|siege|hostages?|rebels?|militants?|hezbollah|hamas|houthis?|separatist|coup|nuclear|shot down|downed)\b/gi;
-const PONTOS_DIPLOMACIA =
-  /\b(talks|summit|sanctions?|diplomat\w*|treaty|negotiat\w*|envoy|ambassador|united nations|\bUN\b|nato|\beu\b|security council|foreign minister|prime minister|president|government|parliament|election\w*|polls?|vote|protest\w*|deadline|tariffs?|embargo|arms|refugees?|migrants?|border)\b/gi;
-const REGIOES =
-  /\b(gaza|israel|palestin\w*|iran|iraq|syria|lebanon|yemen|ukraine|russia|china|taiwan|venezuela|sudan|pakistan|afghanistan|india|korea|hormuz|nigeria|africa|europe|serbia|gulf|saudi|turkey|egypt|libya|myanmar|haiti)\b/gi;
-
-const contar = (re: RegExp, s: string) => new Set([...s.matchAll(re)].map((m) => m[0].toLowerCase())).size;
-
-/** Relevância geopolítica: conflito pesa mais que diplomacia, que pesa mais que a simples menção a uma região. */
-export function pontuar(titulo: string, descricao: string): number {
-  const t = `${titulo} ${descricao}`;
-  return contar(PONTOS_CONFLITO, t) * 3 + contar(PONTOS_DIPLOMACIA, t) * 2 + contar(REGIOES, t) + contar(PONTOS_CONFLITO, titulo) * 2;
-}
+export { pontuar };
 
 export const semQuery = (u: string) => u.split(/[?#]/)[0];
 
@@ -63,25 +58,101 @@ export function parseFeed(xml: string): ItemFeed[] {
   return itens;
 }
 
-/** Itens de notícia internacional dentro de [ini, fim], do mais relevante para o menos, no máximo MAX_ITENS. */
-export function selecionar(itens: ItemFeed[], ini: string, fim: string): Candidato[] {
+/** Itens já guardados (título + descrição) da semana, para checar tema e teto. */
+export type Guardado = { titulo: string; descricao: string; link: string };
+
+export type Descartes = { foraDeEscopo: number; ruido: number; poucosPontos: number; temaRepetido: number; temaGuardado: number; teto: number };
+
+const domingoDe = (iso: string) => {
+  const d = new Date(`${iso}T12:00:00Z`);
+  d.setUTCDate(d.getUTCDate() - d.getUTCDay());
+  return d.toISOString().slice(0, 10);
+};
+const somaDias = (iso: string, n: number) => {
+  const d = new Date(`${iso}T12:00:00Z`);
+  d.setUTCDate(d.getUTCDate() + n);
+  return d.toISOString().slice(0, 10);
+};
+
+/** Itens do Al Jazeera já guardados em data/edicoes na semana (domingo–sábado) que contém `dia`. */
+export function guardadosDaSemana(dia: string, dirIdx = path.join("data", "edicoes")): Guardado[] {
+  const dom = domingoDe(dia);
+  const sab = somaDias(dom, 6);
+  const saida: Guardado[] = [];
+  let nomes: string[] = [];
+  try {
+    nomes = readdirSync(dirIdx);
+  } catch {
+    return saida;
+  }
+  for (const n of nomes) {
+    const m = n.match(/^(\d{4}-\d{2}-\d{2})-aljazeera\.json$/);
+    if (!m || m[1] < dom || m[1] > sab) continue;
+    const j = JSON.parse(readFileSync(path.join(dirIdx, n), "utf8")) as { manchetes?: { manchete: string; texto?: string; link?: string }[] };
+    for (const x of j.manchetes ?? []) saida.push({ titulo: x.manchete, descricao: x.texto ?? "", link: semQuery(x.link ?? "") });
+  }
+  return saida;
+}
+
+const textoTema = (c: { titulo: string; descricao: string }) => `${c.titulo}. ${c.descricao}`;
+
+/**
+ * Itens de notícia internacional dentro de [ini, fim], do mais relevante para o menos: no máximo `maxItens` (e `vagas`, o que
+ * resta do teto semanal), 1 por tema, sem os temas já guardados na semana. Itens com link já guardado são ignorados em silêncio.
+ */
+export function selecionar(
+  itens: ItemFeed[],
+  ini: string,
+  fim: string,
+  guardados: Guardado[] = [],
+  vagas = Number.POSITIVE_INFINITY,
+  maxItens = MAX_ITENS,
+): { escolhidos: Candidato[]; descartes: Descartes } {
+  const descartes: Descartes = { foraDeEscopo: 0, ruido: 0, poucosPontos: 0, temaRepetido: 0, temaGuardado: 0, teto: 0 };
+  const links = new Set(guardados.map((g) => g.link));
   const vistos = new Set<string>();
   const candidatos: Candidato[] = [];
   for (const it of itens) {
     if (it.data < ini || it.data > fim || vistos.has(it.link)) continue;
     vistos.add(it.link);
+    if (links.has(it.link)) continue; // já guardado: o merge por link o mantém
     let caminho: string;
     try {
       caminho = new URL(it.link).pathname.split("/").filter(Boolean)[0] ?? "";
     } catch {
       continue;
     }
-    if (CAMINHOS_IGNORADOS.has(caminho)) continue;
-    if (FORA_DE_ESCOPO.test(`${it.titulo} ${it.descricao}`)) continue;
+    if (CAMINHOS_IGNORADOS.has(caminho)) {
+      descartes.foraDeEscopo++;
+      continue;
+    }
+    if (ehRuidoGeo(it.titulo, it.descricao)) {
+      descartes.ruido++;
+      continue;
+    }
     const pontos = pontuar(it.titulo, it.descricao);
-    if (pontos >= 3) candidatos.push({ ...it, pontos });
+    if (pontos < MIN_PONTOS) {
+      descartes.poucosPontos++;
+      continue;
+    }
+    candidatos.push({ ...it, pontos });
   }
-  return candidatos.sort((a, b) => b.pontos - a.pontos || b.publicadoEm.localeCompare(a.publicadoEm)).slice(0, MAX_ITENS);
+  const escolhidos: Candidato[] = [];
+  const limite = Math.min(maxItens, Math.max(0, vagas));
+  const clusters = agruparPorTema(candidatos, textoTema, (c) => c.pontos * 1e6 + Date.parse(c.publicadoEm) / 1e6); // pontos mandam; no empate, o mais recente
+  for (const c of clusters) {
+    descartes.temaRepetido += c.length - 1; // só o líder (mais pontuado) de cada tema segue
+    if (guardados.some((g) => mesmoTema(textoTema(g), textoTema(c[0])))) {
+      descartes.temaGuardado++;
+      continue;
+    }
+    if (escolhidos.length >= limite) {
+      descartes.teto++;
+      continue;
+    }
+    escolhidos.push(c[0]);
+  }
+  return { escolhidos, descartes };
 }
 
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
@@ -102,13 +173,14 @@ async function imagemDaPagina(link: string): Promise<ImagemHistoria | null> {
   }
 }
 
-export type ResultadoAlJazeera = { edicoes: Edicao[]; feed: ItemFeed[] };
+export type ResultadoAlJazeera = { edicoes: Edicao[]; feed: ItemFeed[]; descartes: Descartes; guardadosNaSemana: number };
 
 export async function buscarAlJazeera(ini: string, fim: string): Promise<ResultadoAlJazeera> {
   const res = await fetch(URL_FEED, { headers: { "User-Agent": UA, Accept: "application/rss+xml, application/xml, text/xml" } });
   if (!res.ok) throw new Error(`HTTP ${res.status} em ${URL_FEED}`);
   const feed = parseFeed(await res.text());
-  const escolhidos = selecionar(feed, ini, fim);
+  const guardados = guardadosDaSemana(ini);
+  const { escolhidos, descartes } = selecionar(feed, ini, fim, guardados, Math.max(0, TETO_SEMANAL - guardados.length));
 
   const porDia = new Map<string, Secao[]>();
   for (const [i, c] of escolhidos.entries()) {
@@ -124,5 +196,5 @@ export async function buscarAlJazeera(ini: string, fim: string): Promise<Resulta
       const [a, m, d] = data.split("-");
       return { data, fonte: "al-jazeera" as const, titulo: `Al Jazeera — ${d}/${m}/${a}`, link: HOME, secoes };
     });
-  return { edicoes, feed };
+  return { edicoes, feed, descartes, guardadosNaSemana: guardados.length };
 }

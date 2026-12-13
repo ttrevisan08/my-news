@@ -53,6 +53,12 @@ export function HistoriasTopico({ resumo, titulos }: { resumo: ResumoTopico; tit
         </section>
       )}
 
+      {resumo.agrupadas > 0 && (
+        <p className="mt-6 text-sm text-muted">
+          Mostrando as {resumo.historias} histórias mais relevantes; outras {resumo.agrupadas} manchetes da semana foram agrupadas por tema ou ficaram abaixo do teto.
+        </p>
+      )}
+
       {dias.length > 0 && (
         <section aria-labelledby={titulos ? "historias" : undefined} className="mt-10">
           {titulos && (

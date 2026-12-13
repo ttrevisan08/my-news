@@ -13,6 +13,15 @@ import type { Edicao } from "../src/lib/conteudo";
 import { categoriasNaoMapeadas, edicoesDaSemana } from "../src/lib/semana";
 import { normalizar, TODOS_TOPICOS } from "../src/lib/topicos";
 import { TOPICO_FALLBACK } from "../src/config/topicos";
+import { mesmoTema, rotuloTema, temaPrincipal } from "../src/lib/temas";
+
+/** Teto de itens de "Geopolítica e mundo" por coletânea (The News + Al Jazeera juntos): acima disso é ERRO. */
+export const LIMITE_GEOPOLITICA = 6;
+/** Mais que isso de itens do Al Jazeera em Geopolítica e mundo gera AVISO (a regra é 2 a 4). */
+export const MAX_AL_JAZEERA_GEOPOLITICA = 4;
+/** Tópicos que não são foco do leitor (Tecnologia e IA, Negócios) com mais itens que isso geram AVISO. */
+export const LIMITE_ALTO_OUTROS = 10;
+const TOPICOS_SEM_TETO = new Set(["tecnologia", "negocios"]);
 
 const SECOES_OBRIGATORIAS = [
   "Top 5 da semana",
@@ -110,6 +119,38 @@ for (const t of comConteudo) {
   if (!s.panorama) avisos.push(`${t.titulo}: falta o parágrafo de Panorama antes da lista.`);
   else if (s.panorama.replace(/<[^>]+>/g, "").length > 600) avisos.push(`${t.titulo}: Panorama muito longo (use 1 a 3 frases).`);
   if (!s.itens.length) erros.push(`${t.titulo}: sem itens (omita o tópico se não houve notícia).`);
+  if (t.slug !== "geopolitica" && !TOPICOS_SEM_TETO.has(t.slug) && s.itens.length > LIMITE_ALTO_OUTROS) {
+    avisos.push(`${t.titulo}: ${s.itens.length} itens (mais de ${LIMITE_ALTO_OUTROS}); só Tecnologia e IA e Negócios devem ser maiores que a média. Considere consolidar.`);
+  }
+}
+
+// Geopolítica e mundo: teto de itens, 1 por tema/conflito/país e fonte em inglês como complemento (ver ROTINA.md)
+const geo = est.topicos.geopolitica;
+if (geo?.itens.length) {
+  const itens = geo.itens.map((it) => ({
+    titulo: it.titulo,
+    texto: `${it.titulo}. ${it.html.replace(/<[^>]+>/g, " ").replace(/&[a-z#0-9]+;/g, " ").replace(/\s+/g, " ")}`,
+    alJazeera: it.links.some((l) => /^https?:\/\/(www\.)?aljazeera\.com\//i.test(l.href)),
+  }));
+  if (itens.length > LIMITE_GEOPOLITICA) {
+    erros.push(`Geopolítica e mundo: ${itens.length} itens (máximo ${LIMITE_GEOPOLITICA}, The News + Al Jazeera juntos). Consolide atualizações do mesmo conflito e corte o que tem pouco impacto global.`);
+  }
+  for (let i = 0; i < itens.length; i++) {
+    for (let j = i + 1; j < itens.length; j++) {
+      if (!mesmoTema(itens[i].texto, itens[j].texto)) continue;
+      const tema = temaPrincipal(itens[i].texto);
+      erros.push(
+        `Geopolítica e mundo: itens repetem o tema${tema ? ` "${rotuloTema(tema)}"` : ""}: "${itens[i].titulo}" e "${itens[j].titulo}". Máximo 1 item por tema/conflito/país: junte-os em um só.`,
+      );
+    }
+  }
+  const nAj = itens.filter((i) => i.alJazeera).length;
+  if (nAj > MAX_AL_JAZEERA_GEOPOLITICA) {
+    avisos.push(`Geopolítica e mundo: ${nAj} itens do Al Jazeera (a regra é 2 a ${MAX_AL_JAZEERA_GEOPOLITICA}); deixe o resto para o The News.`);
+  }
+  if (geo.panorama && geo.panorama.replace(/<[^>]+>/g, "").length > 450) {
+    avisos.push("Geopolítica e mundo: Panorama longo; com poucos itens, 1 a 2 frases bastam.");
+  }
 }
 
 // Categorias das edições da semana

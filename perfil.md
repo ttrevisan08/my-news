@@ -28,7 +28,7 @@ Falo inglês e português e **não quero que o MyNews traduza notícias em ingl�
 
 - Economia e mercado financeiro (juros, câmbio, inflação, bolsa)
 - Política (Brasil, decisões que afetam empresas e economia)
-- Geopolítica e o cenário internacional, com um complemento pequeno do **Al Jazeera** (inglês, só neste tópico): 3 a 5 matérias por semana, **mantidas em inglês, sem tradução**, com crédito e link para o original. Isso não deve tirar espaço nem prioridade de Tecnologia e Negócios, nem entrar no Top 5 salvo se for claramente a maior notícia da semana.
+- Geopolítica e o cenário internacional, em doses pequenas: **no máximo 6 itens por semana** no tópico, **1 item por tema/conflito/país** (atualizações do mesmo assunto viram um item só) e só o que tem impacto global, econômico, tecnológico ou no Brasil. Parte vem do **Al Jazeera** (inglês, só neste tópico): 2 a 4 matérias por semana, **mantidas em inglês, sem tradução**, com crédito e link para o original. Isso não deve tirar espaço nem prioridade de Tecnologia e Negócios, nem entrar no Top 5 salvo se for claramente a maior notícia da semana.
 
 
 ## Pouco relevante

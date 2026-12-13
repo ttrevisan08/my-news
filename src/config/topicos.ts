@@ -25,6 +25,12 @@ export type Topico = {
    * ("Seus focos"), na ordem em que aparecem em TOPICOS, e os repete só aqui, não na grade "Por assunto".
    */
   destaque?: boolean;
+  /**
+   * Teto de cartões do tópico (opcional; sem ele o tópico mostra tudo). Os itens curados da coletânea sempre aparecem;
+   * as manchetes brutas do índice só completam até `total` cartões e no máximo `porTema` por tema/conflito
+   * (um tema que já tem item curado ou manchete mantida não entra de novo). Usado em Geopolítica e mundo.
+   */
+  limite?: { total: number; porTema: number };
 };
 
 export const TOPICOS: readonly Topico[] = [
@@ -35,6 +41,7 @@ export const TOPICOS: readonly Topico[] = [
     emoji: "🌍",
     cor: { claro: "#4338ca", escuro: "#a5b4fc" },
     categorias: ["MUNDO", "AL JAZEERA"],
+    limite: { total: 8, porTema: 1 },
   },
   {
     slug: "tecnologia",
