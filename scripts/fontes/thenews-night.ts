@@ -31,7 +31,8 @@ const SO_EMOJI = /^[\p{Extended_Pictographic}\p{Emoji_Modifier}\s‍️ ]*$/u;
 const ROTULOS_EDITORIAIS = new Set(["NEED TO KNOW", "FOTO DO DIA", "FECHAMENTO DO MERCADO"]);
 
 /**
- * Categoria do The News (as mesmas de src/config/topicos.ts) por PALAVRAS-CHAVE — a edição noturna não traz categorias.
+ * Categoria do The News (as mesmas de src/config/topicos.ts; cada uma cai num dos 8 grupos: ECONOMIA -> Economia e política,
+ * SAÚDE e MEIO AMBIENTE -> Ciência e saúde, ESPORTES e TENDÊNCIA -> Cultura e outros assuntos) por PALAVRAS-CHAVE — a edição noturna não traz categorias.
  * É uma heurística de organização (não um fato): na dúvida devolve null. Ajuste as listas aqui se algo cair no tópico errado.
  */
 const REGRAS_CATEGORIA: [string, RegExp][] = [

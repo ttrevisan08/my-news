@@ -106,7 +106,7 @@ export type ItemTopComHistoria = ItemTop & { historia: Historia | null };
 export type ResumoSemanaCompleto = {
   coletanea: ColetaneaResumo;
   tituloTop: string;
-  top5: ItemTopComHistoria[];
+  top10: ItemTopComHistoria[];
   tituloPorTema: string;
   /** Tópicos com conteúdo, na ordem do config. */
   topicos: ResumoTopico[];
@@ -123,12 +123,12 @@ export async function obterResumoSemana(semana: string): Promise<ResumoSemanaCom
   const { content } = matter(await readFile(path.join(DIR_COLETANEAS, `${semana}.md`), "utf8"));
   const estrutura = parseColetanea(content);
   const universo = historiasDaSemana(edicoesDaSemana(await listarEdicoes(), semana));
-  const casados = casarItens(c.top5, universo);
+  const casados = casarItens(c.top10, universo);
   const topicos = c.todos.filter(temConteudo);
   const indice: ItemIndice[] = [];
   const ach = (prefixo: string) => estrutura.titulosH2.find((t) => normalizar(t).startsWith(prefixo));
-  const tituloTop = ach("top ") ?? "Top 5 da semana";
-  if (c.top5.length) indice.push({ id: slugificar(tituloTop), rotulo: tituloTop });
+  const tituloTop = ach("top ") ?? "Top 10 da semana";
+  if (c.top10.length) indice.push({ id: slugificar(tituloTop), rotulo: tituloTop });
   for (const t of topicos) {
     const meta = topicoPorSlug(t.slug);
     if (meta) indice.push({ id: t.slug, rotulo: meta.titulo });
@@ -137,7 +137,7 @@ export async function obterResumoSemana(semana: string): Promise<ResumoSemanaCom
   return {
     coletanea: c.coletanea,
     tituloTop,
-    top5: c.top5.map((item, i) => ({ ...item, historia: casados[i] })),
+    top10: c.top10.map((item, i) => ({ ...item, historia: casados[i] })),
     tituloPorTema: ach("por tema") ?? "Por tema",
     topicos,
     secoes: estrutura.secoes,
@@ -147,12 +147,12 @@ export async function obterResumoSemana(semana: string): Promise<ResumoSemanaCom
 
 export type VisaoSemana = {
   coletanea: ColetaneaResumo;
-  top5: ItemTop[];
+  top10: ItemTop[];
   /** Tópicos com conteúdo na semana, na ordem do config. */
   topicos: ResumoTopico[];
 };
 
-type Carregada = { coletanea: ColetaneaResumo; top5: ItemTop[]; todos: ResumoTopico[] };
+type Carregada = { coletanea: ColetaneaResumo; top10: ItemTop[]; todos: ResumoTopico[] };
 
 async function carregar(semana: string): Promise<Carregada | null> {
   if (!ISO.test(semana)) return null;
@@ -165,14 +165,14 @@ async function carregar(semana: string): Promise<Carregada | null> {
   const { data, content } = matter(bruto);
   const estrutura = parseColetanea(content);
   const edicoes = edicoesDaSemana(await listarEdicoes(), semana);
-  return { coletanea: meta(semana, data), top5: estrutura.top5, todos: montarTopicos(estrutura, edicoes) };
+  return { coletanea: meta(semana, data), top10: estrutura.top10, todos: montarTopicos(estrutura, edicoes) };
 }
 
 /** Destaques e tópicos de uma semana (home e páginas de tópico). */
 export async function obterSemana(semana: string): Promise<VisaoSemana | null> {
   cacheLife("max");
   const c = await carregar(semana);
-  return c ? { coletanea: c.coletanea, top5: c.top5, topicos: c.todos.filter(temConteudo) } : null;
+  return c ? { coletanea: c.coletanea, top10: c.top10, topicos: c.todos.filter(temConteudo) } : null;
 }
 
 export type TopicoDaSemana = {

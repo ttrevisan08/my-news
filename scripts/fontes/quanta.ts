@@ -2,7 +2,7 @@ import { baixarFeed, criarImagem, edicoesPorDia, parseRss, type ItemFeed } from 
 import type { Edicao, Secao } from "./thenews";
 
 /**
- * Quanta Magazine (inglês, NÃO traduzido): alimenta Ciência (matemática, física, biologia, computação).
+ * Quanta Magazine (inglês, NÃO traduzido): alimenta Ciência e saúde (matemática, física, biologia, computação).
  * RSS público https://www.quantamagazine.org/feed/ (o feed guarda poucos itens; por isso o coletor mescla por link).
  * A imagem vem do media:content do próprio feed. Fallback documentado: Nature (https://www.nature.com/nature.rss).
  */

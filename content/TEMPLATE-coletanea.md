@@ -23,32 +23,39 @@ DIRETRIZES DE ESCRITA (pode apagar este comentário ao gerar a coletânea)
 - Use só o que está em .cache/thenews/*.json; não invente fatos, números ou fontes.
 - "Para você" segue o perfil.md: priorize os interesses principais e ignore o que está em "Pouco relevante".
 - PRIORIDADE: Tecnologia e Negócios (perfil.md) recebem proporcionalmente mais espaço e profundidade:
-  * Top 5: pelo menos 1 item de Tecnologia ou Negócios (idealmente 2) quando a semana tiver notícia relevante.
+  * Top 10: pelo menos 3 itens de Tecnologia ou Negócios (idealmente 4 ou mais) quando a semana tiver notícia relevante; sem itens nem temas repetidos.
   * Por tema: "Tecnologia e IA" e "Negócios" mais ricos que a média (panorama de 2 a 3 frases, mais itens, 2 a 3 frases por item com números, nomes e o "como funciona").
   * Para você: pelo menos metade dos itens ligada a Tecnologia/Negócios.
   * Em alta no X: dê preferência aos assuntos de Tecnologia/Negócios que de fato estiverem em alta (nunca invente).
 - NUNCA omita gráficos e imagens explicativas: o site as mostra a partir de data/edicoes, mas só casa o item com a história se o link apontar a edição certa. Cite o gráfico no texto quando ele for o ponto da notícia.
-- Fontes: edições da manhã (/p/DD-MM-AAAA), The News At Night (/p/night-NNN) e Al Jazeera (só em Geopolítica e mundo). Itens do The News podem linkar manhã e noite; para a noite use "[The News At Night de DD/MM](https://thenewscc.beehiiv.com/p/night-NNN)". Fontes em inglês, SEM traduzir, cada uma com seu link: Al Jazeera (2 a 4 matérias em Geopolítica e mundo, dentro do teto de 6 itens do tópico, "([Al Jazeera](https://www.aljazeera.com/...))"; fora do Top 5 salvo se for claramente a maior notícia da semana), TechCrunch (~4 a 6 itens de tech/startups em Tecnologia e IA / Negócios, "([TechCrunch](https://techcrunch.com/...))"; podem ir ao Top 5 e a "Para você") e Quanta Magazine (~3 a 5 itens em Ciência, "([Quanta Magazine](https://www.quantamagazine.org/...))"). Conte manhã, noite e os arquivos `*-aljazeera.json`, `*-techcrunch.json` e `*-quanta.json` em `edicoes`; liste em `fontes` só as que aparecem na coletânea.
+- Fontes: edições da manhã (/p/DD-MM-AAAA), The News At Night (/p/night-NNN) e Al Jazeera (só em Geopolítica e mundo). Itens do The News podem linkar manhã e noite; para a noite use "[The News At Night de DD/MM](https://thenewscc.beehiiv.com/p/night-NNN)". Fontes em inglês, SEM traduzir, cada uma com seu link: Al Jazeera (2 a 4 matérias em Geopolítica e mundo, dentro do teto de 6 itens do tópico, "([Al Jazeera](https://www.aljazeera.com/...))"; fora do Top 10 salvo se for claramente a maior notícia da semana), TechCrunch (~4 a 6 itens de tech/startups em Tecnologia e IA / Negócios, "([TechCrunch](https://techcrunch.com/...))"; podem ir ao Top 10 e a "Para você") e Quanta Magazine (~3 a 5 itens em Ciência e saúde, "([Quanta Magazine](https://www.quantamagazine.org/...))"). Conte manhã, noite e os arquivos `*-aljazeera.json`, `*-techcrunch.json` e `*-quanta.json` em `edicoes`; liste em `fontes` só as que aparecem na coletânea.
 - Preencha o frontmatter: semana = domingo que abre a semana (AAAA-MM-DD); edicoes = número de edições usadas.
 - Mantenha as seções, os títulos e a ordem exatamente como abaixo. Os "###" de "Por tema" seguem src/config/topicos.ts.
 - Depois de escrever, rode `npm run verificar -- content/coletaneas/<domingo>.md` e corrija o que ele apontar.
 -->
 
 
-## Top 5 da semana
+## Top 10 da semana
+
+<!-- Exatamente 10 itens, do mais ao menos importante, sem repetir item nem tema. No site, os 3 primeiros ganham destaque maior e os 7 seguintes aparecem em lista compacta. Item de fonte em inglês fica em inglês: "**Short title.** One or two sentences. [TechCrunch](https://techcrunch.com/...)". -->
 
 1. **Título do item.** Resumo em 2 a 3 linhas, com as suas palavras. [Leia na edição de DD/MM](https://link-da-edicao)
-2. **Título do item.** Resumo em 2 a 3 linhas. [Leia na edição de DD/MM](https://link-da-edicao)
-3. **Título do item.** Resumo em 2 a 3 linhas. [Leia na edição de DD/MM](https://link-da-edicao)
-4. **Título do item.** Resumo em 2 a 3 linhas. [Leia na edição de DD/MM](https://link-da-edicao)
-5. **Título do item.** Resumo em 2 a 3 linhas. [Leia na edição de DD/MM](https://link-da-edicao)
+2. **Título do item.** Resumo em 2 a 3 linhas, com as suas palavras. [Leia na edição de DD/MM](https://link-da-edicao)
+3. **Título do item.** Resumo em 2 a 3 linhas, com as suas palavras. [Leia na edição de DD/MM](https://link-da-edicao)
+4. **Título do item.** Resumo em 2 a 3 linhas, com as suas palavras. [Leia na edição de DD/MM](https://link-da-edicao)
+5. **Título do item.** Resumo em 2 a 3 linhas, com as suas palavras. [Leia na edição de DD/MM](https://link-da-edicao)
+6. **Título do item.** Resumo em 2 a 3 linhas, com as suas palavras. [Leia na edição de DD/MM](https://link-da-edicao)
+7. **Título do item.** Resumo em 2 a 3 linhas, com as suas palavras. [Leia na edição de DD/MM](https://link-da-edicao)
+8. **Título do item.** Resumo em 2 a 3 linhas, com as suas palavras. [Leia na edição de DD/MM](https://link-da-edicao)
+9. **Título do item.** Resumo em 2 a 3 linhas, com as suas palavras. [Leia na edição de DD/MM](https://link-da-edicao)
+10. **Título do item.** Resumo em 2 a 3 linhas, com as suas palavras. [Leia na edição de DD/MM](https://link-da-edicao)
 
 ## Por tema
 
 <!--
 Um "###" por tópico, com o título EXATAMENTE igual ao `titulo` de src/config/topicos.ts
-(Geopolítica e mundo, Tecnologia e IA, Brasil, Política, Economia e mercado, Negócios, Saúde e ciência,
-Ciência, Clima e meio ambiente, Educação, Esportes, Cultura e curiosidades, Outros assuntos). Siga a ordem desses tópicos.
+(os 8 grupos válidos, nesta ordem: Geopolítica e mundo, Tecnologia e IA, Brasil, Economia e política, Negócios,
+Ciência e saúde, Educação, Cultura e outros assuntos). Não crie outros "###".
 Estrutura de cada tópico:
   1. Um parágrafo de PANORAMA (1 a 3 frases, com as suas palavras): o contexto, por que o assunto importou na semana.
   2. Uma lista com as principais histórias. Cada item: **título curto em negrito.** + resumo de 1 a 2 frases + link(s) da edição.
@@ -57,7 +64,10 @@ GEOPOLÍTICA E MUNDO TEM TETO: máximo 6 itens no total (The News + Al Jazeera),
 (junte as atualizações de um mesmo conflito em um item que cubra a semana; The News e Al Jazeera sobre o mesmo assunto = um item só)
 e só o que tem relevância (impacto global, econômico, tecnológico ou no Brasil). Escolha primeiro os temas, depois a melhor fonte
 (Al Jazeera: 2 a 4 itens, em inglês). O `verificar` dá ERRO se passar de 6 itens ou repetir tema.
-Omita os tópicos sem notícia na semana. Notícia de categoria sem tópico próprio vai em "### Outros assuntos".
+ECONOMIA E POLÍTICA É COMPACTA: no máximo ~8 itens curtos (1 frase cada), sem redundância (junte dólar, ajuste fiscal, juros e
+as decisões do Congresso/STF que tratam do mesmo assunto). CIÊNCIA E SAÚDE reúne saúde, ciência, clima e meio ambiente (Quanta Magazine em inglês).
+CULTURA E OUTROS ASSUNTOS reúne esportes, cultura, curiosidades e o que não couber em outro grupo.
+Omita os grupos sem notícia na semana. Notícia de categoria sem grupo próprio vai em "### Cultura e outros assuntos".
 -->
 
 ### Geopolítica e mundo
@@ -82,17 +92,14 @@ Panorama em 1 a 3 frases.
 
 - **Título curto do item.** Resumo de 1 a 2 frases. ([edição de DD/MM](https://link-da-edicao))
 
-### Política
+### Economia e política
 
-Panorama em 1 a 3 frases.
+<!-- Compacta: máx. ~8 itens curtos (1 frase), sem temas repetidos. Panorama de 1 a 2 frases. -->
 
-- **Título curto do item.** Resumo de 1 a 2 frases. ([edição de DD/MM](https://link-da-edicao))
+Panorama em 1 a 2 frases: economia e política juntas, o que mais pesou na semana.
 
-### Economia e mercado
-
-Panorama em 1 a 3 frases.
-
-- **Título curto do item.** Resumo de 1 a 2 frases. ([edição de DD/MM](https://link-da-edicao))
+- **Título curto.** Uma frase. ([edição de DD/MM](https://link-da-edicao))
+- **Título curto.** Uma frase. ([edição de DD/MM](https://link-da-edicao))
 
 ### Negócios
 
@@ -101,23 +108,12 @@ Panorama em 1 a 3 frases.
 - **Título curto do item.** Resumo de 1 a 2 frases. ([edição de DD/MM](https://link-da-edicao))
 - **Short TechCrunch startup title.** One or two sentences in English (rodadas, aquisições). ([TechCrunch](https://techcrunch.com/...))
 
-### Saúde e ciência
+### Ciência e saúde
 
-Panorama em 1 a 3 frases.
+Panorama em 1 a 3 frases, em português (saúde, ciência, clima e meio ambiente).
 
 - **Título curto do item.** Resumo de 1 a 2 frases. ([edição de DD/MM](https://link-da-edicao))
-
-### Ciência
-
-Panorama em 1 a 3 frases, em português.
-
 - **Short Quanta title.** One or two sentences in English, not translated (~3 a 5 itens por semana). ([Quanta Magazine](https://www.quantamagazine.org/...))
-
-### Clima e meio ambiente
-
-Panorama em 1 a 3 frases.
-
-- **Título curto do item.** Resumo de 1 a 2 frases. ([edição de DD/MM](https://link-da-edicao))
 
 ### Educação
 
@@ -125,15 +121,9 @@ Panorama em 1 a 3 frases.
 
 - **Título curto do item.** Resumo de 1 a 2 frases. ([edição de DD/MM](https://link-da-edicao))
 
-### Esportes
+### Cultura e outros assuntos
 
-Panorama em 1 a 3 frases.
-
-- **Título curto do item.** Resumo de 1 a 2 frases. ([edição de DD/MM](https://link-da-edicao))
-
-### Cultura e curiosidades
-
-Panorama em 1 a 3 frases.
+Panorama em 1 a 3 frases (esportes, cultura, curiosidades e assuntos sem grupo próprio).
 
 - **Título curto do item.** Resumo de 1 a 2 frases. ([edição de DD/MM](https://link-da-edicao))
 

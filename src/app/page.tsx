@@ -25,7 +25,7 @@ export default async function Home() {
     );
   }
 
-  const { coletanea, top5, topicos } = visao;
+  const { coletanea, top10, topicos } = visao;
   // Focos do leitor (config: `destaque`) vêm primeiro e não se repetem na grade "Por assunto".
   const focos = topicos.flatMap((resumo) => {
     const topico = topicoPorSlug(resumo.slug);
@@ -56,7 +56,7 @@ export default async function Home() {
         </section>
       )}
 
-      <DestaquesSemana itens={top5} semana={coletanea.semana} />
+      <DestaquesSemana itens={top10} semana={coletanea.semana} />
 
       <section aria-labelledby="assuntos" className="mt-10">
         <h2 id="assuntos" className="font-serif text-2xl font-bold">

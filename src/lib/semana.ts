@@ -1,6 +1,6 @@
 import type { ColetaneaEstruturada, ItemTopico } from "./coletanea-parser";
 import { somarDias } from "./formatar";
-import { CATEGORIAS_SEM_TOPICO_ESPERADO } from "../config/topicos";
+import { CATEGORIAS_SEM_TOPICO_ESPERADO, type Topico } from "../config/topicos";
 import { classificarCategoria, normalizar, TODOS_TOPICOS } from "./topicos";
 import type { Edicao, Manchete } from "./conteudo";
 import { casarItens, type Historia } from "./casar";
@@ -61,11 +61,13 @@ function textoTemaManchete(m: Manchete): string {
  * (The News, depois maior pontuação geopolítica, depois a mais recente).
  */
 function aplicarLimite(
+  topico: Topico,
   limite: { total: number; porTema: number },
   itens: ItemTopico[],
   casados: (Historia | null)[],
   porDia: ManchetesDia[],
 ): { dias: ManchetesDia[]; extras: number; cortadas: number } {
+  const geo = topico.slug === "geopolitica";
   const usadas = new Set(casados.flatMap((h) => (h ? [chave(h.data, h.manchete, h.fonte)] : [])));
   type Cand = { d: ManchetesDia; m: Manchetes; pontos: number };
   const candidatos: Cand[] = [];
@@ -75,10 +77,13 @@ function aplicarLimite(
       if (usadas.has(chave(d.data, m.manchete, d.fonte))) continue;
       restantes++;
       if (PANORAMA_GERAL.test(m.manchete)) continue;
-      if (d.fonte === "al-jazeera" && ehRuidoGeo(m.manchete, m.texto ?? "")) continue;
-      const corpo = (m.texto ?? "").slice(0, 600);
-      const pontos = pontuar(m.manchete, corpo);
-      if (pontos < MIN_PONTOS_EXTRA) continue;
+      // o filtro e a pontuação de relevância são geopolíticos: só valem em Geopolítica e mundo
+      let pontos = 0;
+      if (geo) {
+        if (d.fonte === "al-jazeera" && ehRuidoGeo(m.manchete, m.texto ?? "")) continue;
+        pontos = pontuar(m.manchete, (m.texto ?? "").slice(0, 600));
+        if (pontos < MIN_PONTOS_EXTRA) continue;
+      }
       candidatos.push({ d, m, pontos: pontos + (ehFonteEn(d) ? 0 : BONUS_THE_NEWS) });
     }
   }
@@ -105,7 +110,7 @@ function aplicarLimite(
 
 const esperadas = new Set(CATEGORIAS_SEM_TOPICO_ESPERADO.map(normalizar));
 
-/** Categorias presentes nas edições que não estão mapeadas nem ignoradas (caem em "Outros assuntos"). */
+/** Categorias presentes nas edições que não estão mapeadas nem ignoradas (caem em "Cultura e outros assuntos"). */
 export function categoriasNaoMapeadas(edicoes: Edicao[]): string[] {
   const set = new Set<string>();
   for (const e of edicoes) {
@@ -142,7 +147,7 @@ export function montarTopicos(
     let agrupadas = 0;
     if (topico.limite && total) {
       // curados sempre aparecem (casados ou como texto); o resto passa pelo filtro de tema e de teto
-      const r = aplicarLimite(topico.limite, itens, casados, porDia);
+      const r = aplicarLimite(topico, topico.limite, itens, casados, porDia);
       diasTopico = r.dias;
       agrupadas = r.cortadas;
       total = itens.length + r.extras;
@@ -164,7 +169,7 @@ export function montarTopicos(
 
 export const temConteudo = (t: ResumoTopico) => t.historias > 0 || t.panorama !== null;
 
-/** Todas as histórias das edições da semana (dia e link incluídos), para casar com o Top 5. */
+/** Todas as histórias das edições da semana (dia e link incluídos), para casar com o Top 10. */
 export function historiasDaSemana(edicoes: Edicao[]): Historia[] {
   return edicoes.flatMap((e) => e.manchetes.map((m) => ({ ...m, data: e.data, link: m.link ?? e.link, fonte: e.fonte })));
 }

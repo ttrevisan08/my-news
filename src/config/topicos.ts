@@ -28,7 +28,7 @@ export type Topico = {
   /**
    * Teto de cartões do tópico (opcional; sem ele o tópico mostra tudo). Os itens curados da coletânea sempre aparecem;
    * as manchetes brutas do índice só completam até `total` cartões e no máximo `porTema` por tema/conflito
-   * (um tema que já tem item curado ou manchete mantida não entra de novo). Usado em Geopolítica e mundo.
+   * (um tema que já tem item curado ou manchete mantida não entra de novo). Usado em Geopolítica e mundo e, de forma compacta, em Economia e política.
    */
   limite?: { total: number; porTema: number };
 };
@@ -61,20 +61,14 @@ export const TOPICOS: readonly Topico[] = [
     categorias: ["BRASIL"],
   },
   {
-    slug: "politica",
-    titulo: "Política",
-    descricao: "Governo, Congresso, STF e os bastidores do poder.",
+    slug: "economia-politica",
+    titulo: "Economia e política",
+    descricao: "Dólar, juros, contas públicas e os bastidores do poder, em versão compacta.",
     emoji: "🏛️",
     cor: { claro: "#b91c1c", escuro: "#fca5a5" },
-    categorias: ["POLÍTICA"],
-  },
-  {
-    slug: "economia",
-    titulo: "Economia e mercado",
-    descricao: "Dólar, juros, contas públicas e o humor dos mercados.",
-    emoji: "📈",
-    cor: { claro: "#4d7c0f", escuro: "#bef264" },
-    categorias: ["ECONOMIA"],
+    categorias: ["ECONOMIA", "POLÍTICA"],
+    // seção compacta: poucos cartões e no máximo 2 por tema
+    limite: { total: 8, porTema: 2 },
   },
   {
     slug: "negocios",
@@ -86,28 +80,12 @@ export const TOPICOS: readonly Topico[] = [
     destaque: true,
   },
   {
-    slug: "saude",
-    titulo: "Saúde e ciência",
-    descricao: "Medicina, pesquisa e qualidade de vida.",
-    emoji: "🩺",
-    cor: { claro: "#be185d", escuro: "#f9a8d4" },
-    categorias: ["SAÚDE"],
-  },
-  {
-    slug: "ciencia",
-    titulo: "Ciência",
-    descricao: "Matemática, física, biologia e computação: descobertas e ideias, no original em inglês (Quanta Magazine).",
+    slug: "ciencia-saude",
+    titulo: "Ciência e saúde",
+    descricao: "Medicina, clima e meio ambiente, matemática, física, biologia e computação (Quanta Magazine, no original em inglês).",
     emoji: "🔬",
     cor: { claro: "#0f766e", escuro: "#5eead4" },
-    categorias: ["QUANTA", "CIÊNCIA"],
-  },
-  {
-    slug: "clima",
-    titulo: "Clima e meio ambiente",
-    descricao: "Mudança climática, energia e a conta ambiental.",
-    emoji: "🌱",
-    cor: { claro: "#0369a1", escuro: "#7dd3fc" },
-    categorias: ["MEIO AMBIENTE"],
+    categorias: ["SAÚDE", "QUANTA", "CIÊNCIA", "MEIO AMBIENTE"],
   },
   {
     slug: "educacao",
@@ -118,38 +96,26 @@ export const TOPICOS: readonly Topico[] = [
     categorias: ["EDUCAÇÃO"],
   },
   {
-    slug: "esportes",
-    titulo: "Esportes",
-    descricao: "Resultados, títulos e as histórias das quadras e dos gramados.",
-    emoji: "⚽",
-    cor: { claro: "#0e7490", escuro: "#67e8f9" },
-    categorias: ["ESPORTES"],
-  },
-  {
     slug: "cultura",
-    titulo: "Cultura e curiosidades",
-    descricao: "Tendências, comportamento e assuntos que viralizaram.",
+    titulo: "Cultura e outros assuntos",
+    descricao: "Esportes, tendências, comportamento, curiosidades e tudo o que não tem um grupo próprio.",
     emoji: "✨",
     cor: { claro: "#a21caf", escuro: "#f0abfc" },
-    categorias: ["TENDÊNCIA", "TENDÊNCIAS", "TRENDING", "ENTRETENIMENTO", "VARIEDADES", "CURTINHAS", "DICAS", "HAPPY HOUR", "FOTO DO DIA", "MÍDIA"],
+    categorias: ["ESPORTES", "TENDÊNCIA", "TENDÊNCIAS", "TRENDING", "ENTRETENIMENTO", "VARIEDADES", "CURTINHAS", "DICAS", "HAPPY HOUR", "FOTO DO DIA", "MÍDIA"],
   },
 ];
 
-/** Recebe toda categoria que não estiver mapeada acima (só aparece quando tem conteúdo). */
-export const TOPICO_FALLBACK: Topico = {
-  slug: "outros",
-  titulo: "Outros assuntos",
-  descricao: "Notícias de categorias que ainda não têm um tópico próprio.",
-  emoji: "🗂️",
-  cor: { claro: "#57534e", escuro: "#d6d3d1" },
-  categorias: [],
-};
+/**
+ * Recebe toda categoria que não estiver mapeada acima. É o último grupo da lista ("Cultura e outros assuntos"),
+ * a mesma entrada de TOPICOS (sem duplicar): só aparece quando tem conteúdo.
+ */
+export const TOPICO_FALLBACK: Topico = TOPICOS[TOPICOS.length - 1];
 
 /** Categorias do The News que não entram nas páginas de tópico (QUICK TAKES é simplesmente ignorada). */
 export const CATEGORIAS_IGNORADAS: readonly string[] = ["ABERTURA", "QUICK TAKES", "NEED TO KNOW", "ANTES DE COMEÇAR", "PESQUISA DO TIME", "BREAKING", "CHARADA DO DIA", "NÚMERO DO DIA COM LILLY"];
 
 /**
- * Categorias que de propósito não têm tópico: caem em "Outros assuntos" sem gerar aviso no `verificar`.
+ * Categorias que de propósito não têm tópico: caem em "Cultura e outros assuntos" sem gerar aviso no `verificar`.
  * "NIGHT" = notícia da edição noturna que a heurística de scripts/fontes/thenews-night.ts não soube classificar.
  */
 export const CATEGORIAS_SEM_TOPICO_ESPERADO: readonly string[] = ["NIGHT"];

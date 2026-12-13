@@ -26,9 +26,9 @@ export type SecaoTopico = {
 export type SecaoGenerica = { titulo: string; id: string; html: string };
 
 export type ColetaneaEstruturada = {
-  top5: ItemTop[];
+  top10: ItemTop[];
   topicos: Record<string, SecaoTopico | undefined>;
-  /** Seções "##" além de "Top 5" e "Por tema" (Temas recorrentes, Para você...), na ordem do arquivo. */
+  /** Seções "##" além de "Top 10" e "Por tema" (Temas recorrentes, Para você...), na ordem do arquivo. */
   secoes: SecaoGenerica[];
   /** Títulos "##" encontrados, na ordem do arquivo. */
   titulosH2: string[];
@@ -200,7 +200,7 @@ function secaoTopico(tokens: Token[]): SecaoTopico {
  */
 export function parseColetanea(markdown: string): ColetaneaEstruturada {
   const saida: ColetaneaEstruturada = {
-    top5: [],
+    top10: [],
     topicos: {},
     secoes: [],
     titulosH2: [],
@@ -221,7 +221,7 @@ export function parseColetanea(markdown: string): ColetaneaEstruturada {
 
     if (chave.startsWith("top ")) {
       for (const t of bloco.tokens) {
-        if (t.type === "list") saida.top5.push(...(t as Tokens.List).items.map(itemTop));
+        if (t.type === "list") saida.top10.push(...(t as Tokens.List).items.map(itemTop));
       }
     } else if (chave === "por tema") {
       for (const sub of dividirPorHeading(bloco.tokens, 3)) {
@@ -251,7 +251,7 @@ export function parseColetanea(markdown: string): ColetaneaEstruturada {
 export type ItemIndice = { id: string; rotulo: string };
 
 /**
- * Índice (sumário) de uma coletânea, na ordem de leitura: Top 5, cada tópico de "Por tema"
+ * Índice (sumário) de uma coletânea, na ordem de leitura: Top 10, cada tópico de "Por tema"
  * e as demais seções "##". Os ids são os mesmos que o renderizador coloca nos títulos.
  * Seções ausentes ficam de fora.
  */

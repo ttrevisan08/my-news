@@ -16,8 +16,8 @@ export function slugificar(texto: string): string {
     .replace(/^-+|-+$/g, "");
 }
 
-/** Todos os tópicos, na ordem de exibição, com o fallback por último. */
-export const TODOS_TOPICOS: readonly Topico[] = [...TOPICOS, TOPICO_FALLBACK];
+/** Todos os tópicos, na ordem de exibição (o fallback é o último da lista, sem duplicar). */
+export const TODOS_TOPICOS: readonly Topico[] = TOPICOS;
 
 const porCategoria = new Map<string, Topico>(
   TOPICOS.flatMap((t) => t.categorias.map((c) => [normalizar(c), t] as const)),

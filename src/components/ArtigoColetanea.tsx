@@ -7,7 +7,7 @@ import { estiloTopico } from "./estiloTopico";
 import { HistoriasTopico } from "./HistoriasTopico";
 import { ImagemZoom } from "./ImagemZoom";
 
-/** Resumo da semana: coletânea (Top 5, panorama por tema, demais seções) + histórias do índice com imagem e explicação. */
+/** Resumo da semana: coletânea (Top 10, panorama por tema, demais seções) + histórias do índice com imagem e explicação. */
 export function ArtigoColetanea({ r }: { r: ResumoSemanaCompleto }) {
   const c = r.coletanea;
   return (
@@ -20,25 +20,29 @@ export function ArtigoColetanea({ r }: { r: ResumoSemanaCompleto }) {
         {c.fontes.length > 0 && <> · {c.fontes.join(", ")}</>}
       </p>
 
-      {r.top5.length > 0 && (
+      {r.top10.length > 0 && (
         <section className="mt-10">
           <h2 id={slugificar(r.tituloTop)} className="titulo-secao">
             {r.tituloTop}
           </h2>
           <ol className="mt-4 space-y-4">
-            {r.top5.map((item, i) => {
+            {r.top10.map((item, i) => {
+              const compacto = i >= 3; // 1 a 3 em destaque maior; 4 a 10 compactos
               const imagens = item.historia?.imagens ?? [];
               const [capa, ...extras] = imagens;
               const capaFigura = capa ? tipoDaImagem(capa, 0) === "grafico" : false;
               const nome = item.historia?.manchete ?? item.titulo;
               return (
-                <li key={i} className="flex gap-4 rounded-2xl border border-line bg-card p-4">
-                  <span aria-hidden className="mt-0.5 w-4 shrink-0 text-sm font-bold text-accent">
+                <li
+                  key={i}
+                  className={`flex gap-4 rounded-2xl border border-line bg-card ${compacto ? "p-3 sm:p-4" : "p-4 sm:p-5"}`}
+                >
+                  <span aria-hidden className={`mt-0.5 shrink-0 font-bold text-accent ${compacto ? "w-5 text-sm" : "w-6 text-base"}`}>
                     {i + 1}
                   </span>
                   <div className="min-w-0 flex-1 sm:flex sm:flex-row-reverse sm:gap-5">
                     {capa && (
-                      <div className={`mb-3 sm:mb-0 sm:shrink-0 ${capaFigura ? "sm:w-60" : "sm:w-44"}`}>
+                      <div className={`mb-3 sm:mb-0 sm:shrink-0 ${capaFigura ? (compacto ? "sm:w-48" : "sm:w-60") : compacto ? "sm:w-32" : "sm:w-44"}`}>
                         <ImagemZoom
                           url={capa.url}
                           credito={capa.credito}
@@ -50,7 +54,7 @@ export function ArtigoColetanea({ r }: { r: ResumoSemanaCompleto }) {
                       </div>
                     )}
                     <div className="min-w-0 flex-1">
-                      <div className="prose text-[16px] leading-relaxed [&_p]:m-0" dangerouslySetInnerHTML={{ __html: item.html }} />
+                      <div className={`prose [&_p]:m-0 ${compacto ? "text-[15px] leading-snug" : "text-[17px] leading-relaxed"}`} dangerouslySetInnerHTML={{ __html: item.html }} />
                       {extras.length > 0 && (
                         <ul aria-label={`Gráficos e imagens: ${nome}`} className="mt-3 grid max-w-md grid-cols-2 gap-3">
                           {extras.map((img) => (

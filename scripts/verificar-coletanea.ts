@@ -21,10 +21,12 @@ export const LIMITE_GEOPOLITICA = 6;
 export const MAX_AL_JAZEERA_GEOPOLITICA = 4;
 /** Tópicos que não são foco do leitor (Tecnologia e IA, Negócios) com mais itens que isso geram AVISO. */
 export const LIMITE_ALTO_OUTROS = 10;
+/** "Economia e política" é uma seção compacta: acima disso gera AVISO. */
+export const LIMITE_ECONOMIA_POLITICA = 8;
 const TOPICOS_SEM_TETO = new Set(["tecnologia", "negocios"]);
 
 const SECOES_OBRIGATORIAS = [
-  "Top 5 da semana",
+  "Top 10 da semana",
   "Por tema",
   "Temas recorrentes",
   "Para você",
@@ -84,11 +86,21 @@ if (ordem.every((i) => i >= 0) && ordem.some((v, i) => i > 0 && v < ordem[i - 1]
   avisos.push("as seções \"##\" não estão na ordem do template.");
 }
 
-if (est.top5.length !== 5) erros.push(`"Top 5 da semana" tem ${est.top5.length} itens (esperado: 5).`);
-est.top5.forEach((t, i) => {
-  if (!t.links.length) erros.push(`Top 5, item ${i + 1} ("${t.titulo}"): sem link para a edição.`);
-  if (!t.texto) avisos.push(`Top 5, item ${i + 1}: sem texto além do título em negrito.`);
+export const ITENS_TOP = 10;
+if (est.top10.length !== ITENS_TOP) erros.push(`"Top 10 da semana" tem ${est.top10.length} itens (esperado: exatamente ${ITENS_TOP}).`);
+est.top10.forEach((t, i) => {
+  if (!t.links.length) erros.push(`Top 10, item ${i + 1} ("${t.titulo}"): sem link para a edição.`);
+  if (!t.texto) avisos.push(`Top 10, item ${i + 1}: sem texto além do título em negrito.`);
 });
+{
+  const vistos = new Map<string, number>();
+  est.top10.forEach((t, i) => {
+    const k = normalizar(t.titulo);
+    const antes = vistos.get(k);
+    if (antes !== undefined) erros.push(`Top 10: itens ${antes + 1} e ${i + 1} repetem o título "${t.titulo}".`);
+    else vistos.set(k, i);
+  });
+}
 
 for (const t of est.topicosDesconhecidos) {
   erros.push(`"### ${t}" em "Por tema" não corresponde a nenhum tópico. Use o título exato de src/config/topicos.ts.`);
@@ -119,7 +131,10 @@ for (const t of comConteudo) {
   if (!s.panorama) avisos.push(`${t.titulo}: falta o parágrafo de Panorama antes da lista.`);
   else if (s.panorama.replace(/<[^>]+>/g, "").length > 600) avisos.push(`${t.titulo}: Panorama muito longo (use 1 a 3 frases).`);
   if (!s.itens.length) erros.push(`${t.titulo}: sem itens (omita o tópico se não houve notícia).`);
-  if (t.slug !== "geopolitica" && !TOPICOS_SEM_TETO.has(t.slug) && s.itens.length > LIMITE_ALTO_OUTROS) {
+  if (t.slug === "economia-politica" && s.itens.length > LIMITE_ECONOMIA_POLITICA) {
+    avisos.push(`${t.titulo}: ${s.itens.length} itens; a seção é compacta (máximo ~${LIMITE_ECONOMIA_POLITICA}, itens curtos, sem temas repetidos).`);
+  }
+  if (t.slug !== "geopolitica" && t.slug !== "economia-politica" && !TOPICOS_SEM_TETO.has(t.slug) && s.itens.length > LIMITE_ALTO_OUTROS) {
     avisos.push(`${t.titulo}: ${s.itens.length} itens (mais de ${LIMITE_ALTO_OUTROS}); só Tecnologia e IA e Negócios devem ser maiores que a média. Considere consolidar.`);
   }
 }
@@ -176,7 +191,7 @@ if (!edicoes.length) {
 
 console.log(`Verificando ${arquivo}`);
 console.log(
-  `  Top 5: ${est.top5.length} | tópicos: ${comConteudo.length} (${comConteudo.map((t) => t.slug).join(", ") || "nenhum"}) | edições no índice: ${edicoes.length}`,
+  `  Top 10: ${est.top10.length} | tópicos: ${comConteudo.length} (${comConteudo.map((t) => t.slug).join(", ") || "nenhum"}) | edições no índice: ${edicoes.length}`,
 );
 for (const m of infos) console.log(`INFO  ${m}`);
 for (const m of avisos) console.log(`AVISO ${m}`);
