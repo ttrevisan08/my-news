@@ -1,0 +1,81 @@
+{
+  "data": "2026-12-14",
+  "fonte": "the-news-night",
+  "titulo": "The News At Night #371 — 14/12/2026",
+  "link": "https://thenewscc.beehiiv.com/p/night-371",
+  "categorias": [
+    "MUNDO",
+    "BRASIL",
+    "NEGÓCIOS",
+    "NEED TO KNOW",
+    "FOTO DO DIA",
+    "ECONOMIA"
+  ],
+  "manchetes": [
+    {
+      "categoria": "MUNDO",
+      "manchete": "Tacada diplomática",
+      "imagens": [],
+      "texto": "O G20 começou hoje em Miami, num lugar nada comum: o Trump National Doral, o clube de golfe de Donald Trump. O grupo reúne as maiores economias do mundo, que somam cerca de 85% do PIB global, e o encontro vai até amanhã.\n\nOs EUA querem focar em crescimento econômico com menos regulação, energia e AI — com tarifas e China no centro das conversas. A África do Sul, membro fundador, ficou de fora, e a Polônia, que nem é membro, ganhou convite.\n\nE o Brasil? É o primeiro G20 de Lula ao lado de Trump depois das eleições, mas não há reunião marcada entre os dois. Lula deve se encontrar com Xi Jinping, Canadá e México, e o governo já avisou que pode rejeitar o texto final proposto pelos EUA se ele contrariar as posições brasileiras. (Aprofunde)"
+    },
+    {
+      "categoria": "BRASIL",
+      "manchete": "Login antes do embarque",
+      "imagens": [],
+      "texto": "A partir de hoje, o formulário de pedido de passaporte no site da Polícia Federal só pode ser preenchido com login no gov.br, e a conta precisa ser nível bronze ou superior. A regra vale para todos os brasileiros que pedirem um passaporte novo.\n\nNa prática: Como o sistema da PF agora conversa com o do governo, parte dos dados é preenchida automaticamente com o que já está na sua conta gov.br.\n\nSegundo a PF, isso agiliza o processo, reduz a digitação e diminui a chance de erro no preenchimento. Por outro lado, críticos apontaram um rastreio maior de informações e falta de privacidade ao obrigar o cruzamento de dados sem necessidade. (Aprofunde)"
+    },
+    {
+      "categoria": "BRASIL",
+      "manchete": "Visualização única",
+      "imagens": [],
+      "texto": "Mensagens no celular de Daniel Vorcaro, reveladas pelo UOL, mostram que o ex-banqueiro combinou um encontro com Moraes e sugeriu chamar os senadores Davi Alcolumbre e Rodrigo Pacheco. Isso em out/2025, menos de um mês antes da prisão.\n\nVorcaro escrevia no bloco de notas, tirava print e mandava como imagem de visualização única. Foram 54 mensagens assim para Moraes, cujas respostas não foram recuperadas.\n\nO outro lado: Pacheco, hoje no TCU, disse não ter \"relação próxima\" com Vorcaro. Moraes e Alcolumbre não comentaram, e a defesa do ex-banqueiro questiona a integridade do conteúdo do celular. (Aprofunde)"
+    },
+    {
+      "categoria": "NEGÓCIOS",
+      "manchete": "Perplexity faz nova captação e atinge avaliação de US$ 35 bilhões",
+      "imagens": [],
+      "texto": ""
+    },
+    {
+      "categoria": "BRASIL",
+      "manchete": "STF forma maioria para proibir delegados em gabinetes do Supremo; Mendonça suspendeu julgamento",
+      "imagens": [],
+      "texto": ""
+    },
+    {
+      "categoria": "MUNDO",
+      "manchete": "Israel sinaliza retomada de diálogo com Brasil após Itamaraty reconhecer vitória de Eisenkot como novo premiê",
+      "imagens": [],
+      "texto": ""
+    },
+    {
+      "categoria": "BRASIL",
+      "manchete": "Paulo Guedes se recusa a depor à PF em investigação sobre suposta pirâmide",
+      "imagens": [],
+      "texto": ""
+    },
+    {
+      "categoria": "NEED TO KNOW",
+      "manchete": "Need to know",
+      "imagens": [],
+      "texto": "• Raoni, líder indígena que levou a defesa da Amazônia a governantes, morre aos 94 anos\n\n• Governo argentino, de Milei, classifica PCC e Comando Vermelho como organizações terroristas\n\n• Caso Master: parecer da PGR sobre ministros deve ficar para 2027"
+    },
+    {
+      "categoria": "FOTO DO DIA",
+      "manchete": "Foto do dia",
+      "imagens": [
+        {
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/3d79736b-16a8-4cdd-bc92-f8eca6d63923/image.png?t=1797265384",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "Um incêndio atingiu quatro imóveis comerciais na região da 25 de Março, no centro de São Paulo, na madrugada desta segunda. O fogo destruiu mais de 30 lojas e deixou um prédio de sete andares com risco de desabar, a 11 dias do Natal. (Imagem: Paulo Pinto | Agência Brasil)"
+    },
+    {
+      "categoria": "ECONOMIA",
+      "manchete": "Fechamento do mercado",
+      "imagens": [],
+      "texto": "DÓLAR: +0,41% | R$ 5,77 · BITCOIN: -2,42% | US$ 46.414 · EURO: +0,04% | R$ 6,20 · IBOVESPA: -0,87% | 163.742 pts · S&P 500: -1,15% | 6.984,58 pts · NASDAQ: -1,18% | 23.308,75 pts"
+    }
+  ]
+}

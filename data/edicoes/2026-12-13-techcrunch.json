@@ -98,6 +98,19 @@
       ],
       "texto": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
       "link": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/"
+    },
+    {
+      "categoria": "TECHCRUNCH",
+      "manchete": "There’s more to the AI Viking slop that’s circulating on the internet",
+      "imagens": [
+        {
+          "url": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-839345540.jpg?resize=1200,800",
+          "credito": "TechCrunch",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
+      "link": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-on-the-internet/"
     }
   ]
 }

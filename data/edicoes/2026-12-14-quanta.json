@@ -1,0 +1,25 @@
+{
+  "data": "2026-12-14",
+  "fonte": "quanta",
+  "titulo": "Quanta Magazine — 14/12/2026",
+  "link": "https://www.quantamagazine.org/",
+  "categorias": [
+    "QUANTA"
+  ],
+  "manchetes": [
+    {
+      "categoria": "QUANTA",
+      "manchete": "A Protein-Folding Expert Would Like a Word With Mathematicians",
+      "imagens": [
+        {
+          "url": "https://www.quantamagazine.org/wp-content/uploads/2026/12/M-Alquaraishi-cr.Karen-Dias-Default.webp",
+          "alt": "A Protein-Folding Expert Would Like a Word With Mathematicians",
+          "credito": "Quanta Magazine",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "Mohammed AlQuraishi lived through the AI apocalypse in structural biology. He shares his thoughts on interpretability, the frontier, and what it means to do science in this new world.",
+      "link": "https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/"
+    }
+  ]
+}

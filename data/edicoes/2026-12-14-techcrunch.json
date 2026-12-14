@@ -1,0 +1,181 @@
+{
+  "data": "2026-12-14",
+  "fonte": "techcrunch",
+  "titulo": "TechCrunch — 14/12/2026",
+  "link": "https://techcrunch.com/",
+  "categorias": [
+    "TECHCRUNCH STARTUPS",
+    "TECHCRUNCH"
+  ],
+  "manchetes": [
+    {
+      "categoria": "TECHCRUNCH STARTUPS",
+      "manchete": "Kodiak AI makes the leap to commercial driverless trucking on public highways",
+      "imagens": [
+        {
+          "url": "https://techcrunch.com/wp-content/uploads/2026/12/Kodiak_Driverless_3_1.jpg?resize=1200,675",
+          "credito": "TechCrunch",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "A driverless big rig is carrying goods daily for Ikea on a stretch of highway in Texas without a human safety operator behind the wheel.",
+      "link": "https://techcrunch.com/2026/12/14/kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-highways/"
+    },
+    {
+      "categoria": "TECHCRUNCH STARTUPS",
+      "manchete": "Perplexity raises at $35 billion valuation with participation from Nvidia",
+      "imagens": [
+        {
+          "url": "https://techcrunch.com/wp-content/uploads/2025/01/GettyImages-2181313521.jpg?w=1024",
+          "credito": "TechCrunch",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "Perplexity's pivot to enterprise AI is working.",
+      "link": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/"
+    },
+    {
+      "categoria": "TECHCRUNCH",
+      "manchete": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+      "imagens": [
+        {
+          "url": "https://techcrunch.com/wp-content/uploads/2026/12/Hero-Video-Thumnail-e1797274362137.png?w=1024",
+          "credito": "TechCrunch",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "Skydive allows you to control your computer by speaking to OpenAI's models directly.",
+      "link": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/"
+    },
+    {
+      "categoria": "TECHCRUNCH",
+      "manchete": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
+      "imagens": [
+        {
+          "url": "https://techcrunch.com/wp-content/uploads/2026/12/Apple-Siri-AI-hero_big.jpg.large_2x.jpg?resize=1200,800",
+          "credito": "TechCrunch",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices.",
+      "link": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/"
+    },
+    {
+      "categoria": "TECHCRUNCH STARTUPS",
+      "manchete": "ClickHouse raises $500M at $25B valuation from Goldman Sachs",
+      "imagens": [
+        {
+          "url": "https://techcrunch.com/wp-content/uploads/2026/05/Screenshot-2026-05-27-at-5.53.09-AM.png?resize=1200,788",
+          "credito": "TechCrunch",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "With this latest raise, ClickHouse, a database-for-agents startup, has seen its valuation leap from $15 billion to $25 billion in about a year.",
+      "link": "https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs/"
+    },
+    {
+      "categoria": "TECHCRUNCH STARTUPS",
+      "manchete": "Antares Nuclear has raised $935M in less than 5 months as AI power demand continues to rise",
+      "imagens": [
+        {
+          "url": "https://techcrunch.com/wp-content/uploads/2026/07/Antares_Factory-Floor_1.jpg?resize=1200,502",
+          "credito": "TechCrunch",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "Fission startup Antares Nuclear just announced a $465 million Series D, fueling its plans to build small modular reactors for the U.S. military.",
+      "link": "https://techcrunch.com/2026/12/14/antares-nuclear-has-raised-935m-in-less-than-5-months-as-ai-power-demand-continues-to-rise/"
+    },
+    {
+      "categoria": "TECHCRUNCH",
+      "manchete": "Disney+ will soon include TikTok videos from fans and creators",
+      "imagens": [
+        {
+          "url": "https://techcrunch.com/wp-content/uploads/2026/12/TikTok-on-Disney-Header.png?resize=1200,675",
+          "credito": "TechCrunch",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "The partnership kicks off with fan videos about \"Avengers: Doomsday.\" Select creators will also be invited to Disney’s Creator Ambassador Program.",
+      "link": "https://techcrunch.com/2026/12/14/disney-will-soon-include-tiktok-videos-from-fans-and-creators/"
+    },
+    {
+      "categoria": "TECHCRUNCH STARTUPS",
+      "manchete": "Microsoft is investigating a new outage affecting Microsoft 365 services, including Teams",
+      "imagens": [
+        {
+          "url": "https://techcrunch.com/wp-content/uploads/2026/11/ms-outage-hero-2304360163.jpg?resize=1200,894",
+          "credito": "TechCrunch",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "Microsoft says most reports are coming from Europe as it works to restore access to Teams, SharePoint, OneDrive, and other services.",
+      "link": "https://techcrunch.com/2026/12/14/microsoft-is-investigating-a-new-outage-affecting-microsoft-365-services-including-teams/"
+    },
+    {
+      "categoria": "TECHCRUNCH STARTUPS",
+      "manchete": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
+      "imagens": [
+        {
+          "url": "https://techcrunch.com/wp-content/uploads/2026/12/IMG_0810.jpeg?resize=1200,450",
+          "credito": "TechCrunch",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "Cooling AI chips has become one of the industry’s most stubborn and expensive bottlenecks.",
+      "link": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/"
+    },
+    {
+      "categoria": "TECHCRUNCH",
+      "manchete": "Google’s new Gemini agent takes on Muse and Instinct",
+      "imagens": [
+        {
+          "url": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-14-at-6.47.59-PM.jpg?resize=1200,672",
+          "credito": "TechCrunch",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea.",
+      "link": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/"
+    },
+    {
+      "categoria": "TECHCRUNCH STARTUPS",
+      "manchete": "Vay is bringing its remotely driven cars to robotaxi country",
+      "imagens": [
+        {
+          "url": "https://techcrunch.com/wp-content/uploads/2026/12/Vay-x-Austin_1.jpg?resize=1200,800",
+          "credito": "TechCrunch",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "The startup is expanding its driverless car-sharing business beyond Las Vegas to Austin.",
+      "link": "https://techcrunch.com/2026/12/14/vay-is-bringing-its-remotely-driven-cars-to-robotaxi-country/"
+    },
+    {
+      "categoria": "TECHCRUNCH",
+      "manchete": "A fresh wave of AI-led hacks hit dozens of US government websites",
+      "imagens": [
+        {
+          "url": "https://techcrunch.com/wp-content/uploads/2023/01/artemis-i-sls-launch.jpg?resize=1200,711",
+          "credito": "TechCrunch",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "A newly discovered security flaw in Microsoft-made web servers allows hackers to break into vulnerable government domains and websites with ease. Researchers say there are hundreds of exposed systems.",
+      "link": "https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites/"
+    },
+    {
+      "categoria": "TECHCRUNCH",
+      "manchete": "This iPhone app re-creates the iPod — and turns the Duo into an iTunes library",
+      "imagens": [
+        {
+          "url": "https://techcrunch.com/wp-content/uploads/2026/12/PodTunes-Years-Four-Pods-3840x2160-1.png?resize=1200,675",
+          "credito": "TechCrunch",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "PodTunes re-creates four iPod designs on the iPhone and uses the Duo’s foldable screen to turn its music library into a desktop-style interface.",
+      "link": "https://techcrunch.com/2026/12/14/this-iphone-app-recreates-the-ipod-and-turns-the-duo-into-an-itunes-library/"
+    }
+  ]
+}

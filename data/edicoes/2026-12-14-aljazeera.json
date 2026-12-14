@@ -1,0 +1,53 @@
+{
+  "data": "2026-12-14",
+  "fonte": "al-jazeera",
+  "titulo": "Al Jazeera — 14/12/2026",
+  "link": "https://www.aljazeera.com/",
+  "categorias": [
+    "AL JAZEERA"
+  ],
+  "manchetes": [
+    {
+      "categoria": "AL JAZEERA",
+      "manchete": "Yemen coalition launches dozens of attacks on Houthis along Taiz front",
+      "imagens": [
+        {
+          "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b1cf41bb1a9-1797059611.jpg?resize=1920%2C1440",
+          "alt": "Yemen coalition launches dozens of attacks on Houthis along Taiz front",
+          "credito": "Al Jazeera",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "Fighting around the city of Taiz, besieged by the Houthis, remains intense.",
+      "link": "https://www.aljazeera.com/news/2026/12/14/yemen-coalition-launches-dozens-of-attacks-on-houthis-along-taiz-front"
+    },
+    {
+      "categoria": "AL JAZEERA",
+      "manchete": "EU imposes new sanctions on Iran citing supermarket hacks",
+      "imagens": [
+        {
+          "url": "https://www.aljazeera.com/wp-content/uploads/2026/11/reuters_6af305e6-1794311654.jpg?resize=1920%2C1440",
+          "alt": "EU imposes new sanctions on Iran citing supermarket hacks",
+          "credito": "Al Jazeera",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "Brussels sanctions IRGC's 'offensive cyber unit' Shahid Kaveh for attacks that sparked fires and wasted food.",
+      "link": "https://www.aljazeera.com/news/2026/12/14/eu-imposes-new-sanctions-on-iran-citing-supermarket-hacks"
+    },
+    {
+      "categoria": "AL JAZEERA",
+      "manchete": "US lawmakers, advocates push for reforms to prevent military suicides",
+      "imagens": [
+        {
+          "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b1c7811-1797027857.jpg?resize=1920%2C1440",
+          "alt": "US lawmakers, advocates push for reforms to prevent military suicides",
+          "credito": "Al Jazeera",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "The US Navy has acknowledged 124 suicide attempts since the Iran war began, spurring questions about mental healthcare.",
+      "link": "https://www.aljazeera.com/news/2026/12/14/us-lawmakers-advocates-push-for-reforms-to-prevent-military-suicides"
+    }
+  ]
+}
