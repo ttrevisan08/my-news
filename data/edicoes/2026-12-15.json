@@ -1,0 +1,75 @@
+{
+  "data": "2026-12-15",
+  "fonte": "the-news",
+  "titulo": "The News — 15/12/2026",
+  "link": "https://thenewscc.beehiiv.com/p/15-12-2026",
+  "categorias": [
+    "MUNDO",
+    "BRASIL",
+    "TECNOLOGIA",
+    "NEGÓCIOS",
+    "QUICK TAKES"
+  ],
+  "manchetes": [
+    {
+      "categoria": "MUNDO",
+      "manchete": "Os highlights do primeiro dia do G20",
+      "imagens": [
+        {
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/216b6884-1285-4a9f-9c0f-63cbf7a4e62e/image.png?t=1797302006",
+          "credito": "Imagem: Reuters | Jonathan Ernst",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "A reunião dos líderes mais poderosos do mundo costuma acontecer em palácios e centros de convenções. Neste ano, o endereço foi um campo de golfe. O G20 começou ontem no Trump National Doral, resort do presidente americano em Miami e termina hoje.\n\nO que é o G20? É o grupo das 19 maiores economias do mundo, mais a União Europeia e a União Africana. Ganhou o peso que tem hoje na crise de 2008, quando virou cúpula de presidentes.\n\n🇺🇸🇨🇳 O aceno de Trump: Mesmo com a disputa comercial entre os dois países, ele elogiou as refinarias chinesas e disse que espera fechar um acordo com Xi Jinping para mandar petróleo americano para ser refinado na China. Não falou em volume nem em preço.\n\nXi respondeu com uma crítica às tarifas e defendeu um comércio \"sem amarras\".\n\n🇧🇷 E o Lula? Sem citar Trump, disse que aceitar a discriminação tarifária entre países é usar o comércio como arma. Também afirmou que a globalização neoliberal fracassou: o mundo tem mais de 3 mil bilionários, enquanto mais de 800 milhões de pessoas vivem na pobreza.\n\nO recado sobre a AI: A sessão se chamava \"Crescimento e Desregulamentação\", tema escolhido pelos EUA. Lula lembrou que a crise de 2008 nasceu de bolhas que cresceram sem regulação e disse que uma nova bolha pode estar se formando com a AI.\n\nA ironia está no desfecho: Em 2025, os EUA boicotaram a cúpula na África do Sul e pressionaram para que ela terminasse só com uma \"declaração do presidente\", sem texto assinado por todos. Agora, como anfitriões, a aposta de analistas é que eles mesmos recorram a esse formato.\n\nSe isso acontecer, o G20 de Trump vai terminar do jeito que Washington pediu no ano passado: sem um texto que dependa do aval de todos. A próxima cúpula está prevista para 2027, no Reino Unido."
+    },
+    {
+      "categoria": "BRASIL",
+      "manchete": "Delegado da PF pode trabalhar nos gabinetes do STF?",
+      "imagens": [
+        {
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/c3ae94f3-cf26-4e33-8d4c-b92ec893d163/image.png?t=1797302205",
+          "credito": "Imagem: Luiz Silveira | STF",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "No Supremo, essa é a pergunta do momento. Para a maioria, a resposta é não. O STF formou ontem placar de 6 a 1 para proibir policiais, delegados e militares de atuarem como assessores dos ministros. A exceção é quem cuida da segurança.\n\nVotaram a favor Gilmar Mendes, autor da proposta, além de Fachin, Moraes, Toffoli, Zanin e Dino. Fux votou contra. Cármen Lúcia e Nunes Marques ainda não votaram.\n\nNo entanto, Mendonça pediu vista e parou o julgamento. Ele tem 90 dias para devolver o processo, o que deve empurrar a decisão para 2027.\n\nExplicando o contexto: Hoje, o STF tem ao menos cinco delegados federais cedidos, e os gabinetes de Moraes e de Mendonça estão entre os que têm delegados da PF.\n\n👨🏻‍🦲 No de Moraes está Fábio Shor, que comandou a investigação que levou à condenação de Bolsonaro — curiosamente, ele votou por tirar um delegado da própria equipe.\n\n👨🏻 No de Mendonça, eles ajudam nas apurações sobre o INSS e do caso Master, do qual ele voltou a ser relator.\n\nAs diferentes visões sobre a pauta:\n\nGilmar, na mesma linha de quem o seguiu, quer evitar que os gabinetes virem delegacias, com investigações tocadas de dentro deles. Nega que a proposta tenha alvo.\n\nMendonça vê \"claro direcionamento\" e diz que a medida atinge gabinetes que tocam investigações de grande repercussão — dando aquela cutucada nos colegas. Em vez da proibição, ele propõe uma regra única para todos os indicados aos gabinetes e um código de conduta para os ministros.\n\nFux chamou o critério de seletivo e propôs regulamentar o trabalho dos delegados, em vez de proibir.\n\nNo final das contas, a disputa é sobre quem investiga dentro do Supremo, e ela segue aberta até Mendonça devolver o processo.\n\nO que mais está acontecendo por aqui?\n\nCacique Raoni, uma das maiores lideranças indígenas do Brasil, morre aos 94 anos\n\nSTF tem 4 a 0 para manter início da escala 5x2 nesta quarta\n\nAGU pede a Fachin que impeça 2ª Turma de julgar afastamento de Andrei da PF\n\nArgentina declara CV e PCC como organizações terroristas"
+    },
+    {
+      "categoria": "TECNOLOGIA",
+      "manchete": "Um giro pelas manchetes do mundo tech",
+      "imagens": [],
+      "texto": "— (@)\n\nMais rápido que você, no seu próprio computador. A OpenAI lançou o Skydive, que controla o Mac por voz ou texto em tempo real: vê a tela, move o mouse, digita e troca de programa. Segundo a empresa, ele responde até 26 vezes mais rápido que a versão anterior e passa de 300 cliques por minuto. Na demonstração, um editor de vídeo que perdeu os movimentos das mãos editou um vídeo inteiro só falando. Por enquanto, o recurso está restrito aos planos mais caros, fica de fora da Europa, mas já chegou aqui.\n\nA Perplexity cansou do consumidor. A startup de AI que queria brigar com o Google na busca fechou uma rodada que a avalia em US$ 35 bilhões, com participação da Nvidia. Em setembro de 2025, ela valia US$ 20 bi. O valor da rodada não foi divulgado. O dinheiro veio depois de uma virada: empresas já respondem por 48% da receita, e 74% do uso da plataforma vem de agentes que executam tarefas, não de perguntas e respostas.\n\nO Pix da AI? O governo lançou no Recife o Instituto Nacional de Inteligência Artificial, com R$ 120 milhões da Finep. Ele começa a funcionar em janeiro, e o Porto Digital vai administrá-lo nos primeiros cinco anos. A ideia é dar ao país infraestrutura própria de AI: segundo o presidente do Porto Digital, o Brasil faz boa pesquisa na área, mas ainda depende de servidores estrangeiros. A comparação que ele usa é o Pix, uma infraestrutura pública que barateou a vida das empresas.\n\nCoincidência ou conta antecipada? O Mercado Livre subiu em até 40% a assinatura do Meli+. O plano com Disney+, por exemplo, foi de R$ 19,90 para R$ 27,90. O reajuste vale para novos clientes desde 3 de dezembro, e os antigos migram ao longo de 2027. A empresa nega relação com a nova taxação das big techs, mas a própria companhia já estimou que o tributo pode custar R$ 1,5 bilhão a ela em 2027. Pelas contas do BTG, sem desconto, o imposto levaria até 20% do lucro."
+    },
+    {
+      "categoria": "TECNOLOGIA",
+      "manchete": "Madrugada de trabalho, gravatinha e bônus",
+      "imagens": [
+        {
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/1d7c4734-73f0-40c6-a6ef-471f87e982de/image.png?t=1797301723",
+          "credito": "Imagem: Bloomberg | Reprodução",
+          "tipo": "grafico"
+        }
+      ],
+      "texto": "Esse sempre foi o pacote do analista júnior em Wall Street. Só que a AI também gostou do pacote e quer ficar com a vaga. Segundo a Bloomberg, o Goldman Sachs discute reduzir em pelo menos 10% a contratação anual de juniores.\n\nO motivo são os ganhos de produtividade que o banco viu em funções ligadas aos clientes depois de liberar ferramentas de AI para os funcionários.\n\nPor que isso importa? Até aqui, os bancos anunciavam economia com AI sobretudo no back office. Agora, o Goldman discute cortes também na linha de frente, a que gera receita. Jamie Dimon, do JPMorgan, já disse que a AI \"vai eliminar empregos\".\n\nNos dados, o impacto aparece primeiro na porta de entrada: segundo a Revelio Labs, as vagas juniores nos bancos americanos estão 4,7% abaixo do patamar de out/22.\n\nO Goldman já usa um agente de AI da startup Rogo. Segundo a própria empresa, uma tarefa que levaria algumas horas de um analista fica pronta em minutos, a um custo de US$ 2 a US$ 7.\n\nMas nada está decidido: Uma porta-voz do Goldman disse que o estágio de verão continua sendo uma grande fonte de talentos, e que os planos dependem do ritmo de negócios em 2027.\n\nUm ponto de atenção está no longo prazo, já que os analistas juniores de hoje são os diretores de amanhã. Contratar menos ou deixar a AI fazer a maior parte do trabalho deles pode prejudicar esse fluxo.\n\nAo que parece, o Goldman continuará contratando jovens, só que menos, e com a AI fazendo parte do trabalho que antes servia de escola. Para os novatos, o bônus agora vai depender de um concorrente que não dorme."
+    },
+    {
+      "categoria": "NEGÓCIOS",
+      "manchete": "Os handshakes das guerras estão sendo nas mesas de negócios 🤝",
+      "imagens": [
+        {
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/4efe4490-59c6-42f2-bd80-5678c4006b6a/image.png?t=1797302614",
+          "credito": "Imagem: Top Gun | Reprodução",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "A indústria da guerra nunca movimentou tanto dinheiro quanto neste ano. Em números, as fusões e aquisições na indústria de defesa já somam US$ 74,4 bilhões em 2026, em 403 negócios — um recorde mundial e 86% a mais que em 2025.\n\nCom o aumento dos gastos militares desde o início da guerra na Ucrânia, grandes grupos de defesa e fundos estão usando o dinheiro em caixa para comprar outras empresas do setor, de fabricantes de óculos de visão noturna a drones submarinos.\n\nPor que isso importa? A guerra encheu o caixa das fabricantes, e a queda das ações do setor neste ano deixou as empresas mais baratas. Somado a isso, os países da Otan se comprometeram a gastar 5% do PIB com defesa até 2035.\n\nNa média, cada negócio sai por cerca de US$ 185 milhões. Ou seja, o volume não vem só de gigantes se fundindo, mas também de grandes grupos comprando tecnologia pronta, o que é mais rápido do que desenvolver em casa.\n\nEntre os maiores negócios, a Lockheed Martin pagou US$ 3,45 bilhões pela Ultra Maritime, e a francesa Safran assinou acordo para comprar 70% da grega Theon, avaliada em € 3,65 bi.\n\nO Brasil não ficou de fora dessa festa guerra… 🇧🇷\n\nA Edge, dos Emirados Árabes, comprou a Akaer, de São José dos Campos, sua terceira aquisição no país.\n\nOs irmãos Joesley e Wesley Batista assumiram a Avibras.\n\nA Embraer vai comprar 51% de uma empresa do grupo indiano Mahindra.\n\nPor aqui, quem compra é quase sempre de fora. Isso porque as empresas nacionais dependem de um orçamento militar curto, e o capital estrangeiro chega com o que falta a elas: mercado lá fora."
+    },
+    {
+      "categoria": "QUICK TAKES",
+      "manchete": "Quick takes",
+      "imagens": [],
+      "texto": ""
+    }
+  ]
+}

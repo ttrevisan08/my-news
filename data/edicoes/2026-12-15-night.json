@@ -1,0 +1,89 @@
+{
+  "data": "2026-12-15",
+  "fonte": "the-news-night",
+  "titulo": "The News At Night #372 — 15/12/2026",
+  "link": "https://thenewscc.beehiiv.com/p/night-372",
+  "categorias": [
+    "MUNDO",
+    "ECONOMIA",
+    "TECNOLOGIA",
+    "SAÚDE",
+    "ESPORTES",
+    "BRASIL",
+    "NEED TO KNOW",
+    "FOTO DO DIA"
+  ],
+  "manchetes": [
+    {
+      "categoria": "MUNDO",
+      "manchete": "O clube dos tarifados",
+      "imagens": [],
+      "texto": "No último dia do G20, em Miami, Brasil, Canadá e México lançaram uma parceria própria para tratar de comércio, minerais críticos, clima e crime organizado, com a ideia de fazer encontros anuais para negociar acordos.\n\nO que une os três é ter virado alvo das tarifas de Trump. O anúncio saiu no clube de golfe do próprio anfitrião, que tenta ampliar a influência dos EUA nas Américas. À parte, o Brasil ainda vai negociar um acordo de livre-comércio só com o Canadá.\n\nEnquanto isso, o anfitrião… No jantar de ontem, Trump disse que há líderes ali que ele não respeita \"nem um pouco\", sem dizer quem. Antes, já tinha encerrado uma sessão reclamando dos discursos: \"Alguns de vocês falaram um pouco demais. Vocês sabem quem são.\" (Aprofunde)"
+    },
+    {
+      "categoria": "ECONOMIA",
+      "manchete": "Fica para 2027",
+      "imagens": [],
+      "texto": "O projeto do governo contra os supersalários deve ficar para o ano que vem. O presidente da Câmara, Hugo Motta, disse que fica difícil votar antes do recesso. A proposta, anunciada por Lula no fim de semana, ainda nem chegou à Câmara.\n\nA ideia é regular os \"penduricalhos\", auxílios e gratificações que ficam fora do teto de R$ 46.366,19. No Judiciário, 98% dos juízes estaduais receberam acima do teto em pelo menos um mês de 2025.\n\nO outro lado: O presidente do STF, Edson Fachin, disse em nota que medidas que afetem o Judiciário devem ser discutidas antes entre os três Poderes, e que o Supremo \"não se furtará ao diálogo\". (Aprofunde)"
+    },
+    {
+      "categoria": "MUNDO",
+      "manchete": "Novela de bolso",
+      "imagens": [],
+      "texto": "Episódios de 1 a 2 minutos, gravados na vertical e com títulos como \"O Príncipe Elfo É o Pai do Meu Filho\". Os microdramas viraram negócio sério: no 1tri, quatro apps do formato foram mais baixados que a Netflix no mundo.\n\nO modelo mistura anúncios com cobrança para liberar os episódios. Só nos EUA, o setor deve faturar US$ 1,5 bilhão em 2026, com os chineses ReelShort e DramaBox na liderança.\n\nTodo mundo quer um pedaço: Disney+, Paramount+ e Peacock já exibem ou produzem microdramas, e o Disney+ começa esta semana a mostrar vídeos de criadores do TikTok. Por aqui, os downloads desses apps subiram 67% no 1tri, e Globo e SBT já têm as suas novelinhas. (Aprofunde)"
+    },
+    {
+      "categoria": "TECNOLOGIA",
+      "manchete": "Apple adia recursos de IA do Apple Watch que ouviam conversas",
+      "imagens": [],
+      "texto": ""
+    },
+    {
+      "categoria": "SAÚDE",
+      "manchete": "AstraZeneca compra a Rhythm, de remédios para doenças raras que causam fome extrema, por US$ 11,2 bilhões",
+      "imagens": [],
+      "texto": ""
+    },
+    {
+      "categoria": "TECNOLOGIA",
+      "manchete": "Câmara pode votar hoje o Marco Legal da IA; setor de tecnologia pede adiamento",
+      "imagens": [],
+      "texto": ""
+    },
+    {
+      "categoria": "ESPORTES",
+      "manchete": "Copa do Mundo Feminina passa de 1 milhão de ingressos vendidos",
+      "imagens": [],
+      "texto": ""
+    },
+    {
+      "categoria": "BRASIL",
+      "manchete": "Atuação de Viviane Barci para Master dependia de aval de Moraes, indica diálogo",
+      "imagens": [],
+      "texto": ""
+    },
+    {
+      "categoria": "NEED TO KNOW",
+      "manchete": "Need to know",
+      "imagens": [],
+      "texto": "• Duna 3 e Vingadores estreiam no mesmo dia, e fãs já chamam a sexta de \"Dunesday\"\n\n• Arsenal prepara oferta de quase R$ 800 milhões por Vini Jr."
+    },
+    {
+      "categoria": "FOTO DO DIA",
+      "manchete": "Foto do dia",
+      "imagens": [
+        {
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/b310e1fb-e18e-47fc-b92a-f18f7cddd67a/image.png?t=1797356892",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "Um boné com o escrito “IN DV WE TRUST” — em DV confiamos — encontrado pela Polícia Federal na casa de um dos investigados da Operação Compliance Zero, em Minas Gerais. A própria PF indicou que as iniciais fazem referência a Daniel Vorcaro. (Imagem: Metrópoles | Reprodução)"
+    },
+    {
+      "categoria": "ECONOMIA",
+      "manchete": "Fechamento do mercado",
+      "imagens": [],
+      "texto": "DÓLAR: -0,03% | R$ 5,77 · BITCOIN: -1,13% | US$ 45.186,24 · EURO: +0,24% | R$ 6,22 · IBOVESPA: -0,64% | 162.508,30 pts · S&P 500: -1,30% | 6.893,46 pts · NASDAQ: -0,87% | 23.106,43 pts"
+    }
+  ]
+}

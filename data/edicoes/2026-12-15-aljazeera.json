@@ -1,0 +1,39 @@
+{
+  "data": "2026-12-15",
+  "fonte": "al-jazeera",
+  "titulo": "Al Jazeera — 15/12/2026",
+  "link": "https://www.aljazeera.com/",
+  "categorias": [
+    "AL JAZEERA"
+  ],
+  "manchetes": [
+    {
+      "categoria": "AL JAZEERA",
+      "manchete": "Could Sudan’s war spill into a wider conflict in the Horn of Africa?",
+      "imagens": [
+        {
+          "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b216d5a8b5fb-1797352794.jpg?resize=1920%2C1440",
+          "alt": "Could Sudan’s war spill into a wider conflict in the Horn of Africa?",
+          "credito": "Al Jazeera",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "Sudan accuses Ethiopia of backing an RSF build-up along its border as Egypt warns that its own security is at stake.",
+      "link": "https://www.aljazeera.com/news/2026/12/15/could-sudans-war-spill-into-a-wider-conflict-in-the-horn-of-africa"
+    },
+    {
+      "categoria": "AL JAZEERA",
+      "manchete": "Trump to sit for deposition in BBC defamation lawsuit starting January 19",
+      "imagens": [
+        {
+          "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b217d44b39e-1797356868.jpg?resize=1920%2C1440",
+          "alt": "Trump to sit for deposition in BBC defamation lawsuit starting January 19",
+          "credito": "Al Jazeera",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "The US president is seeking $10bn in damages over a documentary about the January 6, 2021 attack on the US Capitol.",
+      "link": "https://www.aljazeera.com/news/2026/12/15/trump-to-sit-for-deposition-in-bbc-defamation-lawsuit-starting-january-19"
+    }
+  ]
+}
