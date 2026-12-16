@@ -1,0 +1,100 @@
+{
+  "data": "2026-12-16",
+  "fonte": "the-news-night",
+  "titulo": "The News At Night #373 — 16/12/2026",
+  "link": "https://thenewscc.beehiiv.com/p/night-373",
+  "categorias": [
+    "BRASIL",
+    "NIGHT",
+    "FOTO DO DIA",
+    "MUNDO",
+    "TECNOLOGIA",
+    "NEED TO KNOW",
+    "ECONOMIA"
+  ],
+  "manchetes": [
+    {
+      "categoria": "BRASIL",
+      "manchete": "Liminar contra liminar",
+      "imagens": [],
+      "texto": "De manhã, Flávio Dino suspendeu a diplomação de Deltan Dallagnol (Novo), 2º mais votado para o Senado no Paraná. No começo da tarde, Luiz Fux derrubou a decisão e mandou o TRE-PR diplomar Deltan amanhã, às 15h.\n\nA briga agora corre em duas frentes. A decisão de Dino está sendo julgada pela Primeira Turma do STF; a de Fux, pela Segunda. Fux acusou o colega de decidir \"sem distribuição e sem contraditório\", usando um processo sobre outro assunto.\n\nO outro lado: Dino quer que o TSE diga antes se a candidatura vale, para não criar uma situação difícil de reverter. Em 2023, o tribunal cassou o mandato de deputado de Deltan por fraude à Ficha Limpa — ele diz que recuperou a elegibilidade. (Aprofunde)"
+    },
+    {
+      "categoria": "NIGHT",
+      "manchete": "“Quinta que vem, não estaremos de volta”",
+      "imagens": [],
+      "texto": "Amanhã, A Praça é Nossa exibe o último episódio inédito depois de 39 anos no SBT, com uma homenagem a Carlos Alberto de Nóbrega, de 90 anos. Ele comanda o banco desde 1987, num formato criado pelo pai, Manoel de Nóbrega, em 1956.\n\nA emissora diz que o fim atende a um pedido de aposentadoria do apresentador, que passou por uma cirurgia cardíaca em outubro. Mas o próprio Carlos Alberto disse ter sido pego de surpresa.\n\nO fim chega no meio de uma reestruturação financeira do SBT, que soltou uma carta dizendo que “Hoje é um dos dias mais difíceis da história recente do SBT”. O canal prevê a demissão de 164 funcionários. (Aprofunde)"
+    },
+    {
+      "categoria": "FOTO DO DIA",
+      "manchete": "Foto do dia",
+      "imagens": [],
+      "texto": "Vazou o valor do IPO mais esperado do ano:"
+    },
+    {
+      "categoria": "MUNDO",
+      "manchete": "Carona nunca mais",
+      "imagens": [],
+      "texto": "Os 23 países da ESA, a agência espacial europeia, aprovaram por unanimidade o primeiro passo para ter cápsula e foguete próprios para astronautas. A meta é lançar o primeiro em 2036, para deixar de depender de EUA e Rússia.\n\nO curioso é a origem do dinheiro… Os € 260 milhões iniciais estavam reservados para projetos com a NASA que Washington cancelou por conta própria, como a estação lunar Gateway.\n\nNa prática: O programa completo deve custar cerca de € 10 bilhões, e a decisão de verdade só sai em 2028. (Aprofunde)"
+    },
+    {
+      "categoria": "TECNOLOGIA",
+      "manchete": "Câmara aprova urgência do Marco Legal da IA, que agora pode ser votado direto no plenário",
+      "imagens": [],
+      "texto": ""
+    },
+    {
+      "categoria": "BRASIL",
+      "manchete": "Motta reúne 15 partidos e 366 deputados para tentar a reeleição na Câmara; PL, Novo, Missão, PSOL e Rede ficam de fora",
+      "imagens": [],
+      "texto": ""
+    },
+    {
+      "categoria": "TECNOLOGIA",
+      "manchete": "Google vai pagar US$ 1 bilhão e deixar pais e escolas desligarem a AI das buscas",
+      "imagens": [],
+      "texto": ""
+    },
+    {
+      "categoria": "MUNDO",
+      "manchete": "Zelensky diz que está disposto a deixar o cargo se a Rússia encerrar a guerra",
+      "imagens": [],
+      "texto": ""
+    },
+    {
+      "categoria": "MUNDO",
+      "manchete": "Rússia e Ucrânia trocam 500 prisioneiros cada, na primeira etapa da maior troca da guerra",
+      "imagens": [],
+      "texto": ""
+    },
+    {
+      "categoria": "BRASIL",
+      "manchete": "Senado aprova projeto que libera lojas a divulgar imagens de quem for flagrado furtando, já aprovado pela Câmara em março",
+      "imagens": [],
+      "texto": ""
+    },
+    {
+      "categoria": "NEED TO KNOW",
+      "manchete": "Need to know",
+      "imagens": [],
+      "texto": "• Americanas fecha acordo com a Receita e vai pagar em dinheiro só R$ 1,2 bi de uma dívida de R$ 7,5 bi"
+    },
+    {
+      "categoria": "FOTO DO DIA",
+      "manchete": "Foto do dia",
+      "imagens": [
+        {
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/b2826972-950d-4df3-83e1-c664a1380e02/image__5706___1_.png?t=1797449387",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "O Paris Saint-Germain venceu o sul-africano Mamelodi Sundowns por 2 a 0 na final do Intercontinental da FIFA, em Doha, no Catar. O time francês tornou-se bicampeão mundial. (Imagem: PSG | Reprodução)"
+    },
+    {
+      "categoria": "ECONOMIA",
+      "manchete": "Fechamento do mercado",
+      "imagens": [],
+      "texto": "DÓLAR: +0,08% | R$ 5,77 · BITCOIN: -1,08% | US$ 43.758,25 · EURO: -0,93% | R$ 6,16 · IBOVESPA: +0,84% | 163.829 pts · S&P 500: +1,17% | 6.974,08 pts · NASDAQ: +1,48% | 23.448,50 pts"
+    }
+  ]
+}

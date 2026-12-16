@@ -1,0 +1,25 @@
+{
+  "data": "2026-12-16",
+  "fonte": "quanta",
+  "titulo": "Quanta Magazine — 16/12/2026",
+  "link": "https://www.quantamagazine.org/",
+  "categorias": [
+    "QUANTA"
+  ],
+  "manchetes": [
+    {
+      "categoria": "QUANTA",
+      "manchete": "These Asteroids Are Spinning So Fast, They Should Self-Destruct. Why Don’t They?",
+      "imagens": [
+        {
+          "url": "https://www.quantamagazine.org/wp-content/uploads/2026/12/Spinning-Asteroids-cr.Raven-Jiang-Default.webp",
+          "alt": "These Asteroids Are Spinning So Fast, They Should Self-Destruct. Why Don’t They?",
+          "credito": "Quanta Magazine",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "Newly discovered ‘superfast rotators’ are challenging what scientists assumed about the makeup of asteroids.",
+      "link": "https://www.quantamagazine.org/these-asteroids-are-spinning-so-fast-they-should-self-destruct-why-dont-they-20261216/"
+    }
+  ]
+}
