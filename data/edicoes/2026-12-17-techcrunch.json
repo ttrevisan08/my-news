@@ -1,0 +1,272 @@
+{
+  "data": "2026-12-17",
+  "fonte": "techcrunch",
+  "titulo": "TechCrunch — 17/12/2026",
+  "link": "https://techcrunch.com/",
+  "categorias": [
+    "TECHCRUNCH STARTUPS",
+    "TECHCRUNCH"
+  ],
+  "manchetes": [
+    {
+      "categoria": "TECHCRUNCH STARTUPS",
+      "manchete": "Tesla Cybercab crash in Texas comes amid robotaxi expansion",
+      "imagens": [
+        {
+          "url": "https://techcrunch.com/wp-content/uploads/2026/09/tesla-cybercab-austin-giga-getty.jpg?resize=1200,805",
+          "credito": "TechCrunch",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "The single-vehicle crash, which did not result in any injuries, occurred in a recently expanded service area.",
+      "link": "https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/"
+    },
+    {
+      "categoria": "TECHCRUNCH",
+      "manchete": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+      "imagens": [
+        {
+          "url": "https://techcrunch.com/wp-content/uploads/2026/03/grok-getty.jpg?resize=1200,800",
+          "credito": "TechCrunch",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
+      "link": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/"
+    },
+    {
+      "categoria": "TECHCRUNCH STARTUPS",
+      "manchete": "VW spinoff Scout Motors will build an off-road Audi for the US market",
+      "imagens": [
+        {
+          "url": "https://techcrunch.com/wp-content/uploads/2023/03/2023_03_03_ScoutMotors_SCplant.jpg?resize=1200,675",
+          "credito": "TechCrunch",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "The announcement Thursday marks a new role for Scout Motors as a contract manufacturer.",
+      "link": "https://techcrunch.com/2026/12/17/vw-spinoff-scout-motors-will-build-an-off-road-audi-for-the-us-market/"
+    },
+    {
+      "categoria": "TECHCRUNCH STARTUPS",
+      "manchete": "Mercor acknowledges customers paused projects after security incident",
+      "imagens": [
+        {
+          "url": "https://techcrunch.com/wp-content/uploads/2026/12/mercor.jpg?resize=1200,800",
+          "credito": "TechCrunch",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.",
+      "link": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/"
+    },
+    {
+      "categoria": "TECHCRUNCH",
+      "manchete": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+      "imagens": [
+        {
+          "url": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-17-at-7.42.53-AM.png?resize=1200,679",
+          "credito": "TechCrunch",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
+      "link": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/"
+    },
+    {
+      "categoria": "TECHCRUNCH",
+      "manchete": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+      "imagens": [
+        {
+          "url": "https://techcrunch.com/wp-content/uploads/2026/12/Howard-Lutnick-2.png?resize=1200,763",
+          "credito": "TechCrunch",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
+      "link": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/"
+    },
+    {
+      "categoria": "TECHCRUNCH STARTUPS",
+      "manchete": "Small pipes could be a big business—if Autofac can automate it",
+      "imagens": [
+        {
+          "url": "https://techcrunch.com/wp-content/uploads/2026/12/CN9A0173.jpg?resize=1200,800",
+          "credito": "TechCrunch",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "Venture capital’s push into industrial hardware tends to take a top-down approach: High-visbility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty gritty of what it takes to make those a reality, new opportunities emerge. The next one? Fluid lines — the piping, typically metal, that carries […]",
+      "link": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/"
+    },
+    {
+      "categoria": "TECHCRUNCH",
+      "manchete": "Google Finance lands on iPhone with a dedicated iOS app",
+      "imagens": [
+        {
+          "url": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-17-at-1.47.23-PM.png?resize=1200,632",
+          "credito": "TechCrunch",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "The app lets users track and understand investments, create or modify portfolios, ask finance questions, and more.",
+      "link": "https://techcrunch.com/2026/12/17/google-finance-lands-on-iphone-with-a-dedicated-ios-app/"
+    },
+    {
+      "categoria": "TECHCRUNCH",
+      "manchete": "Mistral takes aim at China’s open AI dominance with two new models",
+      "imagens": [
+        {
+          "url": "https://techcrunch.com/wp-content/uploads/2026/03/GettyImages-2264771189.jpg?resize=1200,800",
+          "credito": "TechCrunch",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
+      "link": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"
+    },
+    {
+      "categoria": "TECHCRUNCH",
+      "manchete": "Lovable now lets you vibe-code native iOS and Android apps",
+      "imagens": [
+        {
+          "url": "https://techcrunch.com/wp-content/uploads/2018/02/tc-backlight-e1689786273147.png?w=1200",
+          "credito": "TechCrunch",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores.",
+      "link": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/"
+    },
+    {
+      "categoria": "TECHCRUNCH",
+      "manchete": "Meta’s Muse wants to be the voice of your app",
+      "imagens": [
+        {
+          "url": "https://techcrunch.com/wp-content/uploads/2026/09/muse-ai-meta.jpg?w=1200",
+          "credito": "TechCrunch",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "The same model powering Muse's voice interactions is now available to developers.",
+      "link": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/"
+    },
+    {
+      "categoria": "TECHCRUNCH",
+      "manchete": "Claude will now let you trigger tasks and write emails by voice",
+      "imagens": [
+        {
+          "url": "https://techcrunch.com/wp-content/uploads/2026/12/Claude_Voice_Work.jpeg?resize=1200,675",
+          "credito": "TechCrunch",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "Claude can also now live translate a conversation with another person",
+      "link": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/"
+    },
+    {
+      "categoria": "TECHCRUNCH",
+      "manchete": "Nvidia’s board told to testify publicly about chip smuggling next year",
+      "imagens": [
+        {
+          "url": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2308080376.jpg?w=1024",
+          "credito": "TechCrunch",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "Exasperated lawmakers want more answers about Nvidia's role in alleged AI chip smuggling to China.",
+      "link": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/"
+    },
+    {
+      "categoria": "TECHCRUNCH",
+      "manchete": "Suno’s new Spin feature lets users remix AI music without writing prompts",
+      "imagens": [
+        {
+          "url": "https://techcrunch.com/wp-content/uploads/2026/12/Suno_Spin_Presskit_Hero.jpg?resize=1200,675",
+          "credito": "TechCrunch",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "With Spin, users can experiment with instruments, tempo, musical styles, and lyrics while getting near-real-time feedback.",
+      "link": "https://techcrunch.com/2026/12/17/sunos-new-spin-feature-lets-users-remix-ai-music-without-writing-prompts/"
+    },
+    {
+      "categoria": "TECHCRUNCH",
+      "manchete": "Pool introduces ‘Sign in with Photos’ to give apps smarter access to your camera roll",
+      "imagens": [
+        {
+          "url": "https://techcrunch.com/wp-content/uploads/2026/12/7pool-sign-in-with-photos.png?resize=1200,675",
+          "credito": "TechCrunch",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "The startup’s new developer tools let users share relevant photos and screenshots with apps without exposing their entire photo library.",
+      "link": "https://techcrunch.com/2026/12/17/pool-introduces-sign-in-with-photos-to-give-apps-smarter-access-to-your-camera-roll/"
+    },
+    {
+      "categoria": "TECHCRUNCH",
+      "manchete": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
+      "imagens": [
+        {
+          "url": "https://techcrunch.com/wp-content/uploads/2026/06/Pocket-gadget.jpg?resize=1200,675",
+          "credito": "TechCrunch",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue.",
+      "link": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/"
+    },
+    {
+      "categoria": "TECHCRUNCH",
+      "manchete": "Readwise Books launches its all-in-one alternative to Kindle and Goodreads",
+      "imagens": [
+        {
+          "url": "https://techcrunch.com/wp-content/uploads/2026/12/08-quick-shelving.jpg?w=1200",
+          "credito": "TechCrunch",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "The app lets book lovers track their reading across e-books, audiobooks, and physical books, while offering detailed reading stats and AI tools.",
+      "link": "https://techcrunch.com/2026/12/17/readwise-books-launches-its-all-in-one-alternative-to-kindle-and-goodreads/"
+    },
+    {
+      "categoria": "TECHCRUNCH STARTUPS",
+      "manchete": "Marathon Fusion wants to build a gold-spewing power plant, but first it plans to treat cancer",
+      "imagens": [
+        {
+          "url": "https://techcrunch.com/wp-content/uploads/2026/12/marathon-fusion-materials-research.jpeg?resize=1200,800",
+          "credito": "TechCrunch",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "Marathon Fusion is pivoting to become a \"full-stack\" fusion startup. But to get there, it'll need a profitable market for its devices.",
+      "link": "https://techcrunch.com/2026/12/17/marathon-fusion-wants-to-build-a-gold-spewing-power-plant-but-first-it-plans-to-treat-cancer/"
+    },
+    {
+      "categoria": "TECHCRUNCH",
+      "manchete": "Frontier labs aren’t opening up AI chatbots for user safety testing",
+      "imagens": [
+        {
+          "url": "https://techcrunch.com/wp-content/uploads/2026/07/GettyImages-1609818039.jpg?resize=1200,814",
+          "credito": "TechCrunch",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs.",
+      "link": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/"
+    },
+    {
+      "categoria": "TECHCRUNCH",
+      "manchete": "TikTok fined $2B by EU over harmful impact of its ‘addictive design’",
+      "imagens": [
+        {
+          "url": "https://techcrunch.com/wp-content/uploads/2026/05/GettyImages-2259084458.jpg?resize=1200,801",
+          "credito": "TechCrunch",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "Regulators are demanding changes to features such as infinite scrolling and autoplay, which lead to \"excessive and compulsive use of its service,\" the commission said in its announcement on Thursday.",
+      "link": "https://techcrunch.com/2026/12/17/tiktok-fined-2b-by-eu-over-harmful-impact-of-its-addictive-design/"
+    }
+  ]
+}

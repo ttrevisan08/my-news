@@ -1,0 +1,25 @@
+{
+  "data": "2026-12-17",
+  "fonte": "al-jazeera",
+  "titulo": "Al Jazeera — 17/12/2026",
+  "link": "https://www.aljazeera.com/",
+  "categorias": [
+    "AL JAZEERA"
+  ],
+  "manchetes": [
+    {
+      "categoria": "AL JAZEERA",
+      "manchete": "Dozens of Kataib Hezbollah fighters leave Iraq stronghold",
+      "imagens": [
+        {
+          "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b23fe1a3130-1797520922.jpg?resize=1920%2C1440",
+          "alt": "Dozens of Kataib Hezbollah fighters leave Iraq stronghold",
+          "credito": "Al Jazeera",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "Iraq’s prime minister ordered disbandment of Iran-aligned brigades as government tries to centralise control.",
+      "link": "https://www.aljazeera.com/news/2026/12/17/dozens-of-kataib-hezbollah-fighters-leave-iraq-stronghold"
+    }
+  ]
+}

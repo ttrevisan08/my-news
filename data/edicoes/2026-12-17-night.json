@@ -1,0 +1,100 @@
+{
+  "data": "2026-12-17",
+  "fonte": "the-news-night",
+  "titulo": "The News At Night #374 — 17/12/2026",
+  "link": "https://thenewscc.beehiiv.com/p/night-374",
+  "categorias": [
+    "FOTO DO DIA",
+    "BRASIL",
+    "TECNOLOGIA",
+    "SAÚDE",
+    "ECONOMIA",
+    "MUNDO",
+    "NEED TO KNOW"
+  ],
+  "manchetes": [
+    {
+      "categoria": "FOTO DO DIA",
+      "manchete": "Foto do dia",
+      "imagens": [
+        {
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/e550bd35-54a5-403f-bfd6-5dd86f3d742a/deltan.jpg?t=1797537179",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "BREAKING NEWS. O ministro do Tribunal Superior Eleitoral, Floriano de Azevedo Marques, acabou de suspender a diplomação do senador eleito, Deltan Dallagnol. Horas antes, ele participou do evento oficial no Paraná.\n\nMais atualizações amanhã, às 06:06. (Imagem: g1 | Reprodução)"
+    },
+    {
+      "categoria": "BRASIL",
+      "manchete": "Da fábrica ao quartel",
+      "imagens": [],
+      "texto": "Lula confirmou hoje Márcio Elias Rosa, atual ministro da Indústria e Comércio, como novo ministro da Defesa. Ele assume em janeiro de 2027, no lugar de José Múcio, que está no cargo desde 2023. É o terceiro ministro confirmado para o próximo governo.\n\nA indicação veio do Alckmin. Amigo do vice, Elias Rosa trabalha com ele desde o início do terceiro mandato: era secretário do Ministério da Indústria e assumiu a pasta em abril, quando Alckmin saiu para disputar a reeleição.\n\nQuem é: Procurador de Justiça aposentado, ele chefiou o Ministério Público de São Paulo entre 2012 e 2016 e foi secretário estadual de Justiça na gestão Alckmin. No ministério, coordenou as negociações com os EUA contra o tarifaço. (Aprofunde)"
+    },
+    {
+      "categoria": "TECNOLOGIA",
+      "manchete": "Corrida do fone",
+      "imagens": [],
+      "texto": "O Spotify passou a deixar os usuários importarem os próprios áudios e ouvirem em qualquer aparelho, do celular à TV. A novidade vale para contas Free e Premium de maiores de 18 anos, em mercados selecionados.\n\nO app já aceitava arquivos locais, mas eles ficavam presos ao aparelho de origem. Agora, a música gravada com os amigos ou a aula que você quer rever vai para a biblioteca, e dá para compartilhar uma faixa com até 10 pessoas.\n\nMas tem regra: Os arquivos não geram royalties, não podem ser monetizados e não aparecem na busca nem nas recomendações. Com a mudança, o Spotify concorre com Apple Music e YouTube Music, que já tinham funções similares. (Aprofunde)"
+    },
+    {
+      "categoria": "SAÚDE",
+      "manchete": "Vacina contra câncer?",
+      "imagens": [],
+      "texto": "As farmacêuticas Moderna e Merck anunciaram hoje que a vacina personalizada das empresas contra o câncer, combinada com a imunoterapia Keytruda, deu sinais iniciais promissores contra uma forma agressiva de câncer de bexiga.\n\nVacina feita sob medida. Os cientistas sequenciam o tumor de cada paciente e criam uma injeção de mRNA que ensina o sistema imune a reconhecer e destruir as células do câncer. No estudo, aplicada após a cirurgia, ela deu sinais de retardar a volta da doença.\n\nOs números ainda não foram divulgados, e o estudo segue até a análise final. Mesmo assim, é o primeiro tumor além do melanoma com dados comparativos. As ações da Moderna no mercado subiram cerca de 25% antes da abertura. (Aprofunde)"
+    },
+    {
+      "categoria": "ECONOMIA",
+      "manchete": "OMC autoriza painel para analisar as tarifas dos EUA contra produtos do Brasil",
+      "imagens": [],
+      "texto": ""
+    },
+    {
+      "categoria": "ECONOMIA",
+      "manchete": "Comissão do Congresso aprova o Orçamento de 2027 com quase R$ 69 bilhões em emendas parlamentares, um valor recorde",
+      "imagens": [],
+      "texto": ""
+    },
+    {
+      "categoria": "BRASIL",
+      "manchete": "Quase mil cidades brasileiras batem recorde histórico de chuva com o El Niño, e 145 têm recorde de seca",
+      "imagens": [],
+      "texto": ""
+    },
+    {
+      "categoria": "TECNOLOGIA",
+      "manchete": "UE multa o TikTok em € 1,9 bilhão por recursos que estimulam o uso compulsivo do app",
+      "imagens": [],
+      "texto": ""
+    },
+    {
+      "categoria": "TECNOLOGIA",
+      "manchete": "Secretário de Trump enfrenta o Senado dos EUA e é pressionado a explicar como chips da Nvidia foram parar na China",
+      "imagens": [],
+      "texto": ""
+    },
+    {
+      "categoria": "MUNDO",
+      "manchete": "União Europeia aprova o 22º pacote de sanções contra a Rússia, que barra atletas russos no bloco",
+      "imagens": [],
+      "texto": ""
+    },
+    {
+      "categoria": "BRASIL",
+      "manchete": "Maresias entra no circuito da elite do surfe, que terá duas etapas no Brasil pela primeira vez",
+      "imagens": [],
+      "texto": ""
+    },
+    {
+      "categoria": "NEED TO KNOW",
+      "manchete": "Need to know",
+      "imagens": [],
+      "texto": "• Nível do Rio Tietê sobe e correnteza impressiona após fortes chuvas em Salto\n\n• Maduro e Cilia Flores voltam a tribunal em Nova York, em audiência sobre o pedido de imunidade\n\n• Câmara de SP aprova a volta da gravata obrigatória para vereadores"
+    },
+    {
+      "categoria": "ECONOMIA",
+      "manchete": "Fechamento do mercado",
+      "imagens": [],
+      "texto": "DÓLAR: -1,72% | R$ 5,68 · BITCOIN: +4,41% | US$ 45.929,22 · EURO: -1,14% | R$ 6,09 · IBOVESPA: +0,84% | 164.978 pts · S&P 500: +3,19% | 7.196,60 pts · NASDAQ: +4,14% | 24.420,18 pts"
+    }
+  ]
+}
