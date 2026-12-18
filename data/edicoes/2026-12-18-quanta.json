@@ -1,0 +1,25 @@
+{
+  "data": "2026-12-18",
+  "fonte": "quanta",
+  "titulo": "Quanta Magazine — 18/12/2026",
+  "link": "https://www.quantamagazine.org/",
+  "categorias": [
+    "QUANTA"
+  ],
+  "manchetes": [
+    {
+      "categoria": "QUANTA",
+      "manchete": "Why Does Nature Rhyme?",
+      "imagens": [
+        {
+          "url": "https://www.quantamagazine.org/wp-content/uploads/2026/12/QualiaNatureRhymes-crSebastienFeraut-Default.webp",
+          "alt": "Why Does Nature Rhyme?",
+          "credito": "Quanta Magazine",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "Equations from disparate parts of physics can closely resemble one another. The reason for this spans coincidence, universal truth, and human nature.",
+      "link": "https://www.quantamagazine.org/why-does-nature-rhyme-20261218/"
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "data": "2026-12-18",
+  "fonte": "the-news-night",
+  "titulo": "The News At Night #375 — 18/12/2026",
+  "link": "https://thenewscc.beehiiv.com/p/night-375",
+  "categorias": [
+    "BRASIL",
+    "MUNDO",
+    "ECONOMIA",
+    "NEED TO KNOW",
+    "FOTO DO DIA"
+  ],
+  "manchetes": [
+    {
+      "categoria": "BRASIL",
+      "manchete": "Airbnb por conta da Casa",
+      "imagens": [],
+      "texto": "A Mesa Diretora da Câmara aprovou o segundo reajuste do ano na verba para pagar assessores: a partir de fevereiro, cada deputado poderá gastar até R$ 197,9 mil por mês com o gabinete, 19% a mais que hoje.\n\nA cota parlamentar também passa a cobrir mais gastos. Entram hospedagem pelo Airbnb, assentos especiais em voos, transporte executivo e até condomínio e IPTU de imóveis alugados no DF.\n\nO outro lado: a Mesa diz que fixou a verba em 60% do valor dos senadores. Com os dois aumentos aprovados neste ano, ela terá crescido 48,6%, e o novo reajuste pode custar R$ 181 milhões em 2027, se todos os 513 deputados usarem o limite. (Aprofunde)"
+    },
+    {
+      "categoria": "MUNDO",
+      "manchete": "Antes da trégua",
+      "imagens": [],
+      "texto": "Drones ucranianos atacaram de novo, na madrugada de hoje, a ponte que liga a Crimeia à Rússia, segundo Moscou. O tráfego de trens foi suspenso por algumas horas, mas o arco principal da estrutura não desabou. Kiev não assumiu o ataque.\n\nO ataque veio dias antes do cessar-fogo. Rússia e Ucrânia devem parar os combates em três tréguas mediadas pelos EUA: no Natal, no Ano-Novo e no Natal ortodoxo, em janeiro.\n\nPor que a ponte? Ela é o símbolo do domínio de Putin sobre a Crimeia, anexada em 2014, e foi inaugurada por ele em 2018, ao volante de um caminhão. Em novembro, um ataque derrubou um dos arcos e partiu a estrada em duas. (Aprofunde)"
+    },
+    {
+      "categoria": "BRASIL",
+      "manchete": "Quem quer perfume?",
+      "imagens": [],
+      "texto": "O perfume masculino mais vendido do mundo é brasileiro: segundo a Euromonitor, o Malbec, do Boticário, liderou as vendas globais em 2025, à frente de Dior e Armani. Má notícia para quem tem pavor de chegar na festa com o mesmo cheiro de alguém. risos.\n\nA receita vem do vinho: lançado em 2004, ele leva álcool envelhecido em barris de carvalho. Já o Boticário começou em 1977, numa farmácia de Curitiba, e deu um dos primeiros passos comprando 70 mil frascos de perfume de Silvio Santos.\n\nHoje, o Grupo Boticário tem mais de 4 mil lojas, vende em 40 países e faturou R$ 38,1 bilhões em vendas no ano passado, tudo sem ações na bolsa. (Aprofunde)"
+    },
+    {
+      "categoria": "BRASIL",
+      "manchete": "Gilmar Mendes propõe proibir que ministros do STF derrubem, sozinhos, decisões de colegas — o que chamou de “liminares autofágicas”",
+      "imagens": [],
+      "texto": ""
+    },
+    {
+      "categoria": "BRASIL",
+      "manchete": "Lula escolhe o diplomata Audo Faleiro para substituir Mauro Vieira no comando do Itamaraty",
+      "imagens": [],
+      "texto": ""
+    },
+    {
+      "categoria": "MUNDO",
+      "manchete": "Pentágono planeja uma possível operação militar em Cuba, que ainda depende do aval de Trump, segundo fontes da CNN",
+      "imagens": [],
+      "texto": ""
+    },
+    {
+      "categoria": "ECONOMIA",
+      "manchete": "Banco do Japão sobe os juros para 1,5% ao ano, o maior nível desde 1995",
+      "imagens": [],
+      "texto": ""
+    },
+    {
+      "categoria": "NEED TO KNOW",
+      "manchete": "Need to know",
+      "imagens": [],
+      "texto": "• Decreto do governo que aumenta o salário mínimo em R$ 122, para R$ 1.743 vai sair antes do Natal\n\n• A revista Science elege o uso de AI para resolver problemas matemáticos como o maior avanço científico de 2026"
+    },
+    {
+      "categoria": "FOTO DO DIA",
+      "manchete": "Foto do dia",
+      "imagens": [
+        {
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/159c16a8-ff06-488d-9453-ec85311643fc/image.png?t=1797607008",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "Um terremoto de magnitude 7,2 atingiu o mar na costa leste de Hokkaido, no norte do Japão. O epicentro foi perto das Ilhas Curilas, disputadas com a Rússia. O tremor chegou a 5+ numa escala que vai até 7, mas não houve alerta de tsunami nem relato de feridos ou estragos. (Imagem: NERV | Divulgação)"
+    },
+    {
+      "categoria": "ECONOMIA",
+      "manchete": "Fechamento do mercado",
+      "imagens": [],
+      "texto": "DÓLAR: -0,32% | R$ 5,66 · BITCOIN: +1,93% | US$ 45.629,77 · EURO: -0,71% | R$ 6,05 · IBOVESPA: -0,02% | 164.985 pts · S&P 500: +1,46% | 7.301,55 pts · NASDAQ: +1,92% | 24.888 pts"
+    }
+  ]
+}

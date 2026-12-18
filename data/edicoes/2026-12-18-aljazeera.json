@@ -1,0 +1,39 @@
+{
+  "data": "2026-12-18",
+  "fonte": "al-jazeera",
+  "titulo": "Al Jazeera — 18/12/2026",
+  "link": "https://www.aljazeera.com/",
+  "categorias": [
+    "AL JAZEERA"
+  ],
+  "manchetes": [
+    {
+      "categoria": "AL JAZEERA",
+      "manchete": "Drones, arms exports: What’s in Japan’s new national security strategy?",
+      "imagens": [
+        {
+          "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2563a17549-1797612449.jpg?resize=1920%2C1440",
+          "alt": "Drones, arms exports: What’s in Japan’s new national security strategy?",
+          "credito": "Al Jazeera",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "On Friday, Japan approved revisions to its security strategy documents, including a sharp increase in defence spending.",
+      "link": "https://www.aljazeera.com/news-analysis/2026/12/18/drones-arms-exports-whats-in-japans-new-national-security-strategy"
+    },
+    {
+      "categoria": "AL JAZEERA",
+      "manchete": "Q&A: US envoy Tom Barrack discusses Iraq’s disarmament plan with Al Jazeera",
+      "imagens": [
+        {
+          "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6a89d8b3922b3-1787418803-1797619708.jpg?resize=1200%2C630&quality=80",
+          "alt": "Q&A: US envoy Tom Barrack discusses Iraq’s disarmament plan with Al Jazeera",
+          "credito": "Al Jazeera",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "Special envoy to Iraq and Syria says US seeks to 'encourage, assist and usher, not to control' Iraqi government.",
+      "link": "https://www.aljazeera.com/news/2026/12/18/qa-us-envoy-tom-barrack-discusses-iraqs-disarmament-plan-with-al-jazeera"
+    }
+  ]
+}
