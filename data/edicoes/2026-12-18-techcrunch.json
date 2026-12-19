@@ -85,6 +85,32 @@
       ],
       "texto": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
       "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/"
+    },
+    {
+      "categoria": "TECHCRUNCH",
+      "manchete": "Cybersecurity leaders are not alright",
+      "imagens": [
+        {
+          "url": "https://techcrunch.com/wp-content/uploads/2026/12/office-window-187783642.jpg?resize=1200,819",
+          "credito": "TechCrunch",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "A massive uptick in AI-driven cyberattacks has CISOs on notice, alarmed, and freaked out about their ability to defend against cybercriminal and government attackers. Some believe the worst is yet to come.",
+      "link": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/"
+    },
+    {
+      "categoria": "TECHCRUNCH",
+      "manchete": "What Colossal didn’t say about its dire wolves",
+      "imagens": [
+        {
+          "url": "https://techcrunch.com/wp-content/uploads/2025/04/BenLamm_DW.jpg?resize=1200,903",
+          "credito": "TechCrunch",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "The dire wolf story is coming apart.",
+      "link": "https://techcrunch.com/2026/12/18/what-colossal-didnt-say-about-its-dire-wolves/"
     }
   ]
 }
