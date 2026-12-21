@@ -1,0 +1,82 @@
+{
+  "data": "2026-12-21",
+  "fonte": "the-news",
+  "titulo": "The News — 21/12/2026",
+  "link": "https://thenewscc.beehiiv.com/p/21-12-2026",
+  "categorias": [
+    "BRASIL",
+    "MUNDO",
+    "TECNOLOGIA",
+    "POLÍTICA",
+    "ECONOMIA",
+    "QUICK TAKES"
+  ],
+  "manchetes": [
+    {
+      "categoria": "BRASIL",
+      "manchete": "Na pressa do Natal, o Congresso também se deu presentes",
+      "imagens": [
+        {
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/7ecbe141-9c35-4853-a06d-756e0bfb2d6a/image.png?t=1797817673",
+          "credito": "Foto: Saulo Cruz | Agência Senado",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "Sabe aquela última semana antes das férias, quando todo mundo tenta resolver em três dias o que ficou parado o ano inteiro?\n\nO Congresso viveu isso e aprovou quase 20 medidas, do Orçamento às regras para as BIG TECHs. No meio da pilha, passou também o que beneficia os próprios parlamentares.\n\nO que passou:\n\nOrçamento de 2027: R$ 7,5 trilhões, salário mínimo de R$ 1.743 e recorde de R$ 68,7 bilhões em emendas parlamentares.\n\nVetos de Lula derrubados: voltam reajustes de servidores do Judiciário, do MPU, do Senado e do TCU (impacto de R$ 2,2 bilhões em 2027).\n\nLei do Primeiro Emprego, que corta encargos de quem contratar jovens sem experiência.\n\nCidades de até 65 mil habitantes, a grande maioria do país, poderão receber repasses federais sem provar que estão com as contas em dia.\n\nPL dos Mercados Digitais: o Cade ganha poder para impor regras às BIG TECHs.\n\nDesenrola 3.0: o governo compra dívidas de pessoas e MEIs com desconto para renegociar.\n\nIntegração de dados de saúde entre sistemas públicos e privados.\n\nDireito ao reparo: regras para consertar e reaproveitar produtos.\n\nAlerta Pri: celulares recebem aviso gratuito em casos de desaparecimento.\n\nA Câmara ainda aumentou em R$ 32 mil por mês a verba de cada deputado para pagar assessores e liberou a cota parlamentar para Airbnb, assento VIP em avião e recarga de carro elétrico.\n\nOs deputados também aprovaram a proibição de bancos recusarem conta a políticos, e o Congresso deu reajuste de 21,55% aos servidores da Câmara. A Mesa Diretora diz que a verba só repõe a inflação. 🎁\n\nO que vem agora: A maior parte segue para o Planalto, e o Lula tem 15 dias úteis para sancionar ou vetar. A verba de gabinete, não: foi decidida pela Mesa da Câmara, sem voto em plenário.\n\nPS: Hoje, a dois dias do recesso, a Câmara tenta votar o marco legal da AI, que prevê pagar artistas e jornalistas quando suas obras forem usadas para treinar AI e multa de até 2% do faturamento global de quem descumprir as regras."
+    },
+    {
+      "categoria": "MUNDO",
+      "manchete": "O mundo não tirou folga no fim de semana",
+      "imagens": [
+        {
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/6a1f83c8-3302-4858-a575-d5881a0f1ab1/image.png?t=1797817978",
+          "credito": "Imagem: Washington Post | Reprodução",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "Centro fechado. A França pôs 70 mil policiais nas ruas no sábado e proibiu protestos nos centros das cidades. A onda começou com estudantes e virou revolta contra o custo de vida e Macron, com saques em outubro. Desta vez, 5.500 pessoas protestaram em Paris, segundo o governo. Houve confrontos em outras cidades.\n\nSuspeito de sempre? Os EUA acham que a inteligência militar russa causou a explosão numa fábrica de explosivos na Sérvia, diz o New York Times. O desastre, no dia 12, matou 14 pessoas e feriu mais de 1.700. A fábrica abastecia fornecedores de munição para a Ucrânia. Moscou não comentou. Belgrado pediu ajuda internacional.\n\nPonte em pausa. A Ucrânia atacou de novo a ponte entre a Rússia e a Crimeia. Kiev diz que o tráfego está \"completamente parado\". A ponte de 19 km, inaugurada por Putin em 2018, é a principal rota de suprimentos russa no sul. A primeira de três tréguas de 48 horas para as festas começa em quatro dias.\n\nPior que a pandemia. Cuba prevê que seu PIB encolha cerca de 12% em 2026, mais que em 2020. A inflação passa de 34%, e 73% dos hotéis fecharam. Havana culpa o bloqueio de petróleo de Trump. Economistas independentes falam em queda de pelo menos 15%."
+    },
+    {
+      "categoria": "TECNOLOGIA",
+      "manchete": "Depois do mouse, a voz? 💻️",
+      "imagens": [
+        {
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/0f06022c-fdde-42ba-b6ae-dfad11fb224b/image.png?t=1797818087",
+          "credito": "Imagem: @MichaelDell | Reprodução",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "\"Por décadas, tivemos que aprender a usar computadores. Agora, os computadores estão aprendendo a nos entender.\"\n\nMichael Dell monta e usa computadores há 45 anos. No sábado, ele escreveu que dois lançamentos desta semana são a maior mudança no jeito de usar o PC desde o mouse: O que foi lançado:\n\nSkydive (OpenAI): o ChatGPT acompanha a tela ao vivo e clica e digita no seu lugar, a partir de comandos de voz. Estreou no Mac no dia 14 e chegou ao Windows na sexta (18). Assinantes do Plus podem testar de graça por até uma hora por semana até 2 de janeiro.\n\nQuick write (Anthropic): você segura uma tecla, fala, e o Claude escreve em quase qualquer app ou site. Ele também arruma a frase: \"às 3, na verdade, às 4\" vira \"às 4\". Saiu na quinta (17), em versão de testes ainda.\n\nPor que isso importa? Desde o mouse, quem se adaptava era você: decorar menus, atalhos e onde fica cada botão. A promessa agora é o contrário. Nas respostas ao post, o investidor Bill Gurley foi além: se a AI usa os apps por você, um dia os próprios apps deixam de importar.\n\nSó que tem um porém... Para entender você, o computador precisa ver e ouvir. O Skydive assiste à tela em vídeo — a OpenAI diz que não guarda imagens nem áudio. No quick write, a voz vai para os servidores da Anthropic, inclusive a de quem estiver por perto — a empresa diz que não guarda o áudio, mas salva o texto.\n\nSe você ficou na dúvida, Michael Dell é o cara que deu o nome à marca de computadores Dell. Ele fundou a empresa em 1984, aos 19 anos, com US$ 1.000, no quarto do alojamento da faculdade. A história está no livro Jogue limpo, mas vença — fica a dica."
+    },
+    {
+      "categoria": "POLÍTICA",
+      "manchete": "A posse de Lula já tem patrocinador",
+      "imagens": [
+        {
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/d304a127-1b16-46d5-8aab-32d981ca1a94/image.png?t=1797818901",
+          "credito": "Imagem: Fabio Rodrigues-Pozzebom | Agência Brasil",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "O festival da posse de Lula, em 5 de janeiro, na Esplanada dos Ministérios, já tem os dois primeiros patrocinadores. A J&F, dos irmãos Batista, donos da JBS, e a Amil, de José Seripieri Filho, vão pagar juntas R$ 15 milhões.Quem são eles:\n\nSeripieri, o Júnior, chamou o presidente de \"meu eterno inspirador\" em 2023, e já emprestou o jatinho para ele ir à COP27, em 2022.\n\nJoesley Batista ajudou a articular o encontro de Lula com Trump, em maio. Em 2017, foi preso na Lava Jato e acusou Lula e Dilma em sua delação de receberem US$ 80 milhões no exterior — os dois negaram.\n\nVoltando ao evento da posse… Como funciona? Quem vende as cotas é a Embratur, agência federal de promoção do turismo, por meio de um edital aberto a empresas. São 13 cotas, como num grande festival de música:\n\n\"Apresenta\" (R$ 10 milhões): a J&F levou uma das duas. Assina o festival, dá nome a um palco e ganha um \"momento da marca\" na abertura.\n\n\"Experiência\" (R$ 5 milhões): a Amil levou uma das duas. Dá nome à área VIP do backstage.\n\nAinda sobram quatro cotas de R$ 2,5 milhões e cinco de R$ 1 milhão. Se tudo for vendido, são R$ 45 milhões.\n\nAlém dos nomes nos palcos, há posts e vídeos nas redes do evento e ações com influenciadores — oito para a J&F e seis para a Amil. Com público estimado em 500 mil pessoas, a cota da J&F sai a cerca de R$ 20 por pessoa.\n\nQuem paga o resto? Segundo o Planalto, o palco é bancado pelos governos federal e do DF e por empresas. Os patrocínios cobrem a logística dos artistas, que não vão cobrar cachê, segundo o governo. O custo total da festa ainda não foi divulgado.\n\nA lista de nomes está crescendo e já inclui celebridades como Zeca Pagodinho, Roger Waters, Seu Jorge, Nando Reis, Pabllo Vittar, Alceu Valença, Diogo Nogueira, Xamã e MC Cabelinho. Ao todo, a line-up já conta com 77 artistas."
+    },
+    {
+      "categoria": "ECONOMIA",
+      "manchete": "Ganhou no STF, mas a reforma pode ficar para março",
+      "imagens": [
+        {
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/6020cd58-613d-4f30-a0e0-6a46912a355e/REFORMA-ADIAMENTO.png?t=1797819739",
+          "credito": "Imagem: Ministério da Fazenda | Reprodução",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "Na última sexta, o governo teve uma vitória no STF: por 7 a 3, os ministros mantiveram para 1º de janeiro o início da cobrança dos novos impostos da reforma tributária. No entanto, no sábado, o próprio governo propôs adiar tudo para 1º de março.\n\nO que muda? Fazenda, AGU e o Comitê Gestor do IBS, que reúne estados e municípios, ofereceram um acordo às confederações empresariais que pediam o adiamento. Pela proposta:\n\nA cobrança da CBS (federal, no lugar de PIS e Cofins), do IBS (de estados e municípios) e do Imposto Seletivo, o \"imposto do pecado\", começa só em 1º de março.\n\nA fase de testes ganha dois meses, até 28 de fevereiro.\n\nPIS, Cofins, IPI e IOF-Seguros seguem valendo em janeiro e fevereiro.\n\nPor que as empresas pediram mais tempo? A alíquota da CBS, de 10,5%, foi definida a poucos dias do início, e as confederações apontam 13 lacunas nas regras, como o uso de créditos e a emissão de notas fiscais.\n\nA CNC calcula que uma das regras pode prender R$ 42,7 bilhões por mês do capital de giro das empresas.\n\nCalma lá: O adiamento ainda não vale de imediato. O STF precisa homologar o acordo e, até lá, o Comitê Gestor manda as empresas se prepararem para janeiro — faltam 11 dias."
+    },
+    {
+      "categoria": "QUICK TAKES",
+      "manchete": "Quick takes",
+      "imagens": [],
+      "texto": ""
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "data": "2026-12-21",
+  "fonte": "quanta",
+  "titulo": "Quanta Magazine — 21/12/2026",
+  "link": "https://www.quantamagazine.org/",
+  "categorias": [
+    "QUANTA"
+  ],
+  "manchetes": [
+    {
+      "categoria": "QUANTA",
+      "manchete": "Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling",
+      "imagens": [
+        {
+          "url": "https://www.quantamagazine.org/wp-content/uploads/2026/12/eth-disproved-cr.Nash-Weerasekera-Default.webp",
+          "alt": "Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling",
+          "credito": "Quanta Magazine",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "The result, which deals with a question closely related to the famous “P versus NP” problem, has upended core assumptions about how hard computational problems really are.",
+      "link": "https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/"
+    }
+  ]
+}

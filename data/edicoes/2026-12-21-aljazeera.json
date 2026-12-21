@@ -1,0 +1,39 @@
+{
+  "data": "2026-12-21",
+  "fonte": "al-jazeera",
+  "titulo": "Al Jazeera — 21/12/2026",
+  "link": "https://www.aljazeera.com/",
+  "categorias": [
+    "AL JAZEERA"
+  ],
+  "manchetes": [
+    {
+      "categoria": "AL JAZEERA",
+      "manchete": "Trump says Iran given ‘hope certificate’ after Pentagon funding bill fails",
+      "imagens": [
+        {
+          "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26355708799359-1797885107.jpg?resize=1920%2C1440",
+          "alt": "Trump says Iran given ‘hope certificate’ after Pentagon funding bill fails",
+          "credito": "Al Jazeera",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "US president condemns Democrats for opposing $1.1tn annual Pentagon budget in push for limits on war with Iran.",
+      "link": "https://www.aljazeera.com/news/2026/12/21/trump-says-iran-given-hope-certificate-after-pentagon-funding-bill-fails"
+    },
+    {
+      "categoria": "AL JAZEERA",
+      "manchete": "Sudan gold mine collapse kills at least 30 people",
+      "imagens": [
+        {
+          "url": "https://www.aljazeera.com/wp-content/uploads/2025/11/2013-04-28T120000Z_1173112254_GM1E94S0Z3701_RTRMADP_3_SUDAN-1763975900.jpg?resize=1920%2C1440",
+          "alt": "Sudan gold mine collapse kills at least 30 people",
+          "credito": "Al Jazeera",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "The Sudanese ⁠Mineral Resources Company says deadly incident occurred after a ladder inside the shaft broke.",
+      "link": "https://www.aljazeera.com/news/2026/12/21/sudan-gold-mine-collapse-kills-at-least-30-people"
+    }
+  ]
+}

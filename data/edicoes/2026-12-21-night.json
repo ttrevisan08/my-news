@@ -1,0 +1,70 @@
+{
+  "data": "2026-12-21",
+  "fonte": "the-news-night",
+  "titulo": "The News At Night #376 — 21/12/2026",
+  "link": "https://thenewscc.beehiiv.com/p/night-376",
+  "categorias": [
+    "BRASIL",
+    "TECNOLOGIA",
+    "NEGÓCIOS",
+    "MUNDO",
+    "NEED TO KNOW",
+    "FOTO DO DIA",
+    "ECONOMIA"
+  ],
+  "manchetes": [
+    {
+      "categoria": "BRASIL",
+      "manchete": "Cada um no seu quadrado",
+      "imagens": [],
+      "texto": "O STF começou hoje a julgar, no plenário virtual, a proposta de Gilmar Mendes para impedir que ministros derrubem, sozinhos, decisões de colegas. A votação vai até 8 de janeiro — em pleno recesso.\n\nA ideia nasceu da briga pela diplomação de Deltan Dallagnol. Luiz Fux desautorizou Flávio Dino, que tinha suspendido a diplomação, e os dois passaram a cassar as decisões um do outro.\n\nO que vem agora: Se a proposta passar, um ministro não poderá mais suspender sozinho a ordem de um colega. Pedidos desse tipo irão direto ao plenário, e as liminares individuais terão de ser levadas na hora para o colegiado. (Aprofunde)"
+    },
+    {
+      "categoria": "TECNOLOGIA",
+      "manchete": "Chip com GPS",
+      "imagens": [],
+      "texto": "🇨🇳\n\nA China prometeu hoje \"medidas resolutas\" contra um pacote de leis dos EUA que obriga os chips de AI exportados a ter um mecanismo de rastreamento. O Senado aprovou o texto por unanimidade no domingo, e a Câmara deve votar ainda hoje.\n\nO estopim foi o escândalo da Nvidia. O CEO, Jensen Huang, admitiu ao Congresso que chips da empresa estão sendo contrabandeados. Isso sem falar no caso dele com uma suposta espiã chinesa que era CEO de uma empresa compradora de chips.\n\nA China tem cartas na manga: No ano passado, o país proibiu a exportação de terras raras para os EUA, elementos essenciais para celulares e carros elétricos. A proibição aconteceu depois de negociações, mas a suspensão vence em 10/01. (Aprofunde)"
+    },
+    {
+      "categoria": "NEGÓCIOS",
+      "manchete": "Nota baixa, sala cheia",
+      "imagens": [],
+      "texto": "Vingadores: Doutor Destino estreou com US$ 977 milhões no mundo, a segunda maior abertura da história. Só Ultimato, com US$ 1,2 bilhão em 2019, fez mais. Nos EUA e no Canadá, a bilheteria bateu o recorde de Homem-Aranha: Um Novo Dia.\n\nO curioso é que pouca gente botava fé: O filme tem pouco mais de 40% de aprovação no Rotten Tomatoes, a pior nota entre os 39 títulos da Marvel. Depois das primeiras críticas, as ações da Disney caíram quase 6% em dois dias.\n\nBilheteria não é tudo: O filme custou cerca de US$ 400 milhões, e parte dos analistas de Wall Street acham que a nota fraca pesa sobre a marca Marvel. Se você está se perguntando, Duna: Parte Três fez US$ 180 milhões em bilheteria global. (Aprofunde)"
+    },
+    {
+      "categoria": "BRASIL",
+      "manchete": "Adiar a reforma tributária para março pode custar até R$ 11,3 bilhões à União, segundo cálculo da AGU enviado ao STF",
+      "imagens": [],
+      "texto": ""
+    },
+    {
+      "categoria": "MUNDO",
+      "manchete": "Tempestade de neve deixa mais de 500 mil sem luz no noroeste dos EUA e trava as viagens de Natal",
+      "imagens": [],
+      "texto": ""
+    },
+    {
+      "categoria": "NEED TO KNOW",
+      "manchete": "Need to know",
+      "imagens": [],
+      "texto": "• Kremlin diz não conhecer o plano de Zelensky para ampliar a trégua de Natal e conta só com três pausas de 48h\n\n• Casas Bahia tem prejuízo de quase R$ 4,5 bilhões no 3tri e fecha 299 lojas em três meses\n\n• Prefeitura de São Paulo suspende o rodízio de carros a partir de hoje, com volta prevista para 11/01"
+    },
+    {
+      "categoria": "FOTO DO DIA",
+      "manchete": "Foto do dia",
+      "imagens": [
+        {
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/c1b092b5-4df2-4c10-ba02-995e5af3172f/image.png?t=1797873094",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "O piloto Kimi Antonelli, da Mercedes, foi recebido nesta segunda pelo papa Leão XIV no Vaticano, ao lado da família. A audiência vinha sendo negociada desde junho, quando o italiano liderava o Mundial de Fórmula 1 aos 19 anos. (Imagem: Getty | Reprodução)"
+    },
+    {
+      "categoria": "ECONOMIA",
+      "manchete": "Fechamento do mercado",
+      "imagens": [],
+      "texto": "DÓLAR: -0,47% | R$ 5,65 · BITCOIN: -3,19% | US$ 44.891,1 · EURO: -0,17% | R$ 6,04 · IBOVESPA: +1,50% | 167.535 pts · S&P 500: +0,61% | 7.346,49 pts · NASDAQ: +0,52% | 25.017,28 pts"
+    }
+  ]
+}
