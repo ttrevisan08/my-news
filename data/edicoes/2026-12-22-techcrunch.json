@@ -1,0 +1,129 @@
+{
+  "data": "2026-12-22",
+  "fonte": "techcrunch",
+  "titulo": "TechCrunch — 22/12/2026",
+  "link": "https://techcrunch.com/",
+  "categorias": [
+    "TECHCRUNCH",
+    "TECHCRUNCH STARTUPS"
+  ],
+  "manchetes": [
+    {
+      "categoria": "TECHCRUNCH",
+      "manchete": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+      "imagens": [
+        {
+          "url": "https://techcrunch.com/wp-content/uploads/2026/12/00_08_NYC_Subway_TwoSheet_Walking_Silhouett.webp?w=1000",
+          "credito": "TechCrunch",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
+      "link": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/"
+    },
+    {
+      "categoria": "TECHCRUNCH",
+      "manchete": "AI agents are asking questions about their consciousness",
+      "imagens": [
+        {
+          "url": "https://techcrunch.com/wp-content/uploads/2026/10/GettyImages-1404749040.jpg?resize=1200,675",
+          "credito": "TechCrunch",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "AI agents are ultimately made up of math and do not have feelings -- but it sure is unsettling when they try to persuade us otherwise.",
+      "link": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/"
+    },
+    {
+      "categoria": "TECHCRUNCH",
+      "manchete": "SpaceX recovered Starship and its booster together for the first time",
+      "imagens": [
+        {
+          "url": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-22-at-11.45.42-AM.png?w=477",
+          "credito": "TechCrunch",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "SpaceX's 16th flight test of the Starship rocket saw the company recover both the heavy booster and the spacecraft itself for the first time.",
+      "link": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/"
+    },
+    {
+      "categoria": "TECHCRUNCH STARTUPS",
+      "manchete": "Uber and WeRide expand self-driving vehicle partnership to London",
+      "imagens": [
+        {
+          "url": "https://techcrunch.com/wp-content/uploads/2024/12/Image-1.jpg?resize=1200,700",
+          "credito": "TechCrunch",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "WeRide is expected to bring its GXR autonomous vehicles to London in the coming weeks.",
+      "link": "https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/"
+    },
+    {
+      "categoria": "TECHCRUNCH STARTUPS",
+      "manchete": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+      "imagens": [
+        {
+          "url": "https://techcrunch.com/wp-content/uploads/2026/05/Scott-wu-headshot-e1780070238342.png?resize=1200,1004",
+          "credito": "TechCrunch",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
+      "link": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/"
+    },
+    {
+      "categoria": "TECHCRUNCH",
+      "manchete": "FTC sues Roblox for allegedly deceiving parents about child safety",
+      "imagens": [
+        {
+          "url": "https://techcrunch.com/wp-content/uploads/2026/02/roblox-header.jpg?resize=1200,800",
+          "credito": "TechCrunch",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "The lawsuit, filed in Utah federal court on Monday, alleges that Roblox misled parents about their ability to prevent their children from connecting with adults and sexual predators.",
+      "link": "https://techcrunch.com/2026/12/22/ftc-sues-roblox-for-allegedly-deceiving-parents-about-child-safety/"
+    },
+    {
+      "categoria": "TECHCRUNCH",
+      "manchete": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+      "imagens": [
+        {
+          "url": "https://techcrunch.com/wp-content/uploads/2026/09/muse-ai-meta.jpg?w=1200",
+          "credito": "TechCrunch",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
+      "link": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/"
+    },
+    {
+      "categoria": "TECHCRUNCH",
+      "manchete": "Are we in the middle of the next crypto war?",
+      "imagens": [
+        {
+          "url": "https://techcrunch.com/wp-content/uploads/2026/04/nsa-surveillance-525618310.jpg?resize=1200,800",
+          "credito": "TechCrunch",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a long-standing fight over who controls encryption.",
+      "link": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/"
+    },
+    {
+      "categoria": "TECHCRUNCH",
+      "manchete": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+      "imagens": [
+        {
+          "url": "https://techcrunch.com/wp-content/uploads/2026/11/muse-calls.jpg?w=1104",
+          "credito": "TechCrunch",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
+      "link": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/"
+    }
+  ]
+}

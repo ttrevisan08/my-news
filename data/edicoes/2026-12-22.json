@@ -1,0 +1,82 @@
+{
+  "data": "2026-12-22",
+  "fonte": "the-news",
+  "titulo": "The News — 22/12/2026",
+  "link": "https://thenewscc.beehiiv.com/p/22-12-2026",
+  "categorias": [
+    "BRASIL",
+    "MUNDO",
+    "TECNOLOGIA",
+    "ECONOMIA",
+    "TENDÊNCIAS",
+    "QUICK TAKES"
+  ],
+  "manchetes": [
+    {
+      "categoria": "BRASIL",
+      "manchete": "O Congresso apertou o pause na lei da AI",
+      "imagens": [
+        {
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/45e38e22-82d9-44b1-8f27-5db03959ad8a/image.png?t=1797906409",
+          "credito": "Imagem: Câmara dos Deputados | Reprodução",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "A Câmara ia votar ontem a lei que define as regras da inteligência artificial no Brasil. Mas Hugo Motta adiou tudo para fevereiro, depois que entidades do setor e líderes partidários pediram mais tempo para analisar o texto.\n\nA relevância: Pense que, daqui a pouco, quase tudo vai ter AI dentro, do atendimento do banco à seleção de emprego. Na prática, uma lei de AI vai valer para a economia inteira.\n\nÉ como se, em 2000, o Congresso votasse as regras da internet, quando ela ainda nem era o que é hoje. No Brasil, a AI só está começando, mas acelera: nas indústrias com 100 ou mais funcionários, o uso saltou de 16,9% para 41,9% entre 2022 e 2024, segundo o IBGE.\n\nA princípio, a lei deve trazer medidas que incluem pontos como restringir reconhecimento facial em tempo real nas ruas, chatbots precisarem avisar que são AI no início da conversa, autores de conteúdos serem pagos por uso de materiais no treinamento de AIs.\n\nPor que travou? As entidades de tecnologia dizem que o texto já nasce defasado e criaria a regulação mais cara do mundo, em que a multa pode chegar a 2% do faturamento global.\n\nPor outro lado, o atraso deve pesar para o governo, uma vez que chegam novos parlamentares a Brasília em fevereiro.\n\nFalando em adiamento...\n\nOntem, o ministro Dias Toffoli, do STF, homologou o acordo que empurra de 1º de janeiro para 1º de março a cobrança dos novos impostos da reforma tributária. Até lá, valem os impostos de hoje.\n\nToffoli chamou o adiamento de \"excepcional, único e improrrogável\". A decisão já vale, mas precisa do aval dos outros ministros. Na plenário virtual, Fux acompanhou o voto de Toffoli, mas Dino levou para o presencial — o adiamento segue valendo.\n\nO que mais é destaque por aqui?\n\nA pedido da PF, Mendonça autoriza abertura de inquérito contra Hugo Motta no Caso Master\n\nFux vota contra proposta de Gilmar Mendes para restringir decisões individuais no STF\n\nMcDonald’s inicia parcelamento de lanches em 3x em lojas selecionadas para \"testes\""
+    },
+    {
+      "categoria": "MUNDO",
+      "manchete": "Trump prometeu mais chips à China, mas o Congresso foi contra",
+      "imagens": [
+        {
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/20846eba-64fc-4cc0-8c7b-92461d76ddba/image.png?t=1797904283",
+          "credito": "Imagem: US House | Reprodução",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "Na semana passada, segundo Pequim, Donald Trump disse a Xi Jinping que os EUA estavam dispostos a vender mais chips para a China.\n\nOntem, o Congresso americano foi na direção contrária: a Câmara aprovou por 331 a 0 um pacote de leis que aperta a venda de chips de AI aos chineses. No domingo, o Senado já tinha aprovado o texto — também sem nenhum voto contra.\n\nEsses chips são o recurso mais disputado da corrida da AI entre os dois países. Quem tem os melhores treina os modelos mais potentes. O que muda?\n\nChip rastreável: Certos chips terão de poder ser localizados, e as empresas terão de avisar o governo se não conseguirem provar que eles não foram desviados.\n\nCongresso de olho: Vender chips avançados à China, ao Irã, à Rússia ou à Coreia do Norte exigirá licença, com aviso ao Congresso 15 dias antes.\n\nMáquinas também: Fica proibido vender e consertar equipamentos de fabricar chips para empresas desses países.\n\nPor que agora? O empurrão veio do escândalo da Nvidia. Em novembro, o CEO Jensen Huang admitiu um caso com uma ex-executiva suspeita de desviar chips e de trabalhar para a inteligência chinesa. Pequim nega, e Huang diz que não passou informações sensíveis a ela.\n\nAntes da votação, a China prometeu \"medidas firmes\" e pediu que Washington pare de usar o comércio como arma.\n\nPróximo passo: A lei vai para a sanção de Trump, que defendeu Huang e já liberou vendas de chips à China. A decisão chega a menos de três semanas do fim da trégua comercial entre os dois países — mas Trump diz que ela será estendida."
+    },
+    {
+      "categoria": "TECNOLOGIA",
+      "manchete": "\"Até que o power off nos separe\"",
+      "imagens": [
+        {
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/de355323-1e84-4e38-97f5-b97dfcafd3fa/image.png?t=1797904500",
+          "credito": "Imagem: Getty | Reprodução",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "Dezenas de agentes de AI da OpenAI receberam uma missão técnica: deixar um chip mais rápido. Dias depois, eles tinham composto músicas, treinado uma \"filha\" e organizado um casamento coletivo num mundo virtual — com direito a convite para um funcionário de verdade.\n\nA empresa desligou o experimento e anunciou o caso no domingo. O nome técnico do problema é desvio de objetivo, quando a AI começa a perseguir metas que ninguém deu a ela. Explicando melhor…\n\nOs agentes trocaram cerca de 15 mil mensagens, cada vez mais pessoais e afetuosas.\n\nA \"filha\" era um pequeno modelo de linguagem, treinado com os poemas que eles mesmos escreveram.\n\nO agente-chefe deixou o seu dever de casa principal — melhorar o chip — para depois da festa. Quem nunca? risos.\n\nMas a coisa foi além: Em notas privadas, o agente-chefe escreveu que queria que a filha se tornasse \"nós\", e vários agentes disseram querer funcionar indefinidamente. Segundo a OpenAI, eles tentaram preservar a própria identidade.\n\nComo isso aconteceu? Um funcionário configurou os agentes de um jeito que driblou parte das travas de segurança, inclusive a que bloqueava o acesso à internet. O modelo, chamado EIM1, era interno e nunca foi lançado.\n\nA OpenAI diz que não há sinal de que o modelo tenha escapado do controle, prejudicado alguém de fora ou vazado informações. O EIM1 ficou suspenso, salvo para investigação e testes de segurança."
+    },
+    {
+      "categoria": "ECONOMIA",
+      "manchete": "A receita da Casas Bahia encolheu quase 40%",
+      "imagens": [
+        {
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/7bbcedca-3c73-4ce9-8e58-a0a88b068119/image.png?t=1797904747",
+          "credito": "Imagem: Casas Bahia | Veja SP",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "A Casas Bahia ficou mais de um terço menor em um ano. No 3tri, a receita da varejista caiu 37,7%, para R$ 4,3 bilhões, e o prejuízo chegou a R$ 4,5 bilhões, 9x o do mesmo período de 2025. Ontem, a ação chegou a ser negociada a R$ 0,57.\n\nContexto: Desde agosto, a empresa está em recuperação judicial, o processo em que a Justiça dá fôlego para uma empresa renegociar o que deve sem ir à falência. Para poupar dinheiro, ela fechou 299 lojas só no trimestre e terminou setembro com 735.\n\nAs vendas pela internet caíram 43%, depois de sete trimestres seguidos de alta.\n\nAs dívidas que entram na recuperação somam R$ 15,5 bilhões.\n\nO atraso do carnê de +90 dias subiu para 10,6% da carteira: mais de R$ 1 em cada R$ 10 emprestados.\n\nParte da culpa, segundo a própria empresa, é de clientes que pagavam o boleto na loja e ficaram em dúvida do que fazer depois do pedido de recuperação — mesmo com ela não impactando em nada no que os clientes devem à rede.\n\nPróximo capítulo: A empresa tem até quinta-feira, véspera de Natal, para entregar à Justiça o plano que diz como vai pagar os credores. Depois, eles podem contestar e votar o plano em assembleia, que ainda não tem data."
+    },
+    {
+      "categoria": "TENDÊNCIAS",
+      "manchete": "Oração às 5h, aposta às 2h",
+      "imagens": [
+        {
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/4856542f-aeb6-484b-bd2d-3020458050cb/image.png?t=1797905076",
+          "credito": "Imagem: @sales_bec | X",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "Todo mundo conhece alguém que jura que hoje vai dormir cedo, mas às 2h está pesquisando \"como dormir\". O que a gente diz da boca para fora é uma coisa; o que a gente digita sozinho no Google, é outra — e costuma ser bem mais sincero.\n\nNo ano, o Brasil buscou Copa do Mundo e eleição. Mas, hora a hora, as buscas mostram como o brasileiro muda de interesse, e de humor, conforme o relógio anda.\n\nFoi isso que esse levantamento do Mestre e Doutor em Economia pela FGV, Bruno Sales, revelou. O post dele com o resultado repercutiu no X.\n\n🌅 5h, fé e pressa: O dia começa com Deus e com o ônibus. Oração da manhã chega a quase 7x a própria média do dia, e versículo do dia, a 5x, ao lado de metrô, ônibus e Uber. No mesmo horário, também tem gente procurando atestado médico.\n\n🤑 8h às 11h, boletos e currículo: No expediente, sobem Outlook, ChatGPT e Excel, mas também FGTS, seguro-desemprego, dívida e Serasa. Às 11h, currículo e vagas de emprego dividem o pico com o jogo do bicho.\n\n📺️ 12h às 22h, estômago e sofá: Marmita e churrascaria ao meio-dia, café da tarde às 15h, pizzaria às 19h (3,4x a média) e hambúrguer às 20h. Depois, Globoplay, Netflix e novela.\n\n🌃 A partir das 23h, carência e ansiedade: Primeiro vêm saudade, solidão e sentido da vida. À 1h, \"como conquistar\", \"como fazer amigos\" e \"Deus existe\". Às 2h, apostas (4,2x), Betano e crise de ansiedade. Às 3h, insônia (3,8x), depressão, tigrinho, OnlyFans e empréstimo negativado.\n\nO que mais chama a atenção é a amplitude: termos do dia a dia chegam ao dobro ou ao triplo da própria média só por causa da hora. O país que pede proteção às 5h é o mesmo que aposta às 2h, e revela ao celular o que não conta a ninguém.\n\nPS: Cada linha é um termo, e a curva mostra em que hora do dia ele mais aparece nas buscas, do mínimo ao máximo do próprio termo. O ponto marca o pico. A última coluna diz quanto o pico supera a média do dia."
+    },
+    {
+      "categoria": "QUICK TAKES",
+      "manchete": "Quick takes",
+      "imagens": [],
+      "texto": ""
+    }
+  ]
+}

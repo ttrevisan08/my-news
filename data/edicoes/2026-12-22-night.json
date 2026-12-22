@@ -1,0 +1,94 @@
+{
+  "data": "2026-12-22",
+  "fonte": "the-news-night",
+  "titulo": "The News At Night #377 — 22/12/2026",
+  "link": "https://thenewscc.beehiiv.com/p/night-377",
+  "categorias": [
+    "BRASIL",
+    "MUNDO",
+    "ECONOMIA",
+    "NEGÓCIOS",
+    "SAÚDE",
+    "NEED TO KNOW",
+    "FOTO DO DIA"
+  ],
+  "manchetes": [
+    {
+      "categoria": "BRASIL",
+      "manchete": "Cartas na mesa",
+      "imagens": [],
+      "texto": "A PF fez uma operação que mira Flávio Bolsonaro e o advogado Willer Tomaz, investigados por suspeita de lavagem de dinheiro e evasão de divisas. A Loteria estadual do RJ também foi alvo. Os 21 mandados foram expedidos pelo STF, onde o caso está com Moraes, e tiveram aval da PGR.\n\nAs bets estão no centro do caso. A PF quer saber se Willer criou uma estrutura para ocultar dinheiro ilícito por meio de plataformas de apostas e empresas em Portugal. Já Flávio seria \"usuário secundário\" de uma conta bancária e teria se beneficiado com o custeio de aeronaves.\n\nO outro lado: A defesa de Willer afirma que não houve lavagem de dinheiro nem qualquer outra irregularidade e que todas as operações são lícitas e foram declaradas. (Aprofunde)"
+    },
+    {
+      "categoria": "MUNDO",
+      "manchete": "Puxadinho na Casa Branca",
+      "imagens": [],
+      "texto": "O governo Trump fechou um acordo para vender a sede da Cruz Vermelha americana à fundação da biblioteca presidencial do próprio Trump, comandada pelo filho dele, Eric. O presidente confirmou o negócio hoje.\n\nO preço é o centro do dilema: O imóvel ocupa um quarteirão inteiro perto da Casa Branca e vai sair por US$ 25 milhões. Uma avaliação independente encomendada pelo governo avaliou em US$ 17,2 milhões, mas o Distrito de Columbia a avalia em US$ 111 milhões.\n\nA Cruz Vermelha tem uso permanente do endereço desde 1913, dado pelo Congresso, e soube da venda pela imprensa. Ela afirma que o negócio não tem base legal. Agora, os democratas prometem barrar o acordo. (Aprofunde)"
+    },
+    {
+      "categoria": "ECONOMIA",
+      "manchete": "\"Amo muito tudo isso\" em 3x",
+      "imagens": [],
+      "texto": "O McDonald's está testando parcelar lanches em até 3x sem juros em alguns restaurantes do Brasil. A novidade viralizou quando um influenciador filmou a placa de uma loja que divide pedidos a partir de R$ 85.\n\nPor que isso agora? A rede diz que o teste é voltado a pedidos de maior valor e serve para avaliar se os clientes aceitam a novidade. Na prática, um pedido de R$ 90 viraria três parcelas de R$ 30.\n\nO que está por trás: O teste acontece num país em que 81,8% das famílias têm dívidas. Parcelar nada mais é que um jeito de atrair o público que não tem dinheiro no bolso para pagar à vista. O Méqui não revelou quais lojas participam. (Aprofunde)"
+    },
+    {
+      "categoria": "NEGÓCIOS",
+      "manchete": "Mensagens indicam que Vorcaro liberou ao menos R$ 43,7 milhões à empresa da cunhada de Hugo Motta, que defende a própria conduta",
+      "imagens": [],
+      "texto": ""
+    },
+    {
+      "categoria": "BRASIL",
+      "manchete": "André Mendonça pede vista e suspende o julgamento no STF que pode limitar decisões individuais dos ministros",
+      "imagens": [],
+      "texto": ""
+    },
+    {
+      "categoria": "BRASIL",
+      "manchete": "Lula decide entregar liderança do governo no Congresso ao MDB",
+      "imagens": [],
+      "texto": ""
+    },
+    {
+      "categoria": "NEGÓCIOS",
+      "manchete": "Casas Bahia apresenta seu plano de recuperação judicial, que prevê converter dívidas em ações",
+      "imagens": [],
+      "texto": ""
+    },
+    {
+      "categoria": "MUNDO",
+      "manchete": "Novo premiê de Israel encontra Trump pela primeira vez hoje, na Flórida, com o Irã no topo da agenda",
+      "imagens": [],
+      "texto": ""
+    },
+    {
+      "categoria": "SAÚDE",
+      "manchete": "Justiça argentina condena profissionais de saúde acusados pela morte de Maradona, com penas de três a dez anos de prisão",
+      "imagens": [],
+      "texto": ""
+    },
+    {
+      "categoria": "NEED TO KNOW",
+      "manchete": "Need to know",
+      "imagens": [],
+      "texto": "• ONU nomeia a guianense Catherine Pollard como secretária-geral interina, a primeira mulher no posto, após impasse na sucessão de Guterres\n\n• Em dia de calor recorde, capital paulista registra alagamentos, e 480 mil imóveis ficam sem luz na Grande SP\n\n• Neymar renova com o Santos até dez/2027 e vai disputar a Libertadores pelo clube"
+    },
+    {
+      "categoria": "FOTO DO DIA",
+      "manchete": "Foto do dia",
+      "imagens": [
+        {
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/7df78996-d54a-4624-88fd-070b10ff8775/image.png?t=1797973947",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "A SpaceX conseguiu hoje, pela primeira vez, recuperar as duas partes do Starship num mesmo voo. O propulsor foi agarrado pela torre de lançamento, no Texas, ontem, minutos depois da decolagem, e a nave voltou da órbita e foi capturada nesta tarde. É a primeira vez que um foguete orbital é recuperado por inteiro. (Imagem: Andrew McCarthy | X)"
+    },
+    {
+      "categoria": "ECONOMIA",
+      "manchete": "Fechamento do mercado",
+      "imagens": [],
+      "texto": "DÓLAR: +0,30% | R$ 5,66 · BITCOIN: +5,76% | US$ 47.587 · EURO: +0,28% | R$ 6,05 · IBOVESPA: -0,86% | 165.945 pts · S&P 500: -0,42% | 7.318,07 pts · NASDAQ: -1,08% | 24.745,98 pts"
+    }
+  ]
+}
