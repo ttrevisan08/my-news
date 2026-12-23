@@ -1,0 +1,25 @@
+{
+  "data": "2026-12-23",
+  "fonte": "al-jazeera",
+  "titulo": "Al Jazeera — 23/12/2026",
+  "link": "https://www.aljazeera.com/",
+  "categorias": [
+    "AL JAZEERA"
+  ],
+  "manchetes": [
+    {
+      "categoria": "AL JAZEERA",
+      "manchete": "Drone attacks target three oil tankers near Basra, Iraq halts oil exports",
+      "imagens": [
+        {
+          "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2c0ecf-1798049487.jpg?resize=1920%2C1440",
+          "alt": "Drone attacks target three oil tankers near Basra, Iraq halts oil exports",
+          "credito": "Al Jazeera",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "A security official tells Al Jazeera Iraq is unable to export oil as drone attacks escalate near the port of Basra.",
+      "link": "https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports"
+    }
+  ]
+}

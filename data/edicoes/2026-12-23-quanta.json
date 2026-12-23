@@ -1,0 +1,25 @@
+{
+  "data": "2026-12-23",
+  "fonte": "quanta",
+  "titulo": "Quanta Magazine — 23/12/2026",
+  "link": "https://www.quantamagazine.org/",
+  "categorias": [
+    "QUANTA"
+  ],
+  "manchetes": [
+    {
+      "categoria": "QUANTA",
+      "manchete": "The Year Mathematics Changed Forever",
+      "imagens": [
+        {
+          "url": "https://www.quantamagazine.org/wp-content/uploads/2026/12/Math-video-cr.Ibrahim-Rayinkatath-Default.webp",
+          "alt": "The Year Mathematics Changed Forever",
+          "credito": "Quanta Magazine",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "This year’s video recapping the biggest breakthroughs in mathematics had to race to keep up with a torrent of groundbreaking AI-powered proofs.",
+      "link": "https://www.quantamagazine.org/the-year-mathematics-changed-forever-20261223/"
+    }
+  ]
+}

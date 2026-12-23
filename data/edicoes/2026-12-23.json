@@ -1,0 +1,86 @@
+{
+  "data": "2026-12-23",
+  "fonte": "the-news",
+  "titulo": "The News — 23/12/2026",
+  "link": "https://thenewscc.beehiiv.com/p/23-12-2026",
+  "categorias": [
+    "MUNDO",
+    "BRASIL",
+    "TECNOLOGIA",
+    "EDUCAÇÃO",
+    "ECONOMIA",
+    "QUICK TAKES"
+  ],
+  "manchetes": [
+    {
+      "categoria": "MUNDO",
+      "manchete": "O que os EUA estão treinando perto de Cuba?",
+      "imagens": [
+        {
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/94389b52-3ab2-4db1-b166-b67bfb4c7cd4/image.png?t=1797990152",
+          "credito": "Imagem: Walter Michot | Miami Herald",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "Os militares americanos não precisam atravessar o mar para treinar ao lado de Cuba: eles já estão lá. O Comando Sul dos EUA anunciou exercícios marítimos e anfíbios no Caribe, inclusive na região da base naval de Guantánamo, no sudeste da ilha.\n\nO que estão treinando: Abordagem de barcos no mar, resgate de pessoal e retirada de feridos, contra \"todas as ameaças do hemisfério\", incluindo \"narcoterroristas\", segundo o comunicado. Não foi divulgado o número de tropas nem de navios.\n\nPor que chama atenção? O treino chega no auge da pressão sobre Havana. A imprensa americana relata que o governo Trump discute uma possível ação militar na ilha, mas um funcionário ouvido pela AP diz que nada foi decidido.\n\nNa sexta, Trump disse que não quer falar em derrubar o governo cubano, mas que \"algo muito dramático e positivo\" vai acontecer com Cuba nos próximos dois anos.\n\nMarco Rubio chamou a ilha de \"Estado falido\" e disse que ela \"tem que mudar\".\n\nDo outro lado: O presidente Miguel Díaz-Canel avisou que Cuba vira um \"inferno na terra\" para qualquer invasor. O chefe do Estado-Maior cubano diz que o país atualizou os planos contra possíveis ataques aéreos e começou a tirar moradores de perto de alvos.\n\nEm Washington, o deputado democrata Jim McGovern chamou uma invasão de \"incrivelmente estúpida\". A partir de 3 de janeiro, os democratas passam a controlar as duas casas do Congresso.\n\nCuriosidade: Os EUA alugam Guantánamo desde 1903, num contrato que só termina se os dois países concordarem. Desde a revolução de 1959, Havana diz que a presença americana é ilegal e se recusa a descontar o cheque anual do aluguel.\n\nFalando em EUA…\n\nBrasília e Washington fazem as pazes e confirmam retorno dos vistos para seus embaixadores\n\nTrump recebe novo premiê de Israel, Eisenkot, e afirma que não há plano imediato para ação militar contra o Irã"
+    },
+    {
+      "categoria": "BRASIL",
+      "manchete": "R$ 1,4 bilhão em apostas na mira da PF",
+      "imagens": [
+        {
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/87504ab2-bc49-4d17-a9b7-be5a8ba3e95f/image.png?t=1797990386",
+          "credito": "Imagem: @WillerTomaz | X",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "A Polícia Federal fez buscas ontem nos escritórios do Flávio Bolsonaro e do advogado Willer Tomaz, amigo dele. Os dois estão no exterior e não foram alvo de busca pessoal. A Operação Aposta Fugaz, autorizada por Moraes, cumpriu 21 mandados em cinco cidades.\n\nO que a PF investiga: Um suposto esquema de lavagem de dinheiro — fazer dinheiro de origem suspeita parecer limpo —, usando empresas, contas de terceiros e sites de apostas.\n\nO número que chama atenção: R$ 1,4 bilhão em transações ligadas a Willer e à Blaze, plataforma de apostas. A PF quer saber se foram apostas de verdade ou uma forma de esconder a origem do dinheiro.\n\nA apuração também mira contratos e o credenciamento de empresas na Loterj, a loteria do Rio. O ex-presidente do órgão, Hazenclever Cançado, também foi alvo.\n\nE o Flávio nisso? Segundo a PF, ele teria acesso como \"usuário master\" à conta de uma holding de Willer, e uma empresa de apostas ligada ao advogado pagou viagens em jatos executivos. Os dois já tinham viajado juntos em 2025, naquele tal jatinho que deu o que falar.\n\nO outro lado: Flávio e Willer negam irregularidades e dizem ser amigos, não sócios. A defesa de Willer afirma que as operações são lícitas e declaradas e que ele apostou com dinheiro próprio. A de Flávio diz que ainda não teve acesso aos autos.\n\nFalando em Master...\n\nSegundo a colunista Malu Gaspar, do O Globo, mensagens do celular de Daniel Vorcaro indicam que ele autorizou repasses de pelo menos R$ 43,7 milhões à empresa da cunhada de Hugo Motta, presidente da Câmara, que tinha um contrato de empréstimo de R$ 66 milhões com o Master.\n\nNas conversas, o pagamento aparece como \"prioridade absoluta\". Motta, alvo de inquérito no STF desde esta semana, diz que a investigação vai mostrar que sua conduta foi correta e ética."
+    },
+    {
+      "categoria": "TECNOLOGIA",
+      "manchete": "O foguete voltou inteiro para casa",
+      "imagens": [
+        {
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/1de6523a-537f-4a1c-8a6b-a5b6cb2bbd55/image.png?t=1797990911",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "(Imagens: SpaceX | Reprodução)\n\nImagine voar para o destino dos sonhos nas suas férias e, no pouso, ver a companhia aérea jogar o avião fora. Por décadas, foi assim com os foguetes. Ontem, a SpaceX fez o contrário pela primeira vez: recuperou um foguete orbital inteiro. Como foi:\n\n1) O voo 16 da Starship, o maior foguete já construído, decolou na segunda, de Starbase, no Texas.\n\n2) Cerca de 6,5 minutos depois, o propulsor Super Heavy voltou e foi agarrado pelos braços da torre de lançamento, apelidados de \"chopsticks\" — os palitinhos.\n\n3) A nave, a parte de cima, deu mais de 14 voltas na Terra, soltou 24 satélites Starlink e voltou para a mesma torre ontem à tarde, cerca de 22h depois da decolagem.\n\nEm novembro, a SpaceX já tinha pegado a nave, mas o propulsor explodiu sobre o Golfo do México. Agora, deu certo — veja aqui os vídeos.\n\nPor que isso importa? Jogar o foguete fora a cada lançamento encarece qualquer viagem ao espaço. O Falcon 9, o foguete mais usado da empresa, já reaproveita a parte de baixo, mas perde a de cima em todo voo. A Starship foi feita para reaproveitar tudo.\n\nElon Musk comemorou no X e disse que as duas partes \"estão em boa forma e vão voar de novo\". Para ele, o reuso dos foguetes é justamente a grande virada que torna possível levar a vida humana a outros planetas.\n\nO próximo teste: Pegar de volta é só metade do caminho. A SpaceX já reutilizou dois propulsores da Starship, mas nunca uma nave. A meta da empresa é fazer isso até o início de 2027."
+    },
+    {
+      "categoria": "EDUCAÇÃO",
+      "manchete": "Sonho americano só para americano",
+      "imagens": [
+        {
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/714ce507-71d4-4dab-96fe-7be13d0e6fd0/image.png?t=1797992199",
+          "credito": "Imagem: Stanford Athletics | Reprodução",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "Ganhar uma bolsa para jogar e estudar nos EUA é o sonho americano de muitos jovens atletas, inclusive brasileiros. Só que o Congresso de lá decidiu guardar a maior parte das vagas para quem é de casa.\n\nO projeto aprovado limita os estrangeiros a 20% de cada time universitário da primeira divisão, a partir de julho de 2029. Para virar lei, só falta a assinatura de Trump, que apoia o texto.\n\nNa prática, equipes com menos de dez atletas só poderão ter um estrangeiro. No tênis, em que cerca de 60% dos jogadores vêm de fora, um time de oito tem hoje, em média, quase cinco.\n\nTodo atleta sem cidadania americana nem green card — a residência permanente — entra na conta, inclusive quem já estiver no time em 2029. A universidade que descumprir pode perder acesso aos programas federais de crédito estudantil.\n\nOs dois lados: O deputado republicano Tim Walberg, um dos autores do limite, diz que ele devolve oportunidades aos jovens americanos. Já a associação de tênis universitário teme o fechamento de equipes.\n\nAinda pode mudar... Os democratas assumem o Congresso em janeiro, e senadores do partido já planejam rever o limite. Só que isso também dependeria de Trump."
+    },
+    {
+      "categoria": "ECONOMIA",
+      "manchete": "A conta da isenção do IR ainda não fechou",
+      "imagens": [
+        {
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/ccc0415e-5a67-42b9-aaf6-029357c58557/image.png?t=1797993836",
+          "credito": "Imagem: the news",
+          "tipo": "foto"
+        },
+        {
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/ad0cd484-e09c-470f-9482-df9054b2766a/image.png?t=1797994293",
+          "credito": "Imagem: the news",
+          "tipo": "grafico"
+        }
+      ],
+      "texto": "A cobrança de imposto sobre lucros e dividendos arrecadou R$ 7,4 bilhões de janeiro a novembro, segundo a Receita. Isso é 1/4 dos quase R$ 30 bi que o governo esperava no início do ano — e ainda não chega à previsão revisada em setembro, de R$ 10,5 bi.\n\nContexto: Desde janeiro, cerca de 15 milhões de brasileiros que ganham até R$ 5 mil por mês deixaram de pagar Imposto de Renda, a um custo estimado de R$ 25 bilhões por ano. A taxação dos dividendos, a parte do lucro que a empresa divide com os sócios, veio para cobrir essa perda.\n\nQuem paga a conta? São duas cobranças:\n\n10% retidos na fonte sobre dividendos acima de R$ 50 mil por mês pagos pela mesma empresa;\n\num imposto mínimo para quem ganha mais de R$ 600 mil por ano, cerca de 141 mil pessoas, acertado na declaração anual.\n\nO que explica a diferença: O motivo mais citado é a corrida do fim de 2025. Empresas como Vale e Itaú anteciparam o pagamento de dividendos para escapar da cobrança, e o 1tri rendeu só R$ 463 milhões.\n\nPela regra de transição, o lucro apurado até 2025 continua isento mesmo quando é pago em 2026, segundo a Receita. Esse efeito tende a passar, e a arrecadação de fato cresceu ao longo do ano se olharmos mês a mês.\n\nMas a Receita aponta uma mudança mais duradoura: muitas empresas trocaram dividendos por juros sobre capital próprio — outra forma de pagar os sócios, que a empresa pode abater do próprio imposto. A arrecadação nessa modalidade subiu 36%.\n\n*Asterisco: A conta de 2026 ainda não terminou. O fim do ano costuma concentrar a distribuição de lucros, e o imposto mínimo da alta renda só entra na declaração do IR, em 2027."
+    },
+    {
+      "categoria": "QUICK TAKES",
+      "manchete": "Quick takes",
+      "imagens": [],
+      "texto": ""
+    }
+  ]
+}
