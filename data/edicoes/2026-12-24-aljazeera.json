@@ -1,0 +1,67 @@
+{
+  "data": "2026-12-24",
+  "fonte": "al-jazeera",
+  "titulo": "Al Jazeera — 24/12/2026",
+  "link": "https://www.aljazeera.com/",
+  "categorias": [
+    "AL JAZEERA"
+  ],
+  "manchetes": [
+    {
+      "categoria": "AL JAZEERA",
+      "manchete": "Explosions rock former Kataib Hezbollah stronghold in Iraq",
+      "imagens": [
+        {
+          "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2d712a2169-1798140202.jpg?resize=1920%2C1440",
+          "alt": "Explosions rock former Kataib Hezbollah stronghold in Iraq",
+          "credito": "Al Jazeera",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "Iraqi army reports 'explosion' in Jurf al-Sakhar while security sources say Kataib Hezbollah members killed.",
+      "link": "https://www.aljazeera.com/news/2026/12/24/drone-strikes-hit-vehicles-in-former-kataib-hezbollah-stronghold-in-iraq"
+    },
+    {
+      "categoria": "AL JAZEERA",
+      "manchete": "Two Indian crew missing after tankers struck off Oman coast",
+      "imagens": [
+        {
+          "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2d3066-1798123622.jpg?resize=1200%2C675",
+          "alt": "Two Indian crew missing after tankers struck off Oman coast",
+          "credito": "Al Jazeera",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "Iran's military officials say at least three tankers struck naval mines in the Strait of Hormuz on Thursday.",
+      "link": "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast"
+    },
+    {
+      "categoria": "AL JAZEERA",
+      "manchete": "Yemen’s children take on the burden of feeding families as war rages",
+      "imagens": [
+        {
+          "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2d3d2b07e6-1798126891.jpg?resize=1920%2C1440",
+          "alt": "Yemen’s children take on the burden of feeding families as war rages",
+          "credito": "Al Jazeera",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "Yemen's war and economic struggles drive children into labour markets, becoming lifelines for their families.",
+      "link": "https://www.aljazeera.com/news/2026/12/24/yemens-children-take-on-the-burden-of-feeding-families-as-war-rages"
+    },
+    {
+      "categoria": "AL JAZEERA",
+      "manchete": "Three killed, seven injured in car explosion in Syria’s Damascus",
+      "imagens": [
+        {
+          "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-24-at-9.43.46-AM-1798136273.jpeg?resize=1200%2C675",
+          "alt": "Three killed, seven injured in car explosion in Syria’s Damascus",
+          "credito": "Al Jazeera",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "Syria's Internal Security Forces say blast took place 'in a taxi' in the Mezzeh district.",
+      "link": "https://www.aljazeera.com/news/2026/12/24/several-injured-in-car-explosion-in-the-syrias-damascus"
+    }
+  ]
+}

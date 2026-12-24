@@ -1,0 +1,83 @@
+{
+  "data": "2026-12-23",
+  "fonte": "the-news-night",
+  "titulo": "The News At Night #379 — 23/12/2026",
+  "link": "https://thenewscc.beehiiv.com/p/night-379",
+  "categorias": [
+    "NEGÓCIOS",
+    "MUNDO",
+    "NIGHT",
+    "BRASIL",
+    "ECONOMIA",
+    "MEIO AMBIENTE",
+    "NEED TO KNOW",
+    "FOTO DO DIA"
+  ],
+  "manchetes": [
+    {
+      "categoria": "NEGÓCIOS",
+      "manchete": "De trás para a frente",
+      "imagens": [],
+      "texto": "A Polícia Federal indiciou o ex-ministro da Economia Paulo Guedes e outras 14 pessoas no inquérito sobre o grupo Onil, suspeito de operar uma pirâmide com criptomoedas. O nome da operação já dá a pista: Iznop é Ponzi — o golpe da pirâmide — ao contrário.\n\nPara a PF, Guedes emprestou credibilidade ao negócio. A consultoria dele tinha um contrato de R$ 10,8 milhões com a Onil. O relatório aponta que ele participou de encontros para atrair investidores e sabia que sua imagem era usada pela empresa.\n\nO outro lado: A defesa diz que a consultoria só fez análises de cenário econômico, \"totalmente dentro da legalidade\". Vale pontuar que indiciado não é réu: agora, o Ministério Público Federal decide se denuncia ou não. (Aprofunde)"
+    },
+    {
+      "categoria": "MUNDO",
+      "manchete": "Faltavam poucas horas",
+      "imagens": [],
+      "texto": "A Rússia atacou Kiev e mais duas cidades na Ucrânia com drones e mísseis, matando pelo menos 14 pessoas horas antes da trégua de Natal. Só na capital, 360 mil famílias ficaram sem luz. O histórico não ajuda…\n\nDesde o início da guerra, em 2022, poucas pausas passaram sem relatos de violação. Essa de agora, de 48h e mediada pelos EUA, começava às 18h de hoje. Outras duas estão previstas para o Ano-Novo e o Natal ortodoxo, em janeiro.\n\nO que diz cada lado: Volodymyr Zelensky chamou os ataques de \"crime de guerra\". O Kremlin diz que cumpre a trégua se Kiev fizer o mesmo e promete reagir a qualquer violação. Os dois países negam ter civis como alvo. (Aprofunde)"
+    },
+    {
+      "categoria": "NIGHT",
+      "manchete": "Mate, biscoito e taxa",
+      "imagens": [],
+      "texto": "O prefeito do Rio de Janeiro, Eduardo Cavaliere, sancionou hoje a taxa diária para turistas: R$ 20 para quem mora no exterior e R$ 10 para quem vem de outros estados. A lei foi publicada hoje, e a cobrança deve começar em 23 de março.\n\nNem o Airbnb escapa. A taxa vale para hotéis, pousadas, imóveis de temporada e cruzeiros; quem mora no estado do Rio não paga. Na prática, um casal argentino que passar três dias na cidade vai gastar R$ 120 a mais.\n\nO dinheiro vai para um fundo municipal de turismo, com estimativa de arrecadar até R$ 512 milhões por ano. Paris, Roma e Barcelona cobram taxas parecidas. Já os críticos, como o governador eleito, Douglas Ruas, dizem que a conta vai pesar para o turista. (Aprofunde)"
+    },
+    {
+      "categoria": "BRASIL",
+      "manchete": "Lula assina indulto de Natal e deixa de fora condenados pelo 08 de janeiro e ligados ao crime organizado",
+      "imagens": [],
+      "texto": ""
+    },
+    {
+      "categoria": "ECONOMIA",
+      "manchete": "Trabuco confirma primeiros nomes de sua equipe da Fazenda, que inclui Samuel Pessôa, Laura Carvalho e Felipe Salto",
+      "imagens": [],
+      "texto": ""
+    },
+    {
+      "categoria": "MEIO AMBIENTE",
+      "manchete": "Paraguai declara catástrofe climática e aciona as Forças Armadas após enchentes que afetam mais de 200 mil pessoas",
+      "imagens": [],
+      "texto": ""
+    },
+    {
+      "categoria": "MUNDO",
+      "manchete": "Mineradoras de terras raras sobem na Bolsa após notícia de que a China avalia restringir a exportação",
+      "imagens": [],
+      "texto": ""
+    },
+    {
+      "categoria": "NEED TO KNOW",
+      "manchete": "Need to know",
+      "imagens": [],
+      "texto": "• França antecipa eleição presidencial para 11 e 25 de abril, e evita votação no dia seguinte ao 1º de Maio\n\n• Cristiano Ronaldo marca o gol 992 da carreira, mas sai lesionado na final em que o Al-Nassr venceu a Supercopa Saudita"
+    },
+    {
+      "categoria": "FOTO DO DIA",
+      "manchete": "Foto do dia",
+      "imagens": [
+        {
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/382be88a-245d-4055-ac47-d77b02248ea4/image.png?t=1798052752",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "A Casa Branca divulgou hoje o retrato oficial de Natal de Trump e Melania, e as redes ficaram na dúvida: foto ou AI? É foto, feita no início do mês pela fotógrafa Andrea Hanks. Mas o terno dourado e o excesso de pinheiros não ajudaram a convencer — e renderam bons memes. (Imagem: Andrea Hanks | Casa Branca)"
+    },
+    {
+      "categoria": "ECONOMIA",
+      "manchete": "Fechamento do mercado",
+      "imagens": [],
+      "texto": "DÓLAR: -0,13% | R$ 5,65 · BITCOIN: -2,30% | US$ 46.882 · EURO: -0,40% | R$ 6,03 · IBOVESPA: +0,53% | 166.816 pts · S&P 500: +0,82% | 7.378,44 pts · NASDAQ: +1,14% | 25.028,96 pts"
+    }
+  ]
+}

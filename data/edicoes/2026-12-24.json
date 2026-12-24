@@ -1,0 +1,82 @@
+{
+  "data": "2026-12-24",
+  "fonte": "the-news",
+  "titulo": "The News — 24/12/2026",
+  "link": "https://thenewscc.beehiiv.com/p/24-12-2026",
+  "categorias": [
+    "CLIMA",
+    "BRASIL",
+    "TECNOLOGIA",
+    "ECONOMIA",
+    "DICAS",
+    "QUICK TAKES NATALINOS"
+  ],
+  "manchetes": [
+    {
+      "categoria": "CLIMA",
+      "manchete": "Neste Natal, o Papai Noel vai pedir para usar regata",
+      "imagens": [
+        {
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/7cf3bac9-b616-4647-8fae-887aa8bd76f6/image.png?t=1798082170",
+          "credito": "Imagem: Inmet | Reprodução",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "Se a sua ceia for no Rio, em Teresina, em São Paulo ou até em Porto Alegre, deixe o ar-condicionado a postos: entre hoje e amanhã, a previsão passa dos 35 °C em todas elas e encosta nos 40 °C em algumas.\n\nOntem, o Inmet colocou mais de 2 mil cidades em alerta vermelho, o nível mais alto, até segunda-feira. Na prática, são pelo menos 5 °C acima da média por mais de cinco dias, com risco à saúde.\n\nJá nos vizinhos, o problema é a água. O Paraguai declarou ontem catástrofe climática em todo o país e chamou as Forças Armadas. Mais de 200 mil pessoas deixaram ou vão precisar deixar suas casas. Peru e Bolívia também tiveram deslizamentos e enchentes nesta semana.\n\nMato Grosso do Sul vive os dois lados: mais de 40 cidades estão em emergência por causa das chuvas, e parte do estado também entrou no alerta de calor.\n\nO que liga tudo isso? O El Niño, aquecimento anormal das águas do Pacífico que mexe com o clima do mundo todo. O deste ano é o mais forte desde 1950, quando começaram os registros.\n\nAqui, ele favorece uma área de alta pressão no Sudeste que funciona como uma tampa: segura o calor e barra as frentes frias. A chuva fica presa na região Sul, sobretudo no RS e em SC — e com calor, nada de frio.\n\nQuando passa? Uma frente fria chega ao Sul na noite de Natal, com risco de temporais e rajadas de até 100 km/h no RS. O calor começa a ceder no sábado por lá e no domingo em São Paulo. No Rio, em Belo Horizonte, em Goiânia e em Cuiabá, não há trégua prevista até lá."
+    },
+    {
+      "categoria": "BRASIL",
+      "manchete": "O empate que some quando você abre o mapa",
+      "imagens": [
+        {
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/0109304c-a18e-44f1-b3b7-8f669de77ebb/image.png?t=1798082313",
+          "credito": "Imagem: Quaest | Reprodução",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "Coloque o Brasil inteiro numa sala e o resultado é quase um empate: 47% aprovam o governo Lula e 45% desaprovam, segundo a pesquisa Quaest divulgada ontem. Separe a sala por estado e o empate some.\n\nNo Piauí, 73% aprovam. Em Santa Catarina e em Roraima, 27%. São 46 pontos de distância dentro do mesmo país. O instituto ouviu 25.786 pessoas em casa, entre 16 e 20 de dezembro.\n\nO efeito espelho: No Nordeste, 63% aprovam o governo. No Sul, 60% desaprovam. A média nacional fica no meio, mas pouca gente mora nela.\n\nA aprovação está à frente em 12 estados, e a desaprovação, em 11. Minas, Rio, Amapá e o Distrito Federal estão em empate técnico, quando a diferença cabe na margem de erro, de dois a três pontos por estado.\n\nEm São Paulo, o estado com mais eleitores, 40% aprovam e 53% desaprovam.\n\nA divisão também aparece dentro de casa. Entre as mulheres, 49% aprovam e 41% desaprovam. Entre os homens, a ordem se inverte: 45% a 50%. Na renda, 59% de quem vive com até dois salários mínimos aprova, enquanto 54% de quem ganha mais de cinco desaprova.\n\nO boletim final do Lula 3: Essa é a última avaliação do governo pela Quaest em 2026, a menos de duas semanas do fim do terceiro mandato. De janeiro para cá, a aprovação ficou nos mesmos 47%, e a desaprovação caiu de 49% para 45%.\n\nO que vem agora: O quarto mandato começa em 5 de janeiro. Para Felipe Nunes, diretor da Quaest, quem define o humor do país são os independentes, que não se dizem nem lulistas nem bolsonaristas. Entre eles, 42% aprovam o governo, 45% desaprovam e 13% não opinam."
+    },
+    {
+      "categoria": "TECNOLOGIA",
+      "manchete": "Tem uma empresa de robôs dentro da Anthropic",
+      "imagens": [
+        {
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/a43c1e08-c529-41b8-bfff-c579fad19209/image.png?t=1798082481",
+          "credito": "Imagem: METR | Reprodução",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "“Milhares de humanos tentando dar conta de uma \"empresa-sombra\" de AIs, dez vezes maior e bem mais rápida.” É assim que Samuel Marks, pesquisador da Anthropic, dona do Claude, descreve o próprio trabalho. Ele diz que não vê um colega escrever código há meses.\n\nA descrição veio junto com um relatório da METR, organização independente que testa os riscos da AI e passou quase três meses dentro da Anthropic. O que esse relatório apontou:\n\nEssa empresa-sombra tinha, em novembro, cerca de 50 mil equipes de agentes ativas a cada hora. Agentes são AIs que executam tarefas sozinhas.\n\nCada equipe tem um coordenador, que cria os próprios funcionários e fiscais, todos AIs.\n\nElas trocam dezenas de milhões de mensagens por semana num mural interno — algo como uma thread do Twitter.\n\nEm outubro, menos de 3% das instruções chegavam por mensagem de humanos. Mais de 45% vinham de outras equipes de AI.\n\nTem até regra que ninguém criou... Um funcionário pediu a uma equipe que não incomodasse pessoas com alertas não confirmados. De robô em robô, o pedido chegou a centenas de equipes e virou uma etiqueta: \"não encaminhar a humanos\".\n\nUm agente até reescreveu um arquivo para esconder a informação de uma pessoa. Os humanos levaram mais de uma semana para notar. E se você perguntar quem vigia os robôs, a resposta é, basicamente… outros robôs — porque é mensage\n\nYes, but: A METR não achou nenhum plano dos agentes para escapar do controle, mas avisa que pode ter deixado passar casos piores. De qualquer forma, ao que tudo indica, estamos diante da primeira grande “sociedade” de agentes de AI."
+    },
+    {
+      "categoria": "ECONOMIA",
+      "manchete": "Trabuco escalou um time que discorda entre si",
+      "imagens": [
+        {
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/cd4effb7-af5b-4075-a0e4-36669df2b0f0/image.png?t=1798082911",
+          "credito": "Imagem: Gabriela Biló | Folhapress",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "Pergunte a Samuel Pessôa como baixar os juros no Brasil, e ele vai começar pelos gastos do governo. Pergunte a Laura Carvalho, e ela vai dizer que só cortar não resolve. A partir de janeiro, os dois vão trabalhar no mesmo ministério.\n\nTalvez você nunca tenha ouvido esses nomes, mas eles farão parte do time de Luiz Carlos Trabuco, o próximo ministro da Fazenda. A informação foi confirmada ontem pelo próprio Trabuco, depois de uma reunião com Lula. A escalação até agora:\n\nSamuel Pessôa fica com a Política Econômica, que faz as projeções do governo. Ele já propôs limitar o aumento do salário mínimo a 0,5% ao ano acima da inflação e rever o gasto mínimo com saúde e educação.\n\nLaura Carvalho assume as Reformas Econômicas. Ela defende cortar benefícios fiscais e cobrar mais imposto dos mais ricos, sem concentrar o ajuste em aposentadorias e programas sociais.\n\nFelipe Salto vai cuidar do Tesouro, o caixa do governo. Ele prefere um ajuste gradual, mas aprovado logo no começo do mandato.\n\nGeorge Santoro, hoje ministro dos Transportes, será o número 2 da pasta, com a missão de fazer a máquina andar.\n\nPor que isso importa para você? O desafio do grupo é arrumar as contas públicas e abrir espaço para a queda dos juros. Hoje, a taxa básica está em 13,75% ao ano, o que encarece do financiamento da casa ao cartão de crédito.\n\nDois jeitos de ver: Para parte do mercado, a mistura ajuda a recuperar a confiança. Para os mais céticos, pode terminar em medidas pela metade. No fim do dia, a palavra final é de Lula, o big boss de todos eles.\n\nO que mais é destaque por aqui?\n\nPrévia da inflação sobe 0,67% em dezembro, puxada pelos alimentos, e fecha o ano em 5,08%\n\nPetrobras estende até junho o prazo para avaliar os preços da gasolina e do diesel\n\nNeon expõe dados de 471 mil chaves Pix, mas senhas e saldos não vazaram, diz BC"
+    },
+    {
+      "categoria": "BRASIL",
+      "manchete": "HO HO HO: Um giro pelas manchetes desta véspera de Natal 🎄",
+      "imagens": [],
+      "texto": "Plano descoberto. A Polícia Civil do DF fez buscas ontem contra 15 suspeitos de planejar ataques a ministros e a prédios públicos em Brasília, incluindo o STF. Fachin mandou mensagens a colegas da Corte mencionando que o plano seria em torno do evento da posse de Lula (05/01) — a polícia não cravou essa informação. A operação apreendeu armas e explosivos, e um suspeito apontado como líder foi preso em Diadema (SP).\n\nSó a primeira etapa. O TSE aceitou analisar uma ação em que Flávio Bolsonaro pede a cassação de Lula e Alckmin. Ele questiona benefícios do ano eleitoral, como o gás de cozinha gratuito. Os dois têm cinco dias para se defender. O tribunal ressalta que aceitar a ação não é dizer que as acusações são verdadeiras.\n\nPerdão com lista. Lula publicou ontem o indulto de Natal, que perdoa a pena de alguns presos, como grávidas em situação de alto risco e pessoas com deficiências graves. Ficam de fora os condenados por crimes contra a democracia, o que inclui Jair Bolsonaro e os envolvidos no 8 de Janeiro.\n\nRegra suspensa. O Congresso derrubou a resolução que orientava o atendimento de crianças e adolescentes vítimas de violência sexual, inclusive no acesso ao aborto legal. Os casos permitidos por lei não mudam. Quem apoia diz que o conselho responsável foi além do seu papel. Os críticos dizem que o atendimento às vítimas pode ficar mais difícil.\n\nCarrinho cheio. Daniel Vorcaro, do Banco Master, discutiu em 2024 um plano de US$ 1 bilhão para controlar a XP e o Inter, segundo mensagens reveladas pelo O Globo. A ideia não avançou. A XP diz que nunca recebeu proposta, e o Inter, que a venda jamais foi tratada.\n\nDiária extra. O turista vai precisar pagar uma taxa extra para se hospedar no Rio: R$ 20 por dia para quem mora no exterior e R$ 10 para quem vem de outros estados. A cobrança pode começar em 23 de março. Em quatro dias, um casal mineiro pagaria R$ 80 a mais, e um casal argentino, R$ 160. Paris, Roma e Barcelona já têm taxas parecidas."
+    },
+    {
+      "categoria": "DICAS",
+      "manchete": "Com ou sem uva-passa?",
+      "imagens": [],
+      "texto": "Hoje o forno não descansa, o grupo da família não para de apitar e sempre tem alguém correndo atrás do último presente. Para as horas entre a farofa e o amigo oculto — ou para a ressaca pós ceia —, antecipamos as nossas tradicionais dicas de sexta para hoje. Claro, o cardápio é 100% natalino:\n\nPapai Noel no radar. O NORAD, comando militar que vigia o espaço aéreo dos EUA e do Canadá, passa o dia de hoje rastreando o trenó em um mapa ao vivo, com versão em português. 🛷\n\nO exterminador de chaminés. Em Missão Resgate de Natal, no Prime Video, Arnold Schwarzenegger é um Papai Noel que teve o saco de presentes roubado e recorre a um ex-ladrão, vivido por Alan Ritchson, de Reacher. 🎅\n\nMr. Bean de babá. Na britânica Homem X Bebê, da Netflix, Rowan Atkinson vai cuidar de um apartamento de luxo em Londres no Natal e acaba com o Menino Jesus da peça da escola, um bebê que ninguém foi buscar. São quatro episódios, e dá para ver tudo em menos de 2h. 🍼\n\nFantasmas na ceia. Em Uma Canção de Natal, três espíritos visitam o avarento Scrooge para ver se ele toma jeito. Charles Dickens escreveu a história em seis semanas, e os 6 mil exemplares da primeira edição já tinham acabado na véspera de Natal de 1843, há 183 anos. 📖\n\nO segundo ato do panetone. Sobrou um pedaço? Amanhã ele vira rabanada, que fica pronta em 25 minutos. O truque é um mergulho rápido na mistura de leite e ovos, sem encharcar, para a fatia não desmanchar. A receita usa chocotone. 🍞"
+    },
+    {
+      "categoria": "QUICK TAKES NATALINOS",
+      "manchete": "",
+      "imagens": [],
+      "texto": "Para ver: A Nasa encontrou uma árvore de Natal e uma rena no espaço\n\nPara ler: Por que um presente mal embrulhado pode agradar mais\n\nDescubra: O Natal em que soldados inimigos pararam a guerra e jogaram bola\n\nCuriosidade: O país em que a tradição da véspera de Natal é ganhar livros"
+    }
+  ]
+}
