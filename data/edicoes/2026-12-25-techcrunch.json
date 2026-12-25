@@ -1,0 +1,38 @@
+{
+  "data": "2026-12-25",
+  "fonte": "techcrunch",
+  "titulo": "TechCrunch — 25/12/2026",
+  "link": "https://techcrunch.com/",
+  "categorias": [
+    "TECHCRUNCH STARTUPS",
+    "TECHCRUNCH"
+  ],
+  "manchetes": [
+    {
+      "categoria": "TECHCRUNCH STARTUPS",
+      "manchete": "A look back at the European unicorns of 2026",
+      "imagens": [
+        {
+          "url": "https://techcrunch.com/wp-content/uploads/2026/01/GettyImages-1464151513.jpg?resize=1200,800",
+          "credito": "TechCrunch",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "57 new unicorns were born out of Europe in 2026 — more than one a week.",
+      "link": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/"
+    },
+    {
+      "categoria": "TECHCRUNCH",
+      "manchete": "2026 was the year AI pace-quitting became a thing",
+      "imagens": [
+        {
+          "url": "https://techcrunch.com/wp-content/uploads/2026/12/nick-fewings-GpplHQ-fyvA-unsplash.jpg?resize=1200,800",
+          "credito": "TechCrunch",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+      "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/"
+    }
+  ]
+}

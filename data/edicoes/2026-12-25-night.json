@@ -1,0 +1,75 @@
+{
+  "data": "2026-12-25",
+  "fonte": "the-news-night",
+  "titulo": "The News At Night #380 — 25/12/2026",
+  "link": "https://thenewscc.beehiiv.com/p/night-380",
+  "categorias": [
+    "NIGHT",
+    "BRASIL",
+    "NEGÓCIOS",
+    "MUNDO",
+    "NEED TO KNOW",
+    "FOTO DO DIA"
+  ],
+  "manchetes": [
+    {
+      "categoria": "NIGHT",
+      "manchete": "Despertador de Natal",
+      "imagens": [],
+      "texto": "\"Despertemos, levantemo-nos, retomemos a consciência do que significa ser humano e agir com humanidade.\" O papa Leão XIV usou a tradicional bênção de Natal, hoje, na sacada da Basílica de São Pedro, para pedir que o mundo saia do \"sono da razão e da responsabilidade\".\n\nO alarme tocou para a tecnologia e para a guerra. Leão XIV disse que uma época de \"extraordinários avanços tecnológicos\" pede um despertar das consciências, e a imprensa internacional leu o recado como um alerta sobre a AI.\n\nEle também falou do frio e da escuridão das crianças na Ucrânia e em Gaza, da fome no Sudão e de \"graves violações do direito humanitário\". Cerca de 25 mil pessoas acompanharam a mensagem na praça. (Aprofunde)"
+    },
+    {
+      "categoria": "BRASIL",
+      "manchete": "Meio Brasil no forno",
+      "imagens": [],
+      "texto": "Cerca de 106 milhões de pessoas, metade da população do país, passaram o Natal sob alerta vermelho de onda de calor, o nível mais grave do Inmet. O aviso vale até segunda.\n\nTodas as capitais passaram dos 30°C na previsão. A mais quente era o Rio, com até 40°C, seguido de Cuiabá e Teresina, com 39°C. Enquanto isso, o Norte e o Nordeste enfrentam chuvas fortes, e o Rio Grande do Sul, temporais de até 120 mm.\n\nEm São Paulo, o recorde caiu no mesmo dia: o termômetro do Mirante de Santana marcou 36,2°C hoje, o quarto recorde seguido. Há exatamente um ano, no Natal de 2025, a cidade cravou 35,9°C, até então a maior marca de dezembro. (Aprofunde)"
+    },
+    {
+      "categoria": "NEGÓCIOS",
+      "manchete": "Accio, assinantes",
+      "imagens": [],
+      "texto": "A série de Harry Potter estreou hoje na HBO Max em 110 países ao mesmo tempo, com os dois primeiros episódios de \"A Pedra Filosofal\". O terceiro só sai em 3 de janeiro.\n\nA aposta é do tamanho de Hogwarts. A primeira temporada teria custado US$ 200 milhões, e a HBO planeja um projeto de dez anos, com um livro por temporada. Na divulgação, a empresa colocou até o Messi jogando quadribol ao lado do novo Harry.\n\nA crítica aprovou, mas não toda: a série tem 86% no Rotten Tomatoes, acima dos 80% do primeiro filme. O Independent, porém, chamou a série de \"caça-níquel bonito e sem propósito\", e parte dos fãs fala em boicote por causa das posições de J.K. Rowling sobre pessoas trans. (Aprofunde)"
+    },
+    {
+      "categoria": "MUNDO",
+      "manchete": "A trégua de Natal entre Rússia e Ucrânia termina às 18h01, com acusações de violação dos dois lados",
+      "imagens": [],
+      "texto": ""
+    },
+    {
+      "categoria": "MUNDO",
+      "manchete": "Tempestade de inverno cancela mais de 340 voos nos EUA no Natal e deixa milhares sem luz",
+      "imagens": [],
+      "texto": ""
+    },
+    {
+      "categoria": "MUNDO",
+      "manchete": "Estudo estima em 34,8 mil os mortos no duplo terremoto da Venezuela, cinco vezes o número oficial",
+      "imagens": [],
+      "texto": ""
+    },
+    {
+      "categoria": "MUNDO",
+      "manchete": "Terceirizados da BYD que protestaram na Bahia voltam à China após rescisão dos contratos",
+      "imagens": [],
+      "texto": ""
+    },
+    {
+      "categoria": "NEED TO KNOW",
+      "manchete": "Need to know",
+      "imagens": [],
+      "texto": "• Fifa retira seis punições do Corinthians e afasta o risco de rebaixamento"
+    },
+    {
+      "categoria": "FOTO DO DIA",
+      "manchete": "Foto do dia",
+      "imagens": [
+        {
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/8b7587bd-23e0-4d8a-acbe-dc8e80ecdd8e/image.png?t=1798231708",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "Foi com essa foto que a NASA desejou um feliz Natal para o mundo: “Feliz Natal da NASA — e do universo! 🎄 Esta árvore de Natal cósmica é um aglomerado estelar localizado a cerca de 2.500 anos-luz da Terra, fotografado por @chandraxray.”"
+    }
+  ]
+}
