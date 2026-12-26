@@ -76,7 +76,7 @@ export const TOPICOS: readonly Topico[] = [
     descricao: "Empresas, startups, SaaS B2B e os grandes movimentos do mercado.",
     emoji: "💼",
     cor: { claro: "#475569", escuro: "#cbd5e1" },
-    categorias: ["NEGÓCIOS", "TECHCRUNCH STARTUPS"],
+    categorias: ["NEGÓCIOS", "TECHCRUNCH STARTUPS", "TURISMO"],
     destaque: true,
   },
   {
@@ -85,7 +85,7 @@ export const TOPICOS: readonly Topico[] = [
     descricao: "Medicina, clima e meio ambiente, matemática, física, biologia e computação (Quanta Magazine, no original em inglês).",
     emoji: "🔬",
     cor: { claro: "#0f766e", escuro: "#5eead4" },
-    categorias: ["SAÚDE", "QUANTA", "CIÊNCIA", "MEIO AMBIENTE"],
+    categorias: ["SAÚDE", "QUANTA", "CIÊNCIA", "MEIO AMBIENTE", "CLIMA"],
   },
   {
     slug: "educacao",
@@ -101,7 +101,7 @@ export const TOPICOS: readonly Topico[] = [
     descricao: "Esportes, tendências, comportamento, curiosidades e tudo o que não tem um grupo próprio.",
     emoji: "✨",
     cor: { claro: "#a21caf", escuro: "#f0abfc" },
-    categorias: ["ESPORTES", "TENDÊNCIA", "TENDÊNCIAS", "TRENDING", "ENTRETENIMENTO", "VARIEDADES", "CURTINHAS", "DICAS", "HAPPY HOUR", "FOTO DO DIA", "MÍDIA"],
+    categorias: ["ESPORTES", "TENDÊNCIA", "TENDÊNCIAS", "TRENDING", "ENTRETENIMENTO", "VARIEDADES", "CURTINHAS", "DICAS", "HAPPY HOUR", "FOTO DO DIA", "MÍDIA", "TOUR"],
   },
 ];
 
@@ -112,7 +112,7 @@ export const TOPICOS: readonly Topico[] = [
 export const TOPICO_FALLBACK: Topico = TOPICOS[TOPICOS.length - 1];
 
 /** Categorias do The News que não entram nas páginas de tópico (QUICK TAKES é simplesmente ignorada). */
-export const CATEGORIAS_IGNORADAS: readonly string[] = ["ABERTURA", "QUICK TAKES", "NEED TO KNOW", "ANTES DE COMEÇAR", "PESQUISA DO TIME", "BREAKING", "CHARADA DO DIA", "NÚMERO DO DIA COM LILLY"];
+export const CATEGORIAS_IGNORADAS: readonly string[] = ["ABERTURA", "QUICK TAKES", "QUICK TAKES NATALINOS", "NEED TO KNOW", "ANTES DE COMEÇAR", "PESQUISA DO TIME", "BREAKING", "CHARADA DO DIA", "NÚMERO DO DIA COM LILLY"];
 
 /**
  * Categorias que de propósito não têm tópico: caem em "Cultura e outros assuntos" sem gerar aviso no `verificar`.
