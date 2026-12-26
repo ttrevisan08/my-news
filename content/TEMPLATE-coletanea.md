@@ -31,24 +31,31 @@ DIRETRIZES DE ESCRITA (pode apagar este comentário ao gerar a coletânea)
 - Fontes: edições da manhã (/p/DD-MM-AAAA), The News At Night (/p/night-NNN) e Al Jazeera (só em Geopolítica e mundo). Itens do The News podem linkar manhã e noite; para a noite use "[The News At Night de DD/MM](https://thenewscc.beehiiv.com/p/night-NNN)". Fontes em inglês, SEM traduzir, cada uma com seu link: Al Jazeera (2 a 4 matérias em Geopolítica e mundo, dentro do teto de 6 itens do tópico, "([Al Jazeera](https://www.aljazeera.com/...))"; fora do Top 10 salvo se for claramente a maior notícia da semana), TechCrunch (~4 a 6 itens de tech/startups em Tecnologia e IA / Negócios, "([TechCrunch](https://techcrunch.com/...))"; podem ir ao Top 10 e a "Para você") e Quanta Magazine (~3 a 5 itens em Ciência e saúde, "([Quanta Magazine](https://www.quantamagazine.org/...))"). Conte manhã, noite e os arquivos `*-aljazeera.json`, `*-techcrunch.json` e `*-quanta.json` em `edicoes`; liste em `fontes` só as que aparecem na coletânea.
 - Preencha o frontmatter: semana = domingo que abre a semana (AAAA-MM-DD); edicoes = número de edições usadas.
 - Mantenha as seções, os títulos e a ordem exatamente como abaixo. Os "###" de "Por tema" seguem src/config/topicos.ts.
+- SEM REPETIÇÃO (o resumo precisa ser enxuto; detalhes em ROTINA.md, "Sem repetição"):
+  * Cada história entra em UM único grupo de "Por tema": nunca repita o mesmo fato em dois "###". Escolha o grupo principal.
+  * Um bullet por história: se várias fontes ou edições cobriram a mesma história, ou há ângulos sobrepostos do mesmo fato, junte em um bullet só, com todos os links. O idioma segue a fonte principal do bullet.
+  * Top 10 = manchete + gancho: título em negrito + no máximo 1 frase curta (até ~25 palavras). A história completa fica em "Por tema" (as páginas de tópico leem só "Por tema").
+  * Temas recorrentes: só o padrão da semana (em quantas edições, como evoluiu), uma linha, sem recontar fatos e números.
+  * Para você: só o impacto ou a ação prática para você, sem reabrir a notícia. Em alta no X: só a reação nas redes. Para acompanhar: só o próximo passo.
+  * Teto de itens por grupo: Geopolítica e mundo 6; Tecnologia e IA 10; Negócios 10; Brasil 6; Economia e política 8; Ciência e saúde 7; Educação 4; Cultura e outros assuntos 5.
 - Depois de escrever, rode `npm run verificar -- content/coletaneas/<domingo>.md` e corrija o que ele apontar.
 -->
 
 
 ## Top 10 da semana
 
-<!-- Exatamente 10 itens, do mais ao menos importante, sem repetir item nem tema. No site, os 3 primeiros ganham destaque maior e os 7 seguintes aparecem em lista compacta. Item de fonte em inglês fica em inglês: "**Short title.** One or two sentences. [TechCrunch](https://techcrunch.com/...)". -->
+<!-- Exatamente 10 itens, do mais ao menos importante, sem repetir item nem tema. Cada item = manchete + gancho: título em negrito + NO MÁXIMO 1 frase curta (até ~25 palavras); a história completa fica em "Por tema". No site, os 3 primeiros ganham destaque maior e os 7 seguintes aparecem em lista compacta. Item de fonte em inglês fica em inglês: "**Short title.** One short sentence. [TechCrunch](https://techcrunch.com/...)". -->
 
-1. **Título do item.** Resumo em 2 a 3 linhas, com as suas palavras. [Leia na edição de DD/MM](https://link-da-edicao)
-2. **Título do item.** Resumo em 2 a 3 linhas, com as suas palavras. [Leia na edição de DD/MM](https://link-da-edicao)
-3. **Título do item.** Resumo em 2 a 3 linhas, com as suas palavras. [Leia na edição de DD/MM](https://link-da-edicao)
-4. **Título do item.** Resumo em 2 a 3 linhas, com as suas palavras. [Leia na edição de DD/MM](https://link-da-edicao)
-5. **Título do item.** Resumo em 2 a 3 linhas, com as suas palavras. [Leia na edição de DD/MM](https://link-da-edicao)
-6. **Título do item.** Resumo em 2 a 3 linhas, com as suas palavras. [Leia na edição de DD/MM](https://link-da-edicao)
-7. **Título do item.** Resumo em 2 a 3 linhas, com as suas palavras. [Leia na edição de DD/MM](https://link-da-edicao)
-8. **Título do item.** Resumo em 2 a 3 linhas, com as suas palavras. [Leia na edição de DD/MM](https://link-da-edicao)
-9. **Título do item.** Resumo em 2 a 3 linhas, com as suas palavras. [Leia na edição de DD/MM](https://link-da-edicao)
-10. **Título do item.** Resumo em 2 a 3 linhas, com as suas palavras. [Leia na edição de DD/MM](https://link-da-edicao)
+1. **Título do item.** Uma frase curta de gancho, com as suas palavras. [Leia na edição de DD/MM](https://link-da-edicao)
+2. **Título do item.** Uma frase curta de gancho, com as suas palavras. [Leia na edição de DD/MM](https://link-da-edicao)
+3. **Título do item.** Uma frase curta de gancho, com as suas palavras. [Leia na edição de DD/MM](https://link-da-edicao)
+4. **Título do item.** Uma frase curta de gancho, com as suas palavras. [Leia na edição de DD/MM](https://link-da-edicao)
+5. **Título do item.** Uma frase curta de gancho, com as suas palavras. [Leia na edição de DD/MM](https://link-da-edicao)
+6. **Título do item.** Uma frase curta de gancho, com as suas palavras. [Leia na edição de DD/MM](https://link-da-edicao)
+7. **Título do item.** Uma frase curta de gancho, com as suas palavras. [Leia na edição de DD/MM](https://link-da-edicao)
+8. **Título do item.** Uma frase curta de gancho, com as suas palavras. [Leia na edição de DD/MM](https://link-da-edicao)
+9. **Título do item.** Uma frase curta de gancho, com as suas palavras. [Leia na edição de DD/MM](https://link-da-edicao)
+10. **Título do item.** Uma frase curta de gancho, com as suas palavras. [Leia na edição de DD/MM](https://link-da-edicao)
 
 ## Por tema
 
@@ -68,6 +75,8 @@ ECONOMIA E POLÍTICA É COMPACTA: no máximo ~8 itens curtos (1 frase cada), sem
 as decisões do Congresso/STF que tratam do mesmo assunto). CIÊNCIA E SAÚDE reúne saúde, ciência, clima e meio ambiente (Quanta Magazine em inglês).
 CULTURA E OUTROS ASSUNTOS reúne esportes, cultura, curiosidades e o que não couber em outro grupo.
 Omita os grupos sem notícia na semana. Notícia de categoria sem grupo próprio vai em "### Cultura e outros assuntos".
+CADA HISTÓRIA EM UM ÚNICO GRUPO e UM BULLET POR HISTÓRIA (junte fontes e ângulos sobrepostos do mesmo fato).
+TETOS: Tecnologia e IA 10, Negócios 10, Brasil 6, Ciência e saúde 7, Educação 4, Cultura e outros assuntos 5.
 -->
 
 ### Geopolítica e mundo
@@ -129,13 +138,13 @@ Panorama em 1 a 3 frases (esportes, cultura, curiosidades e assuntos sem grupo p
 
 ## Temas recorrentes
 
-<!-- Assuntos que apareceram em 3 ou mais edições da semana. Diga em quantas edições cada um surgiu. -->
+<!-- Assuntos que apareceram em 3 ou mais edições da semana. Diga em quantas edições cada um surgiu e como evoluiu, em uma linha: o padrão da semana, sem recontar fatos, números ou frases do Top 10 ou de Por tema. -->
 
 - **Assunto** — apareceu em N edições. Uma linha sobre a evolução do tema.
 
 ## Para você
 
-<!-- Guiada pelo perfil.md: 4 a 6 itens; pelo menos metade de Tecnologia/Negócios (IA, startups, SaaS B2B), explicando por que importam para você. -->
+<!-- Guiada pelo perfil.md: 4 a 6 itens; pelo menos metade de Tecnologia/Negócios (IA, startups, SaaS B2B). Vá direto ao impacto ou à ação prática para você (no máximo 2 frases), sem reabrir a notícia nem repetir números e frases do Top 10 ou de Por tema. -->
 
 - **Item de Tecnologia ou Negócios.** Por que isso importa para você. ([edição de DD/MM](https://link-da-edicao))
 - **Item de Tecnologia ou Negócios.** Por que isso importa para você. ([edição de DD/MM](https://link-da-edicao))
@@ -147,7 +156,7 @@ Panorama em 1 a 3 frases (esportes, cultura, curiosidades e assuntos sem grupo p
 Seção preenchida pela rotina do Grok Bot.
 Cruze os trends públicos do X (somente o que é público, sem dados de contas) com as manchetes da semana.
 Liste de 3 a 5 assuntos que estão em alta no X e conectam com as notícias da coletânea,
-em 1 a 2 linhas cada, citando a edição relacionada. Dê preferência aos de Tecnologia e Negócios. Não copie posts; descreva o assunto com as suas palavras.
+em 1 frase cada sobre a reação/debate nas redes (quem comentou e com que tom), sem recontar a notícia, citando a edição relacionada. Dê preferência aos de Tecnologia e Negócios. Não copie posts; descreva o assunto com as suas palavras.
 Se não houver acesso aos trends, mantenha a frase abaixo.
 -->
 
@@ -155,4 +164,4 @@ Nenhum destaque do X nesta semana.
 
 ## Para acompanhar na próxima semana
 
-- Assunto ou evento que deve render desdobramentos, com uma linha de contexto.
+- Assunto ou evento que deve render desdobramentos: só o próximo passo (data ou evento esperado), em uma linha, sem recapitular a semana.

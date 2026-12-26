@@ -14,6 +14,7 @@ Convenção: `<domingo>` é o domingo que abre a semana, no formato `AAAA-MM-DD`
    - Qualquer linha `ERRO` precisa ser corrigida antes de seguir (seção faltando, `###` que não é um tópico, item sem link, Top 10 sem exatamente 10 itens...). O comando sai com código 1 nesse caso.
    - Leia as linhas `AVISO`. Em especial, **`categorias SEM tópico`**: são categorias do The News que apareceram nas edições da semana e não estão mapeadas. Elas caem no grupo "Cultura e outros assuntos". Adicione cada uma em `categorias` do tópico certo em `src/config/topicos.ts` (veja abaixo) e rode `verificar` de novo; depois, cubra o assunto em "### Cultura e outros assuntos" ou no grupo correto.
    - **Geopolítica e mundo** tem teto: o `verificar` dá ERRO com mais de 6 itens ou com dois itens do mesmo tema (veja "Teto e relevância de Geopolítica e mundo").
+   - **Repetição:** o `verificar` dá ERRO para a mesma matéria (link de TechCrunch, Al Jazeera ou Quanta) repetida em `Por tema`, para bullets quase idênticos e para item do Top 10 longo demais; dá AVISO para bullets semelhantes dentro de um grupo ou entre grupos, para Top 10 parecido com `Por tema`, para seções finais que recontam a notícia, para grupos acima do teto e para coletânea longa. Corrija os ERROS e revise os AVISOS (veja "Sem repetição").
    - Linhas `INFO` indicam tópicos que têm manchetes no índice, mas ainda não têm seção na coletânea.
 5. **Validar o site.** Rode `npm run build && npm run lint`. Corrija o que falhar antes de seguir.
 6. **Conferir o site.** Você não precisa colar imagens nem explicações no markdown: `/resumos/<domingo>` e `/topicos/<slug>` mostram sozinhas, a partir de `data/edicoes`, as imagens, a explicação curta e o "Ler mais" de cada história (e as imagens do Top 10, quando o item casa com uma história do índice). Fotos aparecem como miniatura; **gráficos e infográficos aparecem sem corte** e todas as imagens adicionais ficam visíveis no cartão (não só atrás do "Ler mais"); tocar numa imagem a amplia. Abra pelo menos uma história com gráfico para conferir. Escreva a coletânea como sempre, com as suas palavras e o link da edição.
@@ -47,7 +48,7 @@ Geopolítica é um tópico complementar: **não pode inchar** nem repetir assunt
 - **Relevância mínima:** impacto global, econômico, tecnológico ou no Brasil. Pule atualizações rotineiras de conflitos em andamento, crimes comuns, tragédias locais, política interna sem efeito externo, a menos que seja uma virada de página.
 - **Al Jazeera: 2 a 4** desses itens, em inglês, sem traduzir; o restante vem do The News, em português.
 - **Ordem de decisão:** escolha primeiro os temas da semana (até 6), depois a melhor fonte para cada um.
-- Tecnologia e Negócios continuam com prioridade e sem teto; os demais grupos também devem ficar enxutos (o `verificar` avisa acima de 10 itens, e acima de ~8 em Economia e política).
+- Tecnologia e Negócios continuam com prioridade, com teto de 10 itens cada; os demais grupos têm tetos próprios (veja "Sem repetição").
 
 O que o site e as ferramentas fazem sozinhos:
 
@@ -59,12 +60,43 @@ O que o site e as ferramentas fazem sozinhos:
 
 As fontes em inglês (Al Jazeera, TechCrunch, Quanta) têm feeds rolantes que guardam poucos itens, então a rotina **diária** deve rodar `npm run coletar -- --data AAAA-MM-DD --sem-night` (ou a coleta completa do dia) e commitar `data/edicoes`. Como cada coletor mescla por link, a rodada diária só acrescenta; a semanal confere e completa. Sem a coleta diária, o que sair do feed antes do fim da semana se perde.
 
+## Sem repetição: cada informação aparece uma vez só (leia antes de escrever)
+
+O resumo semanal precisa ser enxuto. O leitor reclamou de notícias repetidas ou semelhantes e de informações repetidas ao longo do resumo, que o deixavam bem mais longo do que precisava. Regras obrigatórias:
+
+1. **Cada história entra em um único grupo de `## Por tema`.** Nunca repita o mesmo fato ou notícia em dois `###` diferentes (por exemplo, em Geopolítica e mundo e em Tecnologia e IA, em Brasil e em Economia e política, ou em Tecnologia e IA e em Negócios). Escolha o grupo principal, o mais adequado ao foco da notícia. Se outro grupo precisar citar o assunto no Panorama, faça isso em poucas palavras, sem recontar a notícia.
+2. **Um bullet por história, também dentro do mesmo grupo.** Se The News, The News At Night, TechCrunch, Al Jazeera ou Quanta cobriram a mesma história, ou se há ângulos sobrepostos do mesmo fato (por exemplo, a onda de calor e as enchentes do mesmo evento climático), junte tudo em **um único bullet**, com os links de todas as fontes usadas. O idioma segue a fonte principal do bullet: se ela for em inglês, o bullet fica em inglês; se for em português, fica em português, e um link complementar em inglês não vira um segundo bullet. Não crie bullets "guarda-chuva" ("Também no radar", "Meta, dois movimentos") que misturam histórias já contadas em outros bullets.
+3. **Papel de cada seção** (o site mostra o Top 10 na home e no topo de `/resumos/<domingo>`; as páginas `/topicos/<slug>` e os grupos de `/resumos/<domingo>` mostram os bullets de `## Por tema`, com imagens e explicação. Por isso a história completa fica em `Por tema`):
+   - **Top 10 da semana = manchete + gancho.** Cada item: **título em negrito** + **no máximo 1 frase curta** (até ~25 palavras / ~180 caracteres) dizendo o que aconteceu e por que importa, + link(s). Sem segundo parágrafo, sem lista de números, sem contexto que já está no bullet de `Por tema`. A história completa continua no grupo certo de `Por tema` (é de lá que a página do tópico a lê). Os 10 itens continuam sendo de temas diferentes entre si.
+   - **Por tema = a história completa**, uma vez só, no grupo certo (regras 1 e 2).
+   - **Temas recorrentes = o padrão da semana.** Diga em quantas edições o assunto apareceu e como evoluiu, em **uma linha** (até ~25 palavras depois do nome do tema). Não reconte fatos, números ou frases já escritos no Top 10 ou em `Por tema`.
+   - **Para você = impacto ou ação prática para você.** Comece pelo que muda para você (IA, startups, SaaS B2B, mercado contábil, Porto Alegre/RS) e não reabra a notícia: nada de repetir o que aconteceu, os números ou as frases do Top 10 ou de `Por tema`. No máximo 2 frases por item. Item de fonte em inglês continua em inglês.
+   - **Em alta no X = a reação nas redes.** Diga quem comentou (contas/posts reais que você leu) e qual foi o tom do debate, em 1 frase. Não reconte a notícia.
+   - **Para acompanhar na próxima semana = o próximo passo.** Uma linha por item, com a data ou o evento esperado, sem recapitular a semana.
+   - **Panorama** de cada grupo: 1 a 3 frases de contexto; não liste de novo, uma a uma, as histórias dos bullets.
+4. **Teto enxuto por grupo** (itens em `## Por tema`):
+
+| Grupo | Máximo de itens |
+| --- | --- |
+| Geopolítica e mundo | 6 (ERRO acima disso; 1 por tema/conflito/país) |
+| Tecnologia e IA | 10 |
+| Negócios | 10 |
+| Brasil | 6 |
+| Economia e política | 8 (itens curtos, 1 frase) |
+| Ciência e saúde | 7 |
+| Educação | 4 |
+| Cultura e outros assuntos | 5 |
+
+   Tecnologia e IA e Negócios continuam com prioridade: podem ter mais itens e itens mais ricos (2 a 3 frases) que os demais, mas sem passar de 10 e sem virar parede de texto. Prefira menos itens, bem escolhidos, a muitos itens parecidos.
+5. **Tamanho total:** mire em até ~3.300 palavras por coletânea (as semanas anteriores tinham ~3.900 a 4.300, boa parte em repetição).
+6. **Confira antes de publicar:** rode `npm run verificar -- content/coletaneas/<domingo>.md`. Ele aponta mesma matéria repetida, bullets semelhantes dentro de `Por tema` ou entre grupos, Top 10 longo ou quase copiado de `Por tema`, seções finais que recontam a notícia, tetos por grupo e tamanho total. Corrija todo `ERRO` e revise cada `AVISO` de repetição ou tamanho antes de publicar.
+
 ## Prioridades de conteúdo (leia antes de escrever)
 
 1. **Gráficos e imagens explicativas nunca ficam de fora.** O site mostra as imagens do índice sozinho; a sua parte é garantir que o item da coletânea aponte para a edição certa (é isso que casa o item com a história e suas imagens) e citar o gráfico no texto quando ele for o ponto da notícia ("um gráfico do Financial Times mostra...").
 2. **Tecnologia e Negócios têm prioridade** (ver `perfil.md`). Na prática:
    - **Top 10:** pelo menos 3 itens de Tecnologia ou Negócios quando a semana tiver notícia relevante nessas áreas (idealmente 4 ou mais). Se as manchetes macro (política, dólar) tomarem o Top 10 inteiro, reveja: tire ou funda itens parecidos. Sem itens nem temas repetidos; Geopolítica segue o teto abaixo e o Al Jazeera só entra se for claramente a maior notícia da semana.
-   - **Por tema:** as seções "Tecnologia e IA" e "Negócios" devem ser **mais ricas que a média**: panorama de 2 a 3 frases, mais itens, 2 a 3 frases por item com os números e nomes que explicam a notícia (valores, empresas, como funciona), sempre com o link da edição.
+   - **Por tema:** as seções "Tecnologia e IA" e "Negócios" devem ser **mais ricas que a média**: panorama de 2 a 3 frases, mais itens (até 10 cada), 2 a 3 frases por item com os números e nomes que explicam a notícia (valores, empresas, como funciona), sempre com o link da edição.
    - **Para você:** pelo menos metade dos itens ligada a Tecnologia/Negócios (IA, startups, SaaS B2B), com o porquê para você; o resto segue os outros interesses do perfil.
    - **Em alta no X:** priorize os assuntos de Tecnologia e Negócios entre os que estiverem em alta, sem inventar: só o que de fato apareceu nos trends públicos.
    - Itens de Tecnologia e Negócios também podem citar as edições noturnas (links `/p/night-NNN`).
@@ -83,7 +115,7 @@ As fontes em inglês (Al Jazeera, TechCrunch, Quanta) têm feeds rolantes que gu
 
 A home, as páginas `/topicos/<slug>` e `/resumos/<domingo>` leem a coletânea de forma estruturada, então o formato importa. A ordem das seções `##` é:
 
-1. `## Top 10 da semana`: lista numerada com **exatamente 10 itens** (o `verificar` dá ERRO com qualquer outro número, item sem link ou título repetido); cada item começa com **título em negrito** e termina com o link da edição. Item de fonte em inglês fica em inglês e termina com `[TechCrunch](url)` etc. No site, os 3 primeiros têm destaque maior e os 7 seguintes aparecem numa lista/grade compacta.
+1. `## Top 10 da semana` (manchete + gancho: **título em negrito** + no máximo 1 frase curta, até ~25 palavras; a história completa fica em `Por tema`, veja "Sem repetição"): lista numerada com **exatamente 10 itens** (o `verificar` dá ERRO com qualquer outro número, item sem link ou título repetido); cada item começa com **título em negrito** e termina com o link da edição. Item de fonte em inglês fica em inglês e termina com `[TechCrunch](url)` etc. No site, os 3 primeiros têm destaque maior e os 7 seguintes aparecem numa lista/grade compacta.
 2. `## Por tema`: um `### <Título do tópico>` por tópico, **com o título exatamente igual ao `titulo` de `src/config/topicos.ts`** (sem diferença de maiúsculas ou acentos; o slug também é aceito). Os grupos de hoje estão na lista "Grupos `###` válidos" no fim deste arquivo.
    Dentro de cada um:
    - primeiro um parágrafo de **Panorama** (1 a 3 frases, com as suas palavras: o contexto e por que o assunto importou na semana);
