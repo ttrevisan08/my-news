@@ -1,0 +1,67 @@
+{
+  "data": "2026-12-27",
+  "fonte": "al-jazeera",
+  "titulo": "Al Jazeera — 27/12/2026",
+  "link": "https://www.aljazeera.com/",
+  "categorias": [
+    "AL JAZEERA"
+  ],
+  "manchetes": [
+    {
+      "categoria": "AL JAZEERA",
+      "manchete": "Houthis launch 14 ballistic missiles, drones towards Yemen’s Taiz",
+      "imagens": [
+        {
+          "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b316758c0ef-1798399832.jpg?resize=1920%2C1440",
+          "alt": "Houthis launch 14 ballistic missiles, drones towards Yemen’s Taiz",
+          "credito": "Al Jazeera",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "Fighting has continued to intensify in the besieged city, as officials call for stricter protection.",
+      "link": "https://www.aljazeera.com/news/2026/12/27/chk-houthis-launch-14-ballistic-missiles-drones-towards-yemens-taiz"
+    },
+    {
+      "categoria": "AL JAZEERA",
+      "manchete": "Russian attacks kill at least 13 across Ukraine",
+      "imagens": [
+        {
+          "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b312de3-1798385123.jpg?resize=1920%2C1440",
+          "alt": "Russian attacks kill at least 13 across Ukraine",
+          "credito": "Al Jazeera",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "Russia continues drone and aerial bomb attacks as Ukraine says it has struck a Russian missile components factory.",
+      "link": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine"
+    },
+    {
+      "categoria": "AL JAZEERA",
+      "manchete": "Deadly riots rock Bangladesh ahead of Sheikh Hasina’s anticipated return",
+      "imagens": [
+        {
+          "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b318e9ead33-1798409886.jpg?resize=1920%2C1440",
+          "alt": "Deadly riots rock Bangladesh ahead of Sheikh Hasina’s anticipated return",
+          "credito": "Al Jazeera",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "One police officer killed, another injured as Bangladeshi government promises to arrest the former prime minister.",
+      "link": "https://www.aljazeera.com/news/2026/12/27/deadly-riots-rock-bangladesh-ahead-of-sheikh-hasinas-anticipated-return"
+    },
+    {
+      "categoria": "AL JAZEERA",
+      "manchete": "Boat accident in Ecuador kills at least six during El Nino-fuelled storms",
+      "imagens": [
+        {
+          "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b318b6309b6e-1798409059.jpg?resize=1920%2C1440",
+          "alt": "Boat accident in Ecuador kills at least six during El Nino-fuelled storms",
+          "credito": "Al Jazeera",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "Three more people, including a teenager, remain missing after a capsizing was reported in the Esmeraldas province.",
+      "link": "https://www.aljazeera.com/news/2026/12/27/boat-accident-in-ecuador-kills-at-least-six-during-el-nino-fuelled-storms"
+    }
+  ]
+}
