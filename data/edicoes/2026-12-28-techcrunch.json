@@ -1,0 +1,116 @@
+{
+  "data": "2026-12-28",
+  "fonte": "techcrunch",
+  "titulo": "TechCrunch — 28/12/2026",
+  "link": "https://techcrunch.com/",
+  "categorias": [
+    "TECHCRUNCH",
+    "TECHCRUNCH STARTUPS"
+  ],
+  "manchetes": [
+    {
+      "categoria": "TECHCRUNCH",
+      "manchete": "AI’s gift to workers in 2027 could be more security holes to patch",
+      "imagens": [
+        {
+          "url": "https://techcrunch.com/wp-content/uploads/2023/07/yellow-padlock-cyber-rating-getty.jpg?resize=1200,801",
+          "credito": "TechCrunch",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+      "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/"
+    },
+    {
+      "categoria": "TECHCRUNCH",
+      "manchete": "Can a word-guessing game keep AI under control?",
+      "imagens": [
+        {
+          "url": "https://techcrunch.com/wp-content/uploads/2025/10/getty-perplexity.jpg?resize=1200,800",
+          "credito": "TechCrunch",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+      "link": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/"
+    },
+    {
+      "categoria": "TECHCRUNCH",
+      "manchete": "Megaspeed now faces criminal charges in Singapore",
+      "imagens": [
+        {
+          "url": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2303987004.jpg?w=1024",
+          "credito": "TechCrunch",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "Singapore has charged Megaspeed, the company tied to the Nvidia scandal, over the alleged illegal transfer of about $162 million in servers containing Nvidia chips. The case is separate from the U.S. export investigation, and the company is due back in court in late February.",
+      "link": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/"
+    },
+    {
+      "categoria": "TECHCRUNCH",
+      "manchete": "Talk softly and carry a smart ring? Six dictation gadgets for the new year",
+      "imagens": [
+        {
+          "url": "https://techcrunch.com/wp-content/uploads/2025/11/Sandbar_stream_ring-feat.jpg?resize=1200,675",
+          "credito": "TechCrunch",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "Dictation gadgets are coming in different form factors, like rings, keypads, and earbuds.",
+      "link": "https://techcrunch.com/2026/12/28/talk-softly-and-carry-a-smart-ring-six-dictation-gadgets-for-the-new-year/"
+    },
+    {
+      "categoria": "TECHCRUNCH",
+      "manchete": "How Hinge is courting an AI-wary Gen Z",
+      "imagens": [
+        {
+          "url": "https://techcrunch.com/wp-content/uploads/2025/06/GettyImages-2218237573-e1748973248871.jpg?resize=1200,1035",
+          "credito": "TechCrunch",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "Hinge is still growing while the dating app business struggles, and CEO Jackie Jantos says that comes from focusing on what users want, which includes going easy on AI for a wary Gen Z, beefing up safety in India, and keeping the free version of the app front and center.",
+      "link": "https://techcrunch.com/2026/12/28/how-hinge-is-courting-an-ai-wary-gen-z/"
+    },
+    {
+      "categoria": "TECHCRUNCH STARTUPS",
+      "manchete": "The 16 top e-commerce, retail, marketing, advertising, entertainment, and media startups from Disrupt Startup Battlefield",
+      "imagens": [
+        {
+          "url": "https://techcrunch.com/wp-content/uploads/2026/12/startup-ideas.png?resize=1200,600",
+          "credito": "TechCrunch",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the e-commerce, retail, ad, and entertainment Startup Battlefield 200 selectees, along with a note on what makes them special.",
+      "link": "https://techcrunch.com/2026/12/28/the-16-top-e-commerce-retail-marketing-advertising-entertainment-and-media-startups-from-disrupt-startup-battlefield/"
+    },
+    {
+      "categoria": "TECHCRUNCH STARTUPS",
+      "manchete": "The 20 top cybersecurity, government, legal, and regulatory startups from Disrupt Startup Battlefield",
+      "imagens": [
+        {
+          "url": "https://techcrunch.com/wp-content/uploads/2026/12/startup-ideas.png?resize=1200,600",
+          "credito": "TechCrunch",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the cybersecurity, legal, and regulatory Startup Battlefield 200 selectees, along with a note on what makes them special.",
+      "link": "https://techcrunch.com/2026/12/28/the-20-top-cybersecurity-government-legal-and-regulatory-startups-from-disrupt-startup-battlefield/"
+    },
+    {
+      "categoria": "TECHCRUNCH",
+      "manchete": "Energy storage had a big 2026. Its future looks even brighter.",
+      "imagens": [
+        {
+          "url": "https://techcrunch.com/wp-content/uploads/2026/03/Form-Energy-iron-air-battery-systems-built-at-Form-Factory-1.jpg?resize=1200,675",
+          "credito": "TechCrunch",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "Lithium-ion batteries have rewritten the rules of the grid, but a fresh crop of energy-storage technologies could take the changes even further.",
+      "link": "https://techcrunch.com/2026/12/28/energy-storage-had-a-big-2026-its-future-looks-even-brighter/"
+    }
+  ]
+}

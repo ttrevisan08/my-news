@@ -1,0 +1,88 @@
+{
+  "data": "2026-12-28",
+  "fonte": "the-news-night",
+  "titulo": "The News At Night #381 — 28/12/2026",
+  "link": "https://thenewscc.beehiiv.com/p/night-381",
+  "categorias": [
+    "MUNDO",
+    "BRASIL",
+    "NIGHT",
+    "ECONOMIA",
+    "TECNOLOGIA",
+    "NEED TO KNOW",
+    "FOTO DO DIA"
+  ],
+  "manchetes": [
+    {
+      "categoria": "MUNDO",
+      "manchete": "Goodbye, Havana. Adiós, Washington.",
+      "imagens": [],
+      "texto": "🇨🇺\n\nOs EUA bombardearam o porto de Havana na madrugada de hoje. Caças F-35 atingiram uma instalação militar e um estaleiro; Cuba fala em um ferido. No fim da manhã, Havana rompeu relações diplomáticas com Washington.\n\nOs dois países não chegavam a esse ponto desde 1961. Naquele ano, os EUA cortaram os laços em janeiro e, em abril, apoiaram a invasão da Baía dos Porcos, que fracassou. As embaixadas só reabriram em 2015.\n\nA justificativa: Trump diz ter destruído drones e mísseis que ameaçavam os EUA, mas reconheceu que não encontrou nenhuma declaração de que Cuba atacaria. Díaz-Canel nega ter armas ofensivas e promete reagir a novas agressões.\n\nDepois, Trump chamou o ataque de \"fase 1\" e condicionou os próximos passos às negociações com Havana. (Aprofunde)"
+    },
+    {
+      "categoria": "BRASIL",
+      "manchete": "A última palavra é a minha nossa",
+      "imagens": [],
+      "texto": "O presidente do STF, Edson Fachin, propôs uma regra contra a \"guerra de liminares\": um ministro não poder mais derrubar sozinho a decisão de um colega. Pelo texto, quem quisesse ir na direção contrária teria de levar o caso ao plenário ou a uma das turmas.\n\nFachin seguiu o caminho que Luiz Fux defendia. Na semana passada, Fux votou contra uma proposta parecida de Gilmar Mendes e cobrou uma mudança no regimento. André Mendonça pediu vista, o que pode travar esse julgamento por até 90 dias. A proposta de Fachin não depende dessa espera.\n\nO estopim foi no dia 16, quando Flávio Dino suspendeu a diplomação de Deltan Dallagnol (Novo), e Fux a liberou horas depois. Para passar a valer, a nova regra precisa de pelo menos 6 votos. (Aprofunde)"
+    },
+    {
+      "categoria": "NIGHT",
+      "manchete": "Corrida contra o sol",
+      "imagens": [],
+      "texto": "A São Silvestre antecipou hoje todas as largadas por causa da onda de calor em São Paulo. Na quinta, a elite feminina sai às 6h, a masculina, às 6h10, e o pelotão geral, a partir das 6h15, quase duas horas antes do previsto.\n\nO relógio da prova já deu uma volta inteira. A primeira edição, em 1925, largou perto da meia-noite. A corrida foi para a tarde em 1989 e para a manhã em 2012 — para não esbarrar no Réveillon da Paulista. Agora, nem a manhã resolve.\n\nNo sábado, a capital bateu 37,2°C, recorde do ano. Quem vai correr precisa chegar 45 minutos antes, e a chegada fecha às 10h25. São esperados 55 mil corredores.(Aprofunde)"
+    },
+    {
+      "categoria": "ECONOMIA",
+      "manchete": "Mercado financeiro eleva a projeção de inflação de 2026 para 5,21% e corta a do PIB no último Focus do ano",
+      "imagens": [],
+      "texto": ""
+    },
+    {
+      "categoria": "ECONOMIA",
+      "manchete": "Banco Central muda regras do Pix e exige autorização do cliente para oferta de empréstimo a partir de 2027",
+      "imagens": [],
+      "texto": ""
+    },
+    {
+      "categoria": "BRASIL",
+      "manchete": "Moraes nega visita de Silas Malafaia a Bolsonaro em prisão domiciliar e aponta finalidade política no encontro",
+      "imagens": [],
+      "texto": ""
+    },
+    {
+      "categoria": "BRASIL",
+      "manchete": "Governo Lula prevê enviar ao Congresso, em fevereiro, projeto contra supersalários no serviço público",
+      "imagens": [],
+      "texto": ""
+    },
+    {
+      "categoria": "TECNOLOGIA",
+      "manchete": "Singapura acusa a Megaspeed de transferir ilegalmente 576 servidores com chips da Nvidia",
+      "imagens": [],
+      "texto": ""
+    },
+    {
+      "categoria": "NEED TO KNOW",
+      "manchete": "Need to know",
+      "imagens": [],
+      "texto": "• Inadimplência bate recorde e chega a 5,2% em novembro, maior nível desde 2011, segundo o BC\n\n• Ministro da Educação do Japão renuncia após meses de críticas ao financiamento de sua atividade política"
+    },
+    {
+      "categoria": "FOTO DO DIA",
+      "manchete": "Foto do dia",
+      "imagens": [
+        {
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/0daf8b8b-421a-4fbd-86be-3c7acd6dbaba/image.png?t=1798487464",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "O Rio chegou hoje ao sexto dia seguido no nível máximo de calor, e a praia virou refúgio. É a primeira vez que a cidade aciona esse alerta desde a criação da escala, em 2024. Até quinta, os termômetros podem voltar a marcar 40°C. Como cereja do bolo, vária regiões da cidade tiveram — e alguns estão neste momento — queda de energia. (Imagem: Fábio Teixeira | Anadolu | Getty Images | The Guardian)"
+    },
+    {
+      "categoria": "ECONOMIA",
+      "manchete": "Fechamento do mercado",
+      "imagens": [],
+      "texto": "DÓLAR: +0,02% | R$ 5,68 · BITCOIN: -0,98% | US$ 48.768,16 · EURO: -0,28% | R$ 6,06 · IBOVESPA: +0,004% | 166.994 pts · S&P 500: -0,16% | 7.418,97 pts · NASDAQ: -0,38% | 25.090,63 pts"
+    }
+  ]
+}
