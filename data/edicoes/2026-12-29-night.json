@@ -1,0 +1,95 @@
+{
+  "data": "2026-12-29",
+  "fonte": "the-news-night",
+  "titulo": "The News At Night #382 — 29/12/2026",
+  "link": "https://thenewscc.beehiiv.com/p/night-382",
+  "categorias": [
+    "MUNDO",
+    "NEGÓCIOS",
+    "BRASIL",
+    "SAÚDE",
+    "ECONOMIA",
+    "TECNOLOGIA",
+    "NEED TO KNOW"
+  ],
+  "manchetes": [
+    {
+      "categoria": "MUNDO",
+      "manchete": "Com o veto na manga",
+      "imagens": [],
+      "texto": "🇺🇳\n\nO Conselho de Segurança da ONU se reuniu hoje para discutir o ataque dos EUA a Cuba, a pedido de Havana, Rússia e China. Em sua provável última fala no Conselho, António Guterres condenou o ataque como violação do direito internacional.\n\nO detalhe é quem senta à mesa. Os EUA são membros permanentes e podem barrar sozinhos qualquer resolução. Na prática, a reunião expõe o ataque, mas não o pune. A pressão que pode pesar vem de casa: os democratas assumem o Congresso no domingo e prometem votar uma medida contra novos ataques.\n\nO outro lado: O embaixador americano e futuro porta-voz da Casa Branca, Mike Waltz, disse que Trump \"cumpriu seu dever\" e que Cuba tem drones capazes de atingir a Flórida. Havana nega ser ameaça a qualquer país. (Aprofunde)"
+    },
+    {
+      "categoria": "NEGÓCIOS",
+      "manchete": "Era só boato?",
+      "imagens": [],
+      "texto": "O Magazine Luiza negou hoje que negocie a venda de uma fatia para a chinesa JD.com. A ação chegou a cair mais de 12%, devolvendo a disparada de ontem, quando o Valor noticiou a conversa.\n\nSó que a porta ficou entreaberta. Em comunicado, a empresa disse que não assinou acordo e não tem tratativas em andamento, mas que avalia oportunidades \"de forma recorrente\", inclusive com investidores. Os controladores, as famílias Trajano e Garcia, disseram não ter intenção de vender o controle.\n\nPor que o mercado se animou: No dia 2, os acionistas derrubaram a poison pill, regra que obrigava quem chegasse a 20% do Magalu a fazer oferta pelas ações dos demais. A JD traria força no online, onde o Magalu encolheu 9,8% no 3tri. (Aprofunde)"
+    },
+    {
+      "categoria": "BRASIL",
+      "manchete": "Senado quer aumentar os benefícios do…… Senado",
+      "imagens": [],
+      "texto": "Os senadores terão direito a quase o dobro de auxílio-moradia. Davi Alcolumbre, presidente do Senado, autorizou um reajuste de cerca de 90%. O valor deve ir de R$ 5,5 mil para R$ 10,4 mil por mês a partir de fevereiro.\n\nNa prática, quase ninguém recebe. Dos 81 senadores, três usam o auxílio, e 62 moram em apartamentos funcionais. O que pesa mais é o \"cotão\", a verba para despesas do mandato. Ele sobe cerca de 7% e deve custar R$ 3 milhões a mais em 2027.\n\nO argumento? Repor a inflação. O auxílio estava congelado desde 2015. O governo queria manter esses aumentos proibidos, mas o Congresso abriu uma exceção nas regras do Orçamento. Lula tem até 13 de janeiro para decidir se veta essa exceção. (Aprofunde)"
+    },
+    {
+      "categoria": "SAÚDE",
+      "manchete": "Daniel Vorcaro é levado da Papuda a hospital em Brasília após dores abdominais fortes",
+      "imagens": [],
+      "texto": ""
+    },
+    {
+      "categoria": "BRASIL",
+      "manchete": "Lula decide trocar Tarciana Medeiros por Rossano Maranhão no comando do Banco do Brasil, depois de o lucro do banco cair 66,5% no 3tri",
+      "imagens": [],
+      "texto": ""
+    },
+    {
+      "categoria": "BRASIL",
+      "manchete": "Joenia Wapichana é escolhida para o Ministério dos Povos Indígenas no lugar de Eloy Terena",
+      "imagens": [],
+      "texto": ""
+    },
+    {
+      "categoria": "ECONOMIA",
+      "manchete": "Desemprego cai a 5% no trimestre até novembro, menor taxa da série do IBGE, iniciada em 2012",
+      "imagens": [],
+      "texto": ""
+    },
+    {
+      "categoria": "BRASIL",
+      "manchete": "Luciana Santos (PCdoB) vai comandar o Ministério do Empreendedorismo no 4º mandato de Lula, vaga que o Podemos também disputava",
+      "imagens": [],
+      "texto": ""
+    },
+    {
+      "categoria": "BRASIL",
+      "manchete": "Marco Aurélio de Carvalho, convidado para o Ministério da Justiça, propõe uma secretaria para discutir a reforma do Judiciário",
+      "imagens": [],
+      "texto": ""
+    },
+    {
+      "categoria": "ECONOMIA",
+      "manchete": "IGP-M, a \"inflação do aluguel\", fecha 2026 em alta de 6,73%",
+      "imagens": [],
+      "texto": ""
+    },
+    {
+      "categoria": "TECNOLOGIA",
+      "manchete": "Hacker invade o Google no Natal e rouba o código de dois modelos do Gemini",
+      "imagens": [],
+      "texto": ""
+    },
+    {
+      "categoria": "NEED TO KNOW",
+      "manchete": "Need to know",
+      "imagens": [],
+      "texto": "• Gilmar Mendes dá 15 dias para o Tribunal de Contas do DF explicar o pagamento de penduricalhos"
+    },
+    {
+      "categoria": "ECONOMIA",
+      "manchete": "Fechamento do mercado",
+      "imagens": [],
+      "texto": "DÓLAR: +0,02% | R$ 5,68 · BITCOIN: -1,27% | US$ 48.024,5 · EURO: -0,42% | R$ 6,03 · IBOVESPA: +0,82% | 168.361 pts · S&P 500: -0,36% | 7.392,34 pts · NASDAQ: -0,62% | 24.936,33 pts"
+    }
+  ]
+}

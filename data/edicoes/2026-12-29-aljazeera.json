@@ -1,0 +1,25 @@
+{
+  "data": "2026-12-29",
+  "fonte": "al-jazeera",
+  "titulo": "Al Jazeera — 29/12/2026",
+  "link": "https://www.aljazeera.com/",
+  "categorias": [
+    "AL JAZEERA"
+  ],
+  "manchetes": [
+    {
+      "categoria": "AL JAZEERA",
+      "manchete": "MSF suspends South Sudan clinics after staff attacks",
+      "imagens": [
+        {
+          "url": "https://www.aljazeera.com/wp-content/uploads/2017/02/0e47fd5490604d55ac1aa92c04f2c7ae_8.jpeg?resize=1200%2C630",
+          "alt": "MSF suspends South Sudan clinics after staff attacks",
+          "credito": "Al Jazeera",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "MSF suspends operations at two clinics in South Sudan after staff faced armed threats and harassment.",
+      "link": "https://www.aljazeera.com/news/2026/12/29/msf-suspends-south-sudan-clinics-after-staff-attacks"
+    }
+  ]
+}
