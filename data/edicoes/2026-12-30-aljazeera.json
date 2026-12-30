@@ -1,0 +1,67 @@
+{
+  "data": "2026-12-30",
+  "fonte": "al-jazeera",
+  "titulo": "Al Jazeera — 30/12/2026",
+  "link": "https://www.aljazeera.com/",
+  "categorias": [
+    "AL JAZEERA"
+  ],
+  "manchetes": [
+    {
+      "categoria": "AL JAZEERA",
+      "manchete": "Israeli strike in Tripoli marks first attack in northern Lebanon since June",
+      "imagens": [
+        {
+          "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b355f17-1798659863.jpg?resize=1200%2C630",
+          "alt": "Israeli strike in Tripoli marks first attack in northern Lebanon since June",
+          "credito": "Al Jazeera",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "The Israeli military said it targeted an arms shipment for Hezbollah, but the Lebanese army said no weapons were found.",
+      "link": "https://www.aljazeera.com/news/2026/12/30/israeli-strike-in-tripoli-marks-first-attack-in-northern-lebanon-since-june"
+    },
+    {
+      "categoria": "AL JAZEERA",
+      "manchete": "Cuban president says US claims of drone threat ‘completely ridiculous’",
+      "imagens": [
+        {
+          "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b32c689eca3-1798489737.jpg?resize=1920%2C1440",
+          "alt": "Cuban president says US claims of drone threat ‘completely ridiculous’",
+          "credito": "Al Jazeera",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "Experts say images shared by Washington of drones it targeted do not have major offensive capabilities.",
+      "link": "https://www.aljazeera.com/news/2026/12/30/cuban-president-says-us-claims-of-drone-threat-completely-ridiculous"
+    },
+    {
+      "categoria": "AL JAZEERA",
+      "manchete": "How close is Iraq to gaining control over Iran-aligned Kataib Hezbollah?",
+      "imagens": [
+        {
+          "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-11-20T101651Z_161461879_RC2MROAY9LFL_RTRMADP_3_IRAQ-SECURITY-1798637115.jpg?resize=1920%2C1440",
+          "alt": "How close is Iraq to gaining control over Iran-aligned Kataib Hezbollah?",
+          "credito": "Al Jazeera",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "Baghdad and Kataib Hezbollah advance disarmament talks, signalling progress to bring militias under state control.",
+      "link": "https://www.aljazeera.com/news/2026/12/30/how-close-iraq-getting-control-over-iran-aligned-kataib-hezbollah"
+    },
+    {
+      "categoria": "AL JAZEERA",
+      "manchete": "How are Cubans reacting to the US attack on Havana?",
+      "imagens": [
+        {
+          "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b35751cf1bc-1798665501.jpg?resize=1920%2C1440",
+          "alt": "How are Cubans reacting to the US attack on Havana?",
+          "credito": "Al Jazeera",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "Cuban leaders rally against US attacks, call for unity as uncertainty lingers over capital.",
+      "link": "https://www.aljazeera.com/news-analysis/2026/12/30/how-are-cubans-reacting-to-the-us-attack-on-havana"
+    }
+  ]
+}

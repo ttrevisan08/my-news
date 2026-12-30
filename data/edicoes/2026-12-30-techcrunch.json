@@ -1,0 +1,90 @@
+{
+  "data": "2026-12-30",
+  "fonte": "techcrunch",
+  "titulo": "TechCrunch — 30/12/2026",
+  "link": "https://techcrunch.com/",
+  "categorias": [
+    "TECHCRUNCH STARTUPS",
+    "TECHCRUNCH"
+  ],
+  "manchetes": [
+    {
+      "categoria": "TECHCRUNCH STARTUPS",
+      "manchete": "Is Kalshi stacked against the little guy?",
+      "imagens": [
+        {
+          "url": "https://techcrunch.com/wp-content/uploads/2026/05/Kalshi-on-mobile.jpg?w=1024",
+          "credito": "TechCrunch",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "Kalshi says everyone gets a fair shake, but a Wall Street Journal investigation suggests some players have a big edge.",
+      "link": "https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy/"
+    },
+    {
+      "categoria": "TECHCRUNCH",
+      "manchete": "The worst hacks, breaches, and cyberattacks of 2026",
+      "imagens": [
+        {
+          "url": "https://techcrunch.com/wp-content/uploads/2026/12/woolworths-cyberattack-2310433944.jpg?resize=1200,712",
+          "credito": "TechCrunch",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "From the massive DOGE data breach and the compromise of critical infrastructure to the hack of federal agencies, here are the most damaging security incidents and data breaches of 2026.",
+      "link": "https://techcrunch.com/2026/12/30/the-worst-hacks-breaches-and-cyberattacks-of-2026/"
+    },
+    {
+      "categoria": "TECHCRUNCH",
+      "manchete": "Geothermal promises to start reshaping the grid in 2027",
+      "imagens": [
+        {
+          "url": "https://techcrunch.com/wp-content/uploads/2026/11/mazama-project-athena-rig-sunset.jpeg?resize=1200,675",
+          "credito": "TechCrunch",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "Geothermal power made big strides in the past year, setting it up for a big 2027.",
+      "link": "https://techcrunch.com/2026/12/30/geothermal-promises-to-start-reshaping-the-grid-in-2027/"
+    },
+    {
+      "categoria": "TECHCRUNCH",
+      "manchete": "Treating yourself after the holidays? How Oura Ring 5 and RingConn Gen 3 compare",
+      "imagens": [
+        {
+          "url": "https://techcrunch.com/wp-content/uploads/2026/12/oura-ringconn.jpg?resize=1200,900",
+          "credito": "TechCrunch",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "While both have plenty to offer, there are differences that could make one a better fit than the other for you.",
+      "link": "https://techcrunch.com/2026/12/30/treating-yourself-after-the-holidays-how-oura-ring-5-and-ringconn-gen-3-compare/"
+    },
+    {
+      "categoria": "TECHCRUNCH",
+      "manchete": "How to get the AI pop-ups in your Google Docs to go away",
+      "imagens": [
+        {
+          "url": "https://techcrunch.com/wp-content/uploads/2026/06/GettyImages-182884083.jpg?resize=1200,800",
+          "credito": "TechCrunch",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+      "link": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/"
+    },
+    {
+      "categoria": "TECHCRUNCH STARTUPS",
+      "manchete": "The 21 top fintech, proptech, smart cities startups from Disrupt Startup Battlefield",
+      "imagens": [
+        {
+          "url": "https://techcrunch.com/wp-content/uploads/2026/12/startup-ideas.png?resize=1200,600",
+          "credito": "TechCrunch",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the 21 fintech, proptech, smart cities Startup Battlefield 200 selectees, along with a note on what makes them special.",
+      "link": "https://techcrunch.com/2026/12/30/the-21-top-fintech-proptech-smart-cities-startups-from-disrupt-startup-battlefield/"
+    }
+  ]
+}
