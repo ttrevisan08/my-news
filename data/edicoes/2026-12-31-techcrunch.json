@@ -1,0 +1,77 @@
+{
+  "data": "2026-12-31",
+  "fonte": "techcrunch",
+  "titulo": "TechCrunch — 31/12/2026",
+  "link": "https://techcrunch.com/",
+  "categorias": [
+    "TECHCRUNCH",
+    "TECHCRUNCH STARTUPS"
+  ],
+  "manchetes": [
+    {
+      "categoria": "TECHCRUNCH",
+      "manchete": "AI is coming up with math that even experts find strange",
+      "imagens": [
+        {
+          "url": "https://techcrunch.com/wp-content/uploads/2021/10/GettyImages-1194975129.jpg?resize=1200,900",
+          "credito": "TechCrunch",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+      "link": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/"
+    },
+    {
+      "categoria": "TECHCRUNCH",
+      "manchete": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "imagens": [
+        {
+          "url": "https://techcrunch.com/wp-content/uploads/2019/12/GettyImages-95927766-1.jpg?resize=1200,797",
+          "credito": "TechCrunch",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+      "link": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/"
+    },
+    {
+      "categoria": "TECHCRUNCH",
+      "manchete": "Elizabeth Holmes heads into 2027 still fighting her conviction",
+      "imagens": [
+        {
+          "url": "https://techcrunch.com/wp-content/uploads/2026/12/Holmes-at-prison.jpg?w=1024",
+          "credito": "TechCrunch",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "Elizabeth Holmes wants a do-over, but she'll have to wait until the new year to find out if she gets one.",
+      "link": "https://techcrunch.com/2026/12/31/elizabeth-holmes-heads-into-2027-still-fighting-her-conviction/"
+    },
+    {
+      "categoria": "TECHCRUNCH",
+      "manchete": "The next wave of fusion power startups promises to do it cheaper and faster",
+      "imagens": [
+        {
+          "url": "https://techcrunch.com/wp-content/uploads/2022/12/GettyImages-1092180978.jpg?resize=1200,850",
+          "credito": "TechCrunch",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "AI promises to enable a new wave of fusion startups to make rapid progress on their plans to make commercial power plants.",
+      "link": "https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster/"
+    },
+    {
+      "categoria": "TECHCRUNCH STARTUPS",
+      "manchete": "Nearly 190 new unicorns were minted in 2026 — here they are",
+      "imagens": [
+        {
+          "url": "https://techcrunch.com/wp-content/uploads/2025/01/GettyImages-1158546750-e1738235238998.jpg?resize=1200,801",
+          "credito": "TechCrunch",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "In 2026, AI ignited an investor frenzy, with more startups achieving unicorn status every month. Here's the full list of startups that were minted as unicorns this year.",
+      "link": "https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/"
+    }
+  ]
+}
