@@ -1,0 +1,32 @@
+{
+  "data": "2027-01-01",
+  "fonte": "techcrunch",
+  "titulo": "TechCrunch — 01/01/2027",
+  "link": "https://techcrunch.com/",
+  "categorias": [
+    "TECHCRUNCH",
+    "TECHCRUNCH STARTUPS"
+  ],
+  "manchetes": [
+    {
+      "categoria": "TECHCRUNCH",
+      "manchete": "How to regain control of your feed if you’re sticking with social media",
+      "imagens": [],
+      "texto": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.",
+      "link": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/"
+    },
+    {
+      "categoria": "TECHCRUNCH STARTUPS",
+      "manchete": "SPACs are back, and robot makers are lining up to use them",
+      "imagens": [
+        {
+          "url": "https://techcrunch.com/wp-content/uploads/2018/02/tc-backlight-e1689786273147.png?w=1200",
+          "credito": "TechCrunch",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "Mergers with special purpose acquisition companies were a favored route to the public markets in 2026.",
+      "link": "https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/"
+    }
+  ]
+}

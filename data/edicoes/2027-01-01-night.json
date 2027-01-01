@@ -1,0 +1,82 @@
+{
+  "data": "2027-01-01",
+  "fonte": "the-news-night",
+  "titulo": "The News At Night #385 — 01/01/2027",
+  "link": "https://thenewscc.beehiiv.com/p/night-385",
+  "categorias": [
+    "BRASIL",
+    "NIGHT",
+    "TECNOLOGIA",
+    "NEGÓCIOS",
+    "MUNDO",
+    "NEED TO KNOW",
+    "FOTO DO DIA"
+  ],
+  "manchetes": [
+    {
+      "categoria": "BRASIL",
+      "manchete": "O copo está 58% cheio",
+      "imagens": [],
+      "texto": "🇧🇷\n\nO brasileiro virou o ano mais desconfiado: 21% acham que a própria vida vai piorar em 2027, quase o dobro dos 11% da virada passada. É o maior pessimismo da série do Datafolha, que começou em 2020. Os otimistas ainda são maioria, mas caíram de 69% para 58%.\n\nQuem ganha menos espera mais. Entre as famílias com renda de até dois salários mínimos, 62% apostam em um ano melhor. Acima de cinco, são 45%. A política abre distância maior: 81% entre quem aprova o governo Lula e 33% entre quem desaprova.\n\nMeta nº 1 para 2027: economizar dinheiro, citada por 48%. A dívida das famílias com o sistema financeiro voltou ao recorde em outubro e equivale a 50,1% da renda de um ano. (Aprofunde)"
+    },
+    {
+      "categoria": "NIGHT",
+      "manchete": "Sem fumaça, por favor",
+      "imagens": [],
+      "texto": "Desde hoje, lojas do Reino Unido não podem vender cigarro a quem nasceu a partir de 2009, mesmo depois dos 18 anos. É o primeiro país da Europa a aplicar uma proibição por geração, e o segundo do mundo, depois das Maldivas.\n\nA diferença está em um dia. Quem nasceu em 31/12/2008 pode comprar pelo resto da vida; quem completa 18 anos hoje nunca poderá. Fumar segue permitido: a lei mira a venda, e o lojista inglês que descumprir pode pagar até £ 2.500.\n\nO governo mira “cortar o vício pela raiz” num país em que o cigarro mata cerca de 75 mil por ano. Fabricantes e lojistas temem contrabando e confusão na checagem de idade. A Nova Zelândia tentou algo parecido, mas revogou a lei antes de valer. (Aprofunde)"
+    },
+    {
+      "categoria": "TECNOLOGIA",
+      "manchete": "Presente para a concorrente",
+      "imagens": [],
+      "texto": "A Woolworths, maior rede de supermercados da Austrália, calcula que dois ataques hacker derrubaram suas vendas em cerca de US$ 650 milhões entre 8 e 30 de dezembro. O pior momento foi a semana antes do Natal, com muita procura e pouco produto disponível.\n\nQuem ganhou o presente foi a concorrente. A Coles, segunda maior rede do país, estima ter vendido cerca de US$ 233 milhões a mais entre 8 e 22 de dezembro por causa dos problemas da rival.\n\nOs invasores acessaram um banco de dados com cerca de 14 milhões de registros de clientes, e a rede suspendeu as vendas online. O site já mostra produtos e preços, mas as compras online têm volta prevista até o fim de janeiro. (Aprofunde)"
+    },
+    {
+      "categoria": "NEGÓCIOS",
+      "manchete": "Rússia e Ucrânia trocam acusações de milhares de violações da trégua de Ano-Novo",
+      "imagens": [],
+      "texto": ""
+    },
+    {
+      "categoria": "MUNDO",
+      "manchete": "Trump ressuscita lei anticomunista da Guerra Fria",
+      "imagens": [],
+      "texto": ""
+    },
+    {
+      "categoria": "BRASIL",
+      "manchete": "Fux propõe acabar com as Turmas do STF, levar todos os julgamentos ao plenário e limitar decisões individuais de ministros",
+      "imagens": [],
+      "texto": ""
+    },
+    {
+      "categoria": "BRASIL",
+      "manchete": "BYD vira a 4ª maior montadora do Brasil em 2026, atrás de Fiat, Volkswagen e GM, com 8,4% do mercado",
+      "imagens": [],
+      "texto": ""
+    },
+    {
+      "categoria": "BRASIL",
+      "manchete": "Arthur Sales, atacante brasileiro do Mamelodi Sundowns, morre aos 24 anos depois de sofrer uma lesão na cabeça num treino",
+      "imagens": [],
+      "texto": ""
+    },
+    {
+      "categoria": "NEED TO KNOW",
+      "manchete": "Need to know",
+      "imagens": [],
+      "texto": "• Reeleita, Celina Leão exonera todos os secretários e comissionados do governo do DF e bloqueia 20% das vagas que ficaram abertas\n\n• Petrobras corta em 20,9% o preço do querosene de aviação, R$ 1,41 a menos por litro para as distribuidoras"
+    },
+    {
+      "categoria": "FOTO DO DIA",
+      "manchete": "Foto do dia",
+      "imagens": [
+        {
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/c792d9ae-204f-437f-83dc-14c9027ac092/image.png?t=1798820441",
+          "tipo": "foto"
+        }
+      ],
+      "texto": "O que começou como uma piada entre amigos virou tradição de Ano-Novo na Escócia, há cerca de 40 anos. É o \"Loony Dook\", com gente fantasiada e arrecadação para caridade. O evento oficial deste ano foi cancelado por falta de apoio dos botes salva-vidas, mas muita gente entrou na água mesmo assim. (Imagem: Andy Buchanan | AFP | Getty)"
+    }
+  ]
+}
