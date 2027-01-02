@@ -8,9 +8,10 @@
     "BRASIL",
     "NIGHT",
     "ECONOMIA",
+    "NEGÓCIOS",
     "TECNOLOGIA",
     "NEED TO KNOW",
-    "FOTO DO DIA"
+    "MEIO AMBIENTE"
   ],
   "manchetes": [
     {
@@ -38,7 +39,7 @@
       "texto": ""
     },
     {
-      "categoria": "ECONOMIA",
+      "categoria": "NEGÓCIOS",
       "manchete": "Banco Central muda regras do Pix e exige autorização do cliente para oferta de empréstimo a partir de 2027",
       "imagens": [],
       "texto": ""
@@ -68,7 +69,7 @@
       "texto": "• Inadimplência bate recorde e chega a 5,2% em novembro, maior nível desde 2011, segundo o BC\n\n• Ministro da Educação do Japão renuncia após meses de críticas ao financiamento de sua atividade política"
     },
     {
-      "categoria": "FOTO DO DIA",
+      "categoria": "MEIO AMBIENTE",
       "manchete": "Foto do dia",
       "imagens": [
         {

@@ -28,7 +28,7 @@ const SEPARADOR = /^[….\s]{1,}$/;
 const SO_EMOJI = /^[\p{Extended_Pictographic}\p{Emoji_Modifier}\s‍️ ]*$/u;
 
 /** Rótulos de seção que viram conteúdo. Todo o resto em MAIÚSCULAS (collabs, games, extra…) é descartado. */
-const ROTULOS_EDITORIAIS = new Set(["NEED TO KNOW", "FOTO DO DIA", "FECHAMENTO DO MERCADO"]);
+const ROTULOS_EDITORIAIS = new Set(["NEED TO KNOW", "FOTO DO DIA", "FECHAMENTO DO MERCADO", "GRÁFICO DO DIA", "GRAFICO DO DIA"]);
 
 /**
  * Categoria do The News (as mesmas de src/config/topicos.ts; cada uma cai num dos 8 grupos: ECONOMIA -> Economia e política,
@@ -90,7 +90,7 @@ export function parseNight(html: string, data: string, link: string): Edicao | n
   if (!root.length) return null;
 
   const secoes: Secao[] = [];
-  type Rascunho = { categoria: string; manchete: string; partes: string[]; imagens: ImagemHistoria[]; tipo: "historia" | "foto" | "mercado" | "need" };
+  type Rascunho = { categoria: string; manchete: string; partes: string[]; imagens: ImagemHistoria[]; tipo: "historia" | "foto" | "mercado" | "need" | "grafico" };
   let atual: Rascunho | null = null;
   /** "historia": o próximo título misto é manchete; "fora": seção descartada ou nada esperado. */
   let aguardaManchete = false;
@@ -113,8 +113,9 @@ export function parseNight(html: string, data: string, link: string): Edicao | n
     }
     const texto = a.partes.join("\n\n");
     const categoria =
-      a.tipo === "mercado" ? "ECONOMIA" : a.tipo === "foto" ? "FOTO DO DIA" : (categoriaPorPalavras(`${a.manchete} ${a.partes.slice(0, 2).join(" ")}`) ?? "NIGHT");
-    secoes.push({ categoria, manchete: a.manchete, texto, imagens: classificarImagensHistoria(a.imagens) });
+      a.tipo === "mercado" ? "ECONOMIA" : a.tipo === "foto" ? "FOTO DO DIA" : a.tipo === "grafico" ? "TENDÊNCIAS" : (categoriaPorPalavras(`${a.manchete} ${a.partes.slice(0, 2).join(" ")}`) ?? "NIGHT");
+    const imagens = classificarImagensHistoria(a.imagens);
+    secoes.push({ categoria, manchete: a.manchete, texto, imagens: a.tipo === "grafico" ? imagens.map((im) => ({ ...im, tipo: "grafico" as const })) : imagens });
   };
 
   root.children().each((_, node) => {
@@ -136,10 +137,10 @@ export function parseNight(html: string, data: string, link: string): Edicao | n
         aguardaManchete = false;
         const chave = titulo.toUpperCase();
         if (ROTULOS_EDITORIAIS.has(chave)) {
-          const tipo = chave === "NEED TO KNOW" ? "need" : chave === "FOTO DO DIA" ? "foto" : "mercado";
+          const tipo = chave === "NEED TO KNOW" ? "need" : chave === "FOTO DO DIA" ? "foto" : chave.endsWith("FICO DO DIA") ? "grafico" : "mercado";
           atual = {
             categoria: chave,
-            manchete: chave === "NEED TO KNOW" ? "Need to know" : chave === "FOTO DO DIA" ? "Foto do dia" : "Fechamento do mercado",
+            manchete: chave === "NEED TO KNOW" ? "Need to know" : chave === "FOTO DO DIA" ? "Foto do dia" : tipo === "grafico" ? "Gráfico do dia" : "Fechamento do mercado",
             partes: [],
             imagens: [],
             tipo,

@@ -57,6 +57,9 @@ const HOST_IMAGEM = /^https:\/\/media\.beehiiv\.com\//;
 export const LEGENDA = /^\(?\s*(Imagem|Foto|Crédito|Fonte da imagem)\s*:/i;
 const EDICAO_IGNORADA = /OFFERTINHAS|BRANDLIFT|MKT/i;
 
+/** Seção de encerramento: a foto é editorial mesmo sem manchete. */
+const FICOU_ATE_AQUI = /^PARA QUEM FICOU AT[ÉE] AQUI$/i;
+
 export const limparLegendaTexto = (t: string) => norm(t).replace(/^\(\s*/, "").replace(/\s*\)$/, "");
 
 /** Define `tipo` (foto/gráfico) para as imagens de uma história já completa (o crédito pode chegar depois da imagem). */
@@ -118,7 +121,7 @@ export function parseEdicao(html: string, data: string, link: string): Edicao | 
     if (atual && (atual.manchete || atual.partes.length)) {
       secoes.push({
         categoria: atual.categoria,
-        manchete: atual.manchete,
+        manchete: atual.manchete || (FICOU_ATE_AQUI.test(atual.categoria) ? "Para quem ficou até aqui" : ""),
         texto: atual.partes.join("\n\n"),
         imagens: classificarImagens(atual.imagens),
       });
@@ -148,7 +151,7 @@ export function parseEdicao(html: string, data: string, link: string): Edicao | 
   const limparLegenda = limparLegendaTexto;
   /** Imagens de notícia do bloco (só em histórias com manchete; nunca ABERTURA/QUICK TAKES nem patrocinadores). */
   const imagensDoBloco = (el: cheerio.Cheerio<AnyNode>) => {
-    if (!atual || !atual.manchete || /^(ABERTURA|QUICK TAKES)$/i.test(atual.categoria)) return;
+    if (!atual || (!atual.manchete && !FICOU_ATE_AQUI.test(atual.categoria)) || /^(ABERTURA|QUICK TAKES)$/i.test(atual.categoria)) return;
     const alvo = atual;
     for (const im of imagensEditoriais($, el)) {
       if (!alvo.imagens.some((i) => i.url === im.url)) alvo.imagens.push(im);

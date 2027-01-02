@@ -7,7 +7,7 @@
 export type TipoImagem = "foto" | "grafico";
 
 const PISTAS_FIGURA =
-  /gr[áa]fic|\bchart|\bgraph|eixo|infogr|diagrama|tabela|\bmapa|ranking|s[ée]rie hist|dados|\bIBGE\b|\bINEP\b|\bMEC\b|Finance|Financial Times|\bFT\b|Criminal Governance|Datafolha|Banco Central|\bIPCA\b|\bPIB\b|\bB3\b|Bloomberg|Reprodu[çc][ãa]o do (gr|pain)/i;
+  /gr[áa]fic|\bchart|\bgraph|eixo|infogr|diagrama|tabela|\bmapa|Google Trends|ranking|s[ée]rie hist|dados|\bIBGE\b|\bINEP\b|\bMEC\b|Finance|Financial Times|\bFT\b|Criminal Governance|Datafolha|Banco Central|\bIPCA\b|\bPIB\b|\bB3\b|Bloomberg|Reprodu[çc][ãa]o do (gr|pain)/i;
 
 type Candidata = { url: string; alt?: string; credito?: string; tipo?: TipoImagem };
 

@@ -10,7 +10,8 @@
     "SAÚDE",
     "ECONOMIA",
     "TECNOLOGIA",
-    "NEED TO KNOW"
+    "NEED TO KNOW",
+    "TENDÊNCIAS"
   ],
   "manchetes": [
     {
@@ -84,6 +85,18 @@
       "manchete": "Need to know",
       "imagens": [],
       "texto": "• Gilmar Mendes dá 15 dias para o Tribunal de Contas do DF explicar o pagamento de penduricalhos"
+    },
+    {
+      "categoria": "TENDÊNCIAS",
+      "manchete": "Gráfico do dia",
+      "imagens": [
+        {
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/10e4c670-d80f-488a-a8d6-e66f60af484f/image.png?t=1798568773",
+          "credito": "Imagem: the news | Fonte: Google Trends",
+          "tipo": "grafico"
+        }
+      ],
+      "texto": "Mapa do Google Trends com o termo que se destacou nas buscas de cada estado brasileiro entre janeiro e novembro de 2026."
     },
     {
       "categoria": "ECONOMIA",

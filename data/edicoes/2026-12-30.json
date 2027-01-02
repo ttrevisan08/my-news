@@ -5,7 +5,7 @@
   "link": "https://thenewscc.beehiiv.com/p/30-12-2026",
   "categorias": [
     "MUNDO",
-    "BRASIL",
+    "NEGÓCIOS",
     "ECONOMIA",
     "TECNOLOGIA",
     "RETROSPECTIVA 2026",
@@ -26,7 +26,7 @@
       "texto": "O Conselho de Segurança da ONU passou mais de três horas discutindo o ataque dos EUA a Cuba, ontem, e terminou sem votar nada. A reunião de emergência foi pedida por Havana, com apoio de Rússia e China.\n\nPor que ninguém votou? O Conselho tem 15 países, mas cinco deles, os permanentes, podem barrar sozinhos qualquer resolução. Os EUA estão nesse grupo. Um texto contra o ataque nasceria vetado, e nenhum chegou a ser apresentado. Quem falou o quê:\n\nRússia e China condenaram o ataque. França e Reino Unido, aliados de Washington, também se afastaram: os britânicos disseram não ter visto provas que justificassem o uso da força.\n\nAntónio Guterres, que deixa o comando da ONU amanhã, falou em violação do direito internacional.\n\nO Brasil não tem assento no Conselho, mas Lula já tinha mandado uma carta aos membros permanentes, chamando o ataque de \"inaceitável\".\n\nO outro lado: O embaixador americano, Mike Waltz, disse que Trump \"cumpriu seu dever\". Segundo ele, Cuba juntava barcos com explosivos para virar os \"houthis do Caribe\", em referência ao grupo rebelde do Iêmen que ataca navios no Mar Vermelho. O embaixador cubano negou ter armas ofensivas e chamou o ataque de \"totalmente ilegal\".\n\nEnquanto isso, em Havana: O opositor Manuel Cuesta Morúa, de 63 anos, foi levado de casa por agentes da Segurança do Estado horas depois do ataque, segundo a organização que ele preside. O grupo diz não saber onde ele está e o considera desaparecido. O governo cubano não divulgou nenhuma acusação.\n\nSem saída na ONU, a pressão sobre Trump vem de casa. Os democratas assumem o Congresso no domingo e prometem votar uma medida para barrar novos ataques.\n\nEle fez a própria reunião dele. No fim do dia, Donald Trump recebeu em Mar-a-Lago líderes de 14 países do “Escudo das Américas”. Ele sentou ao lado de Milei (🇦🇷) e Bukele (🇸🇻). Brasil e México, que condenaram o ataque a Cuba, ficaram de fora. Aprofunde aqui se quiser."
     },
     {
-      "categoria": "BRASIL",
+      "categoria": "NEGÓCIOS",
       "manchete": "O novo presidente do BB já foi presidente do BB",
       "imagens": [
         {
@@ -80,8 +80,14 @@
     },
     {
       "categoria": "PARA QUEM FICOU ATÉ AQUI",
-      "manchete": "",
-      "imagens": [],
+      "manchete": "Para quem ficou até aqui",
+      "imagens": [
+        {
+          "url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/7d39fb69-a2d4-4f26-b87f-164a8b1661a5/image.png?t=1798596834",
+          "credito": "Imagem: X | Reprodução",
+          "tipo": "foto"
+        }
+      ],
       "texto": "Um raro fenômeno natural aconteceu no céu de Oslo, Noruega, no fim da tarde de ontem. A gente jura que não é AI. risos. Clique aqui se quiser ver mais imagens."
     }
   ]

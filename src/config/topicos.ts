@@ -40,7 +40,7 @@ export const TOPICOS: readonly Topico[] = [
     descricao: "Conflitos, diplomacia e o que move o cenário internacional.",
     emoji: "🌍",
     cor: { claro: "#4338ca", escuro: "#a5b4fc" },
-    categorias: ["MUNDO", "AL JAZEERA"],
+    categorias: ["MUNDO", "AL JAZEERA", "GUERRA NO IRÃ"],
     limite: { total: 8, porTema: 1 },
   },
   {
@@ -101,7 +101,7 @@ export const TOPICOS: readonly Topico[] = [
     descricao: "Esportes, tendências, comportamento, curiosidades e tudo o que não tem um grupo próprio.",
     emoji: "✨",
     cor: { claro: "#a21caf", escuro: "#f0abfc" },
-    categorias: ["ESPORTES", "TENDÊNCIA", "TENDÊNCIAS", "TRENDING", "ENTRETENIMENTO", "VARIEDADES", "CURTINHAS", "DICAS", "HAPPY HOUR", "FOTO DO DIA", "MÍDIA", "TOUR"],
+    categorias: ["ESPORTES", "TENDÊNCIA", "TENDÊNCIAS", "TRENDING", "ENTRETENIMENTO", "VARIEDADES", "CURTINHAS", "DICAS", "HAPPY HOUR", "FOTO DO DIA", "MÍDIA", "TOUR", "RETROSPECTIVA 2026", "RETROSPECTIVA", "PARA QUEM FICOU ATÉ AQUI", "EXTRA"],
   },
 ];
 
@@ -112,7 +112,7 @@ export const TOPICOS: readonly Topico[] = [
 export const TOPICO_FALLBACK: Topico = TOPICOS[TOPICOS.length - 1];
 
 /** Categorias do The News que não entram nas páginas de tópico (QUICK TAKES é simplesmente ignorada). */
-export const CATEGORIAS_IGNORADAS: readonly string[] = ["ABERTURA", "QUICK TAKES", "QUICK TAKES NATALINOS", "NEED TO KNOW", "ANTES DE COMEÇAR", "PESQUISA DO TIME", "BREAKING", "CHARADA DO DIA", "NÚMERO DO DIA COM LILLY"];
+export const CATEGORIAS_IGNORADAS: readonly string[] = ["ABERTURA", "QUICK TAKES", "QUICK TAKES NATALINOS", "NEED TO KNOW", "ANTES DE COMEÇAR", "PESQUISA DO TIME", "BREAKING", "CHARADA DO DIA", "CHARADA DO TIME", "NÚMERO DO DIA COM LILLY"];
 
 /**
  * Categorias que de propósito não têm tópico: caem em "Cultura e outros assuntos" sem gerar aviso no `verificar`.
